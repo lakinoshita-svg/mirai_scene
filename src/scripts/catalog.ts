@@ -38,7 +38,7 @@ document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
   let searchTimer: ReturnType<typeof setTimeout> | undefined;
   // 最初の9枚以外は必要時に取得。SSRと追加分は同じCareerCardで生成する。
   const cardFor = createAsyncCache(async (slug: string) => {
-    const response = await fetch(`${root.dataset.cardBase}${encodeURIComponent(slug)}/`, { signal: AbortSignal.timeout(10000) });
+    const response = await fetch(`${root.dataset.cardBase}${encodeURIComponent(slug)}/`, { cache: 'no-cache', signal: AbortSignal.timeout(10000) });
     if (!response.ok) throw new Error('Card unavailable');
     const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
     const card = doc.querySelector<HTMLElement>('[data-career]');
@@ -130,7 +130,8 @@ document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
   async function initialize() {
     retry.hidden = true;
     try {
-      const response = await fetch(root.dataset.indexUrl!, { signal: AbortSignal.timeout(10000) });
+      // URLが同じでも原稿は追加される。HTTPキャッシュを再検証し、古い件数を表示しない。
+      const response = await fetch(root.dataset.indexUrl!, { cache: 'no-cache', signal: AbortSignal.timeout(10000) });
       if (!response.ok) throw new Error('Index unavailable');
       const data = await response.json();
       if (!Array.isArray(data) || data.some(entry => typeof entry.slug !== 'string' || !/^[a-z][a-z0-9-]*$/.test(entry.slug) || !['name','category','cardTheme','entryTitle','description'].every(key=>typeof entry[key] === 'string') || !Array.isArray(entry.learningIds))) throw new Error('Invalid index');
