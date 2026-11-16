@@ -18,15 +18,14 @@
 
 ## 現在の状況
 
-2026-11-10の原稿・設定の集計です。実際の配信・導入完了を表す数字ではありません。最新件数の確認先は[運営一覧](outputs/operations/contentInventory.html)、制作担当の再集計は `npm run content:inventory` です。
+2026-11-16の原稿・設定の集計です。実際の配信・導入完了を表す数字ではありません。最新件数の確認先は[運営一覧](outputs/operations/contentInventory.html)、制作担当の再集計は `npm run content:inventory` です。
 
 | 区分 | 件数 | 意味 |
 |---|---:|---|
 | 原稿の合計 | 111体験 | 公開元19件＋下書き92件。40職種・29カテゴリー |
 | 公開元 | 19体験 | `src/content/careers/`。通常ビルド・導入ビルドの対象 |
 | 下書き | 92体験 | `drafts/batch-001〜007/`。公開判断と別に管理 |
-| GitHub確認サイトの設定対象 | 61体験 | 公開元19件＋batch-001〜005の42件。合計111件の内数 |
-| 確認サイトの設定対象外 | 50体験 | batch-006の30件＋batch-007の20件。原稿一覧で確認可能 |
+| GitHub確認サイトの設定対象 | 111体験 | 公開元19件＋batch-001〜007の92件。原稿の合計と同じ対象 |
 | 制作目標 | 約300体験 | 現在の111件をすべて採用する場合、残り189件。300職種ではない |
 
 自社資料の18大分類それぞれに、下書きを含めて関連する職種があります。全職種の網羅ではありません。[大分類の対応と未収録の候補](drafts/batch-007/review/coverage.md)で確認してください。
@@ -44,8 +43,8 @@
 | batch-003 | 10 | [読む](drafts/batch-003/manuscript.html) | [確認範囲](drafts/batch-003/REVIEW.md) | 含む |
 | batch-004 | 10 | [読む](drafts/batch-004/manuscript.html) | [確認範囲](drafts/batch-004/REVIEW.md) | 含む |
 | batch-005 | 10 | [読む](drafts/batch-005/manuscript.html) | [確認範囲](drafts/batch-005/REVIEW.md) | 含む |
-| batch-006 | 30 | [読む](drafts/batch-006/manuscript.html) | [確認範囲](drafts/batch-006/REVIEW.md) | 含まない |
-| batch-007 | 20 | [読む](drafts/batch-007/manuscript.html) | [確認範囲](drafts/batch-007/REVIEW.md) | 含まない |
+| batch-006 | 30 | [読む](drafts/batch-006/manuscript.html) | [確認範囲](drafts/batch-006/REVIEW.md) | 含む |
+| batch-007 | 20 | [読む](drafts/batch-007/manuscript.html) | [確認範囲](drafts/batch-007/REVIEW.md) | 含む |
 
 職業・題材の一覧は[制作台帳](docs/CONTENT-BATCHES.md)。batch-007は未収録職種を優先する20件です。[シーン画像一覧](drafts/batch-007/review/imageAssets.md)に、batch-006・007で使う7点と使用箇所をまとめています。すべての画像資産の総数ではありません。
 
