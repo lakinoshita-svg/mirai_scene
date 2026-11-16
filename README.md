@@ -141,7 +141,9 @@ pnpm test
 
 `npm run build:preview` は `config/preview.json` に指定したバッチと公開元を一時プロジェクトで合わせてビルドします。下書きJSONは `drafts/` が正本です。`src/content/careers/`、通常の `dist/`、導入用ZIPには下書きを入れません。確認サイトは検索エンジン向けに `noindex, nofollow` を設定しますが、URLを知っている人は閲覧できます。
 
-出力先は `tmp/previewBuild.json` の `output`。この出力で体験ページ・一覧・リンクを検証し、生成物をリポジトリ直下の対応する公開ファイルへ配置してコミット・pushします。`publish.ps1` は通常の `dist/` 用のため、このプレビューには使いません。掲載対象を増やす際は `config/preview.json` のバッチを明示します。確認サイトへの掲載は、実務監修や進路ナビ本番への公開承認を意味しません。
+出力先は `tmp/previewBuild.json` の `output`。掲載対象を増やす際は `config/preview.json` のバッチを明示します。確認サイトへの掲載は、実務監修や進路ナビ本番への公開承認を意味しません。
+
+`powershell -NoProfile -ExecutionPolicy Bypass -File publish.ps1 -PrepareOnly` は確認用ビルドを作り、リポジトリ直下の配信ファイルへ配置します。体験ページ・一覧・リンクを検証してから、`powershell -NoProfile -ExecutionPolicy Bypass -File publish.ps1` でコミット・pushします。このコマンドは作業フォルダーのGit対象の差分をまとめて扱うため、実行前に `git status` で対象を確認してください。ビルドやGit処理の失敗時は停止します。通常の `dist/` は導入用19件のため、GitHubへコピーしません。送信後はGitHub Pagesの配信完了と、ブラウザー上の一覧件数・追加表示を確認してください。
 
 学校検索は分野パラメーター付きの進路ナビ検索結果です。興味・分野の絞り込み、画像比較、選択ごとの解説、振り返りを実装しています。学校DBとの自動接続、運営用管理画面、閲覧時のAI生成は実装していません。実務監修は機能の有無とは別の確認工程です。企画方針は [PRODUCT.md](PRODUCT.md)、FVなどの画像生成記録は [ASSET-PROMPTS.md](ASSET-PROMPTS.md) を参照してください。
 
