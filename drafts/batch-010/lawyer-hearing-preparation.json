@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-hearing-preparation",
+  "order": 300,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "自分の言葉で、事実を伝える準備。",
+  "description": "裁判で話す内容を記憶と資料から確かめる。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "弁護士の仕事を参考にした架空の職場設定です。架空の相談で事実・伝聞・推測を整理する。証拠や発言の誘導をせず、秘密を守る。具体的な法的結論・法定期限・勝敗は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "記憶と資料を分ける",
+      "situation": "弁護士として民事事件で依頼者の説明準備を支えます。真実と異なる供述を作らず、覚えていないことは区別します。",
+      "question": "整理の軸は？",
+      "contextExplanation": "有利な筋書きを暗記させるのではなく、本人が経験した事実を確かめます。",
+      "insight": "何をどう知ったかを言葉にする",
+      "perspective": "自分で見たこと、後で資料を読んで知ったこと、人から聞いたことを分けると、記憶の範囲を正確に説明できます。",
+      "reflectionResponse": "「資料で読んだことを、自分が見たこととして話さないようにしたい。」",
+      "workConnection": "弁護士の訴訟に向けた事実確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "直接見た出来事",
+          "explanation": "経験した範囲を整理します。",
+          "benefit": "伝える根拠が明確になります。",
+          "caution": "聞いた話と混ぜません。"
+        },
+        {
+          "id": "option-2",
+          "label": "資料で確認したこと",
+          "explanation": "記録と記憶を分けます。",
+          "benefit": "認識の由来を説明できます。",
+          "caution": "資料を本人の記憶に置き換えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "曖昧な部分",
+          "explanation": "不確かな点を残します。",
+          "benefit": "推測を減らせます。",
+          "caution": "無理に答えを埋めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "質問の意味を確かめる",
+      "situation": "依頼者は緊張して、質問の意味が分からなくても答えてしまいそうだと話します。",
+      "question": "準備の重点は？",
+      "contextExplanation": "実際の手続に沿い、理解できない問いを確かめる方法を説明します。",
+      "insight": "質問の意味と記憶の不確かさを聞き分ける",
+      "perspective": "質問を理解できない時と、質問は分かるが覚えていない時は違います。それぞれを自分の言葉で伝えられるように準備します。",
+      "reflectionResponse": "「言葉の意味が分からない時に、急いでうなずかなくていいんだ。」",
+      "workConnection": "弁護士の依頼者への手続説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "一つずつ聞く練習",
+          "explanation": "質問の範囲を確認します。",
+          "benefit": "早合点を減らせます。",
+          "caution": "決まった回答を覚えさせません。"
+        },
+        {
+          "id": "option-2",
+          "label": "不明を伝える練習",
+          "explanation": "意味や記憶の不明を分けます。",
+          "benefit": "無理な回答を避けやすいです。",
+          "caution": "逃げるための言い方を教えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "流れを説明する",
+          "explanation": "誰が何を尋ねるかを案内します。",
+          "benefit": "見通しを持てます。",
+          "caution": "当日の展開を保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "準備内容を確かめる",
+      "situation": "資料との食い違いが見つかりました。弁護士は依頼者と根拠を確認し、法的な対応を検討します。",
+      "question": "確認の軸は？",
+      "contextExplanation": "事実を都合よくそろえず、違いの理由を調べます。",
+      "insight": "食い違いが生じた時点を探す",
+      "perspective": "作成日と出来事の日、その時知っていたことと後から知ったことを分けると、資料と説明の違いを検討できます。",
+      "reflectionResponse": "「日にちが違うだけでどちらかが嘘だと決めたくない。」",
+      "workConnection": "弁護士の主張と証拠の検討を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "日付の意味",
+          "explanation": "作成日と出来事の日を分けます。",
+          "benefit": "比較の誤解を探せます。",
+          "caution": "日付差だけで解決したとしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "資料の作成経緯",
+          "explanation": "誰が何のために作ったか確認します。",
+          "benefit": "読み方を検討できます。",
+          "caution": "出所だけで信用性を断定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "本人の認識の変化",
+          "explanation": "いつ何を知ったか聞きます。",
+          "benefit": "経緯を説明しやすいです。",
+          "caution": "有利な説明を誘導しません。"
+        }
+      ]
+    }
+  ]
+}

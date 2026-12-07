@@ -1,0 +1,136 @@
+{
+  "slug": "aircraft-mechanic-cabin-report",
+  "order": 287,
+  "name": "航空整備士",
+  "category": "航空",
+  "entryTitle": "客室の気づきを、整備の情報へ。",
+  "description": "客室からの報告を整備作業へつなげる。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "航空整備",
+    "航空工学"
+  ],
+  "learningIds": [
+    "aviation"
+  ],
+  "learning": "航空整備では技術資料を読み、対象と手順を正確に確認する力を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "航空整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
+    "checkedAt": "2026-11-19",
+    "background": "航空整備士の仕事を参考にした架空の職場設定です。有効な技術資料・対象・適用範囲・作業権限を確認する。部品や工具の独自代用、未承認の手順変更、個人の運航可否判断は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "報告を具体化する",
+      "situation": "航空整備士です。客室の照明に関する報告が届きました。所定の点検を行い、運航への影響は権限を持つ担当が判断します。",
+      "question": "聞き取りの重点は？",
+      "contextExplanation": "『つかない』だけで原因を決めず、位置・状況・再現性を確認します。",
+      "insight": "客室で見た現象を整備側に伝える",
+      "perspective": "位置、発生時の状況、見えた状態を聞き分けると、報告した人に原因の診断を求めずに点検の情報を集められます。",
+      "reflectionResponse": "「「つかなかった」と「途中で消えた」なら、聞きたいことが違う。」",
+      "workConnection": "航空整備士の整備対象の状態確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "発生した位置",
+          "explanation": "対象を正確に特定します。",
+          "benefit": "取り違えを減らせます。",
+          "caution": "機体情報との照合も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "発生した場面",
+          "explanation": "いつ気づいたかを聞きます。",
+          "benefit": "条件を整理できます。",
+          "caution": "記憶だけで原因は確定できません。"
+        },
+        {
+          "id": "option-3",
+          "label": "見えた状態",
+          "explanation": "点灯の様子を具体的に聞きます。",
+          "benefit": "点検の手がかりになります。",
+          "caution": "報告者に診断を求めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "点検結果を共有",
+      "situation": "所定の点検を行いましたが、客室で報告された照明の状態はその場では再現しませんでした。確認できた範囲を責任者へ報告します。",
+      "question": "説明の軸は？",
+      "contextExplanation": "再現しないことと不具合がないことは別です。未確認条件を残します。",
+      "insight": "再現しなかった時の条件を伝える",
+      "perspective": "点検時に現象が出なくても、客室からの報告は残ります。試した条件と、確かめられていない場面を明示して報告します。",
+      "reflectionResponse": "「見つからなかった時こそ、どんな条件で見たかを残したい。」",
+      "workConnection": "航空整備士の整備結果の報告を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "試した条件",
+          "explanation": "点検の範囲を示します。",
+          "benefit": "確認の限界が分かります。",
+          "caution": "試していない条件を含めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "報告との違い",
+          "explanation": "状況を並べます。",
+          "benefit": "追加確認を相談できます。",
+          "caution": "報告者の勘違いと決めつけません。"
+        },
+        {
+          "id": "option-3",
+          "label": "未確認事項",
+          "explanation": "残る疑問を明示します。",
+          "benefit": "判断の材料になります。",
+          "caution": "処置は所定の判断に従います。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次へ残す情報",
+      "situation": "必要な判断・処置を経て記録を整えます。同じ報告があった時に参照できるようにします。",
+      "question": "残し方の重点は？",
+      "contextExplanation": "個人の記憶に頼らず、機体と対象、実施内容を結びます。",
+      "insight": "同じ場所からの次の報告につなげる",
+      "perspective": "機体・位置・時系列を結ぶと、別の日の似た報告が同じ対象に関係するかを確かめられます。",
+      "reflectionResponse": "「同じ「客室の照明」でも、場所が違えば別の記録かもしれない。」",
+      "workConnection": "航空整備士の継続整備の記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "対象別に結ぶ",
+          "explanation": "位置と機器を特定します。",
+          "benefit": "関連記録を追えます。",
+          "caution": "似た部位と混同しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "時系列に整理",
+          "explanation": "報告から対応まで残します。",
+          "benefit": "経緯が分かります。",
+          "caution": "推測と事実を分けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "照会結果を対応",
+          "explanation": "判断と実施をつなぎます。",
+          "benefit": "根拠を確認できます。",
+          "caution": "過去の判断をそのまま流用しません。"
+        }
+      ]
+    }
+  ]
+}

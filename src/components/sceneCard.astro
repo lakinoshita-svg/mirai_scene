@@ -16,8 +16,9 @@ const { career:c, scene:s, index } = Astro.props;
     {c.brief && index===0 && <div class="brief"><strong>今回のミッション</strong><p>{c.mission}</p><dl><dt>役割</dt><dd>{c.brief.role}</dd><dt>相手</dt><dd>{c.brief.audience}</dd><dt>目的</dt><dd>{c.brief.goal}</dd><dt>条件</dt><dd>{c.brief.constraint}</dd></dl></div>}
     <span class="scene-kicker">あなたなら、どうする？</span>
     <h1 id={`scene-title-${index}`}>{s.title}</h1><p>{s.situation}</p>
-    {s.image && <img class="scene-image" src={sitePath(s.image.src)} alt={s.image.alt} width="1536" height="1024" loading={index===0?'eager':'lazy'} />}
-    {s.comparison && <><div class="comparison">{s.comparison.map(img => <figure><a href={sitePath(img.src)} target="_blank" rel="noopener" aria-label={`${img.caption}を別タブで拡大`}><img src={sitePath(img.src)} alt={img.alt} width="1536" height="1024" loading="lazy" /></a><figcaption>{img.caption}</figcaption></figure>)}</div><p class="fine-print">画像を押すと、別タブで大きく見られます。</p></>}
+    {s.image && <a class="scene-image-link" href={sitePath(s.image.src)} target="_blank" rel="noopener" aria-label={`${s.title}の画像を別タブで拡大`}><img class="scene-image" src={sitePath(s.image.src)} alt={s.image.alt} width="1536" height="1024" loading={index===0?'eager':'lazy'} decoding="async" /></a>}
+    {s.comparison && <div class="comparison">{s.comparison.map(img => <figure><a href={sitePath(img.src)} target="_blank" rel="noopener" aria-label={`${img.caption}を別タブで拡大`}><img src={sitePath(img.src)} alt={img.alt} width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>{img.caption}</figcaption></figure>)}</div>}
+    {(s.image || s.comparison) && <p class="fine-print">画像を押すと、別タブで大きく見られます。</p>}
     <form data-scene-form={index}>
       <fieldset class="scene-options" disabled><legend class="question">{s.question}</legend><div class="options">{s.options.map((o,i)=><div class="choice-control"><input type="radio" name={`scene-${index}`} id={`scene-${index}-${o.id}`} value={i} required /><label class="option" for={`scene-${index}-${o.id}`}><span class="option-letter">{String.fromCharCode(65+i)}</span><span>{o.label}</span></label></div>)}</div></fieldset>
       <div class="actions" data-explain-actions><button class="primary explainAction" type="submit" disabled data-explain>この選択の視点を見る <ActionArrow /></button></div>
@@ -39,6 +40,8 @@ const { career:c, scene:s, index } = Astro.props;
   .experience-top > span:last-child { flex-shrink:0; white-space:nowrap; margin-left:auto; }
   /* 観察に使う写真は全体を残す。固定高のcoverで判断材料を切り落とさない。 */
   .scene-image { height:auto; object-fit:contain; }
+  /* 図の細部はスマートフォンでも確認できるよう、比較画像と同じ拡大方法を使う。 */
+  .scene-image-link { display:block; }
   /* 選択中の項目はhidden。表示中の2項目の間だけに区切りを置く。 */
   .other-choices > section:not([hidden]) ~ section:not([hidden]) { border-top:1px solid var(--line);margin-top:var(--space-3);padding-top:var(--space-3); }
 </style>

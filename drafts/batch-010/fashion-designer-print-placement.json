@@ -1,0 +1,140 @@
+{
+  "slug": "fashion-designer-print-placement",
+  "order": 261,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "柄の置き場所で、服の表情が変わる。",
+  "description": "生地の柄と衣服の形の関係を考える。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "ファッションデザイナーの仕事を参考にした架空の職場設定です。型紙を作るパタンナー、縫製・生地・品質担当と協働する。衣服の印象と着用感を分け、体形を評価する言葉や未検証の性能保証を使わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "柄をどう生かす",
+      "situation": "柄のある生地でシャツを企画します。模様の使い方の方針を考える段階で、図案そのものを選ぶ問題ではありません。",
+      "question": "どこを軸にする？",
+      "contextExplanation": "平らな生地と服になった状態では見え方が違います。",
+      "insight": "着たときに柄をどう見せるか決める",
+      "perspective": "平らな生地の柄は、体に沿って曲がったり襟で折れたりします。見せたい部分を決めて配置を考えます。",
+      "reflectionResponse": "「シャツを平らに置いた時と着た時で、柄が変わって見える。」",
+      "workConnection": "ファッションデザイナーの衣服の意匠設計を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "正面のまとまり",
+          "explanation": "左右の前身頃を合わせた時の柄のつながりを考えます。",
+          "benefit": "主な見え方を整えられます。",
+          "caution": "横や背中も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "動いた時の変化",
+          "explanation": "曲がりや重なりを考えます。",
+          "benefit": "着用時の表情を検討できます。",
+          "caution": "静止時の印象も大切です。"
+        },
+        {
+          "id": "option-3",
+          "label": "部分使い",
+          "explanation": "襟などに柄を置く案です。",
+          "benefit": "アクセントを作れます。",
+          "caution": "柄の魅力が弱くなる場合があります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "縫い目をまたぐ",
+      "situation": "パタンナー（型紙を作る担当）と試作を確認すると、縫い目のところで柄が途切れます。材料の使用量にも制約があります。",
+      "question": "検討の軸は？",
+      "contextExplanation": "柄を合わせる範囲と生地の使い方を製造担当と相談します。",
+      "insight": "縫い目で柄を合わせる場所を選ぶ",
+      "perspective": "図のように縫い目で丸柄が途切れる時は、必ず合わせる位置と、あえて切り替える位置を決めます。",
+      "reflectionResponse": "「柄がずれる場所を、逆に見せ場にできるか考えてみたい。」",
+      "workConnection": "ファッションデザイナーのパターンと意匠の調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "目立つ所を優先",
+          "explanation": "正面など、着た時に最も目に入る縫い目を選びます。",
+          "benefit": "狙った印象を保てます。",
+          "caution": "他の箇所の見え方も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "切替を表現にする",
+          "explanation": "縫い目を境に柄が変わることを、意図の伝わる配置にします。",
+          "benefit": "別の魅力を作れます。",
+          "caution": "偶然のずれに見えない検討が必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "柄の大きさを再検討",
+          "explanation": "生地担当と条件を相談します。",
+          "benefit": "形と合わせやすくなる可能性があります。",
+          "caution": "費用や供給条件が変わります。"
+        }
+      ],
+      "image": {
+        "src": "assets/garmentSeamPattern.webp",
+        "alt": "白地に紺の丸柄がある生地。中央の縫い目を境に、丸柄の位置がずれて途切れているイメージ。"
+      }
+    },
+    {
+      "id": "scene-3",
+      "title": "製造へ意図を渡す",
+      "situation": "試作を経て方針が決まりました。生産担当に、揃える所と許容する違いを説明します。",
+      "question": "資料の重点は？",
+      "contextExplanation": "一枚の見本だけに頼らず、判断の基準を共有します。",
+      "insight": "量産で迷う境目を共有する",
+      "perspective": "揃える位置を図で指定し、見本と許容範囲を合わせて示すと、サイズが変わっても判断を共有できます。",
+      "reflectionResponse": "「一着だけなら伝わる柄を、別のサイズでも届けてみたい。」",
+      "workConnection": "ファッションデザイナーの製造との連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "重点箇所の図",
+          "explanation": "見る位置を示します。",
+          "benefit": "確認しやすいです。",
+          "caution": "図の縮尺と実物の差に注意します。"
+        },
+        {
+          "id": "option-2",
+          "label": "見本との比較",
+          "explanation": "見本で縫い目の位置を示し、サイズが違う場合も確認します。",
+          "benefit": "意図を合わせられます。",
+          "caution": "一着だけで全サイズを代表させません。"
+        },
+        {
+          "id": "option-3",
+          "label": "許容範囲の確認",
+          "explanation": "品質担当と判断をそろえます。",
+          "benefit": "曖昧な判断を減らせます。",
+          "caution": "独断で品質条件を緩めません。"
+        }
+      ]
+    }
+  ]
+}

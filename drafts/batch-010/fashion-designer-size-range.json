@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-size-range",
+  "order": 262,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "サイズが変わっても、意図を届ける。",
+  "description": "衣服のサイズ展開と見え方を検討する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "ファッションデザイナーの仕事を参考にした架空の職場設定です。型紙を作るパタンナー、縫製・生地・品質担当と協働する。衣服の印象と着用感を分け、体形を評価する言葉や未検証の性能保証を使わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "どこを保つ服か",
+      "situation": "同じ服を複数サイズで展開します。デザイナーとして、パタンナー（型紙を作る担当）とサイズごとの見え方を確認します。",
+      "question": "共有する重点は？",
+      "contextExplanation": "単純に全寸法を同じ割合で変えるとは限りません。身体を良し悪しで評価しません。",
+      "insight": "サイズを越えて残したい特徴を決める",
+      "perspective": "輪郭、襟の見え方、動くゆとりを言葉にすると、型紙の担当者と何を優先するか相談できます。",
+      "reflectionResponse": "「全部を同じ割合で大きくしたら、同じ印象にはならないのか。」",
+      "workConnection": "ファッションデザイナーのデザイン意図の共有を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "全体の輪郭",
+          "explanation": "狙うシルエットを示します。",
+          "benefit": "調整の方向を合わせられます。",
+          "caution": "着心地も検証します。"
+        },
+        {
+          "id": "option-2",
+          "label": "特徴となる部分",
+          "explanation": "基準のサイズで、襟のどこが印象を作っているかを示します。",
+          "benefit": "優先する箇所が分かります。",
+          "caution": "一部分だけを孤立させません。"
+        },
+        {
+          "id": "option-3",
+          "label": "使う場面",
+          "explanation": "動きや重ね方を示します。",
+          "benefit": "必要なゆとりを考えられます。",
+          "caution": "個人差を一つの体形で代表させません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "試着で差を知る",
+      "situation": "同意を得た試着協力者と確認します。着用感を聞き、パタンナーと形を検討します。",
+      "question": "確認の軸は？",
+      "contextExplanation": "寸法表と本人の感覚を合わせます。合わないことを着る人の問題にしません。",
+      "insight": "試着する人を通して服を見直す",
+      "perspective": "服の寸法だけでは動いた時の負担は分かりません。どの動きでどこがつらいかを、試着した本人に聞きます。",
+      "reflectionResponse": "「体に合わなかった時、服のどこを工夫できるか考えたい。」",
+      "workConnection": "ファッションデザイナーのサイズ別の試作評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "動きの制限",
+          "explanation": "腕を前に出すなど普段の動きで、どこが動かしにくいかを聞きます。",
+          "benefit": "必要な調整を探せます。",
+          "caution": "動きを強制しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "意匠の見え方",
+          "explanation": "位置や割合を比べます。",
+          "benefit": "デザインの意図を確かめられます。",
+          "caution": "好みの違いも聞きます。"
+        },
+        {
+          "id": "option-3",
+          "label": "着脱のしやすさ",
+          "explanation": "着る過程を確認します。",
+          "benefit": "使う時の課題が分かります。",
+          "caution": "一人の結果を全員へ広げません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "サイズ情報を伝える",
+      "situation": "製品の寸法と試着で分かった点を、販売担当と共有します。",
+      "question": "何を整理する？",
+      "contextExplanation": "似合う体形を決めつけず、本人が選ぶための情報にします。",
+      "insight": "自分の服と比べられる情報を作る",
+      "perspective": "実寸に測った場所を添えると、買う人が手持ちの服と対応させられます。着心地は試着で確かめる点として示します。",
+      "reflectionResponse": "「サイズの記号だけより、自分の服と比べられる説明が欲しい。」",
+      "workConnection": "ファッションデザイナーの商品情報の共有を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "実寸の見方",
+          "explanation": "袖丈や身幅を、どこからどこまで測った値か示します。",
+          "benefit": "手持ちの服と比較できます。",
+          "caution": "寸法だけで着心地は分かりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "形の特徴",
+          "explanation": "ゆとりを持たせた所を説明します。",
+          "benefit": "選択の手がかりになります。",
+          "caution": "体形への評価語を避けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "試着時の確認点",
+          "explanation": "動きや丈の見方を示します。",
+          "benefit": "本人の確認を支えます。",
+          "caution": "試着できない場合の案内も必要です。"
+        }
+      ]
+    }
+  ]
+}

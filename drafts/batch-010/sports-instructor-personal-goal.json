@@ -1,0 +1,137 @@
+{
+  "slug": "sports-instructor-personal-goal",
+  "order": 238,
+  "name": "スポーツインストラクター",
+  "category": "スポーツ",
+  "entryTitle": "続けたい理由から、練習を考える。",
+  "description": "本人の目的に合わせて練習の目標を整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "体育学",
+    "健康科学",
+    "スポーツ指導"
+  ],
+  "learningIds": [
+    "sports"
+  ],
+  "learning": "運動の学びは、動きを観察し、本人と目標を考える指導にもつながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "スポーツインストラクター",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/120",
+    "checkedAt": "2026-11-19",
+    "background": "スポーツインストラクターの仕事を参考にした架空の職場設定です。専門範囲内の初心者向け教室を想定。安全・負荷の確認は全案共通。痛みへの診断や治療はせず、上達や健康効果を保証しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "目標の言葉をほどく",
+      "situation": "健康な成人の一般的な運動相談です。必要な体調確認を行い、医療判断が必要なら専門職へつなぎます。本人は『体を動かす習慣がほしい』と話します。",
+      "question": "何を聞く？",
+      "contextExplanation": "体重などの数字を勝手に目標にせず、本人の目的を具体化します。",
+      "insight": "運動を続けたい理由を形にする",
+      "perspective": "「習慣にしたい」の中には、楽しい時間がほしい、生活の中で無理なく動きたいなど違う願いがあります。",
+      "reflectionResponse": "「回数を決める前に、運動でどんな時間を作りたいか話したい。」",
+      "workConnection": "スポーツインストラクターの目的の聞き取りを扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "楽しめる動き",
+          "explanation": "以前またやりたいと思った動きを聞きます。",
+          "benefit": "始める入口を探せます。",
+          "caution": "好きでも負荷の確認は必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "使える時間",
+          "explanation": "移動や準備を含めて使えそうな時間を一緒に探ります。",
+          "benefit": "続けられる計画に近づきます。",
+          "caution": "空き時間を全て運動にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "実感したい変化",
+          "explanation": "どんな日常を過ごせたらうれしいか、本人の言葉で聞きます。",
+          "benefit": "目標の意味を共有できます。",
+          "caution": "効果は保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "目標を小さく置く",
+      "situation": "本人の目的と安全な運動範囲を確認しました。最初の目標を一緒に選びます。",
+      "question": "何を目印にする？",
+      "contextExplanation": "成果だけでなく取り組みも振り返れる目標にします。",
+      "insight": "自分で振り返れる目印を選ぶ",
+      "perspective": "参加できた日、試せた動き、楽しかった瞬間のどれなら本人が振り返りやすいかを一緒に決めます。",
+      "reflectionResponse": "「何が上手になったか以外にも、続いたと分かる目印がある。」",
+      "workConnection": "スポーツインストラクターの練習計画の相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "参加する機会",
+          "explanation": "次に参加できそうな日を予定に入れます。",
+          "benefit": "行動のきっかけになります。",
+          "caution": "予定変更も認めます。"
+        },
+        {
+          "id": "option-2",
+          "label": "覚えたい動き",
+          "explanation": "一回の練習で意識したい動きを一つ決めます。",
+          "benefit": "練習の目的が見えます。",
+          "caution": "上達の速さは人によります。"
+        },
+        {
+          "id": "option-3",
+          "label": "楽しかった場面",
+          "explanation": "帰る前に楽しかった場面を一つ思い出してもらいます。",
+          "benefit": "続けたい内容を探せます。",
+          "caution": "楽しさだけで負荷を決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "計画を調整する",
+      "situation": "数回後、仕事が忙しく参加できない週がありました。本人は続けたいと話します。",
+      "question": "どこを見直す？",
+      "contextExplanation": "欠席を意欲不足と決めつけず、生活に合う形を探します。",
+      "insight": "生活に合わせて続け方を組み直す",
+      "perspective": "通えなかった理由が勤務時間なら、意欲を測るより、時間帯や期間を動かせるかを相談できます。",
+      "reflectionResponse": "「休んだ週があっても、自分の続け方を探し直せる。」",
+      "workConnection": "スポーツインストラクターの継続を支える指導を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "通う時間帯",
+          "explanation": "勤務と移動を含めて、別の教室枠に通えるかを聞きます。",
+          "benefit": "参加機会を保てます。",
+          "caution": "移動の負担も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "一回の内容",
+          "explanation": "準備と整理運動を含め、短い時間で成り立つ内容を選びます。",
+          "benefit": "負担を抑えられます。",
+          "caution": "必要な準備や整理運動は省きません。"
+        },
+        {
+          "id": "option-3",
+          "label": "目標の期間",
+          "explanation": "最初の期限をいったん置き、生活に合わせた期間を相談します。",
+          "benefit": "焦りを減らせます。",
+          "caution": "目的自体も再確認します。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-account-question",
+  "order": 272,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "会計の疑問を、確かな説明へ。",
+  "description": "料金の問い合わせを役割に沿って確認する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務の学びでは、診療の記録と請求明細の対応を確かめ、窓口で分かる言葉にして伝える力を養います。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "医療事務の仕事を参考にした架空の職場設定です。文書内容の医学的判断、診療の順番・必要性は医療職へつなぐ。旧い保険証手順、診療報酬の具体的な金額や点数は転用しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "疑問の場所を聞く",
+      "situation": "医療事務の窓口で『前回と金額が違う』と質問を受けました。本人確認とプライバシーを守り、記録を確認します。",
+      "question": "何を聞く？",
+      "contextExplanation": "金額の違いから誤りとも正当とも即断しません。医療判断は医師へ確認します。",
+      "insight": "患者が何と何を比べているかを聞く",
+      "perspective": "前回の受診日、明細の項目、知りたいことを合わせると、金額差が生じた範囲を調べられます。",
+      "reflectionResponse": "「同じ「違う」でも、合計なのか一項目なのかで調べ方が変わる。」",
+      "workConnection": "医療事務の会計の問い合わせ対応を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "比べている受診日",
+          "explanation": "対象の会計を特定します。",
+          "benefit": "比較の行き違いを減らせます。",
+          "caution": "日付だけで理由は分かりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "気になる明細項目",
+          "explanation": "疑問の場所を確認します。",
+          "benefit": "必要な確認を絞れます。",
+          "caution": "専門用語の理解を前提にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "知りたい内容",
+          "explanation": "金額か手続かを聞きます。",
+          "benefit": "説明の目的を合わせられます。",
+          "caution": "質問を一つに限定しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "記録と照合する",
+      "situation": "対象が分かりました。最新の院内手順と適用ルールに沿って、請求内容を確認します。",
+      "question": "整理の軸は？",
+      "contextExplanation": "請求内容は、該当する受診日の記録と、その時点で適用されるルールを照合して確かめます。診療上の判断が必要な疑問は医療職に確認します。",
+      "insight": "明細の差を診療記録と照らす",
+      "perspective": "明細に違う項目があっても、その理由は差額だけでは分かりません。院内の記録と対応を確かめます。",
+      "reflectionResponse": "「数字が合うことと、その項目が正しく登録されたことは別なんだ。」",
+      "workConnection": "医療事務の会計内容の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "明細と登録の対応",
+          "explanation": "請求明細の項目が院内の記録と対応するかを確認します。",
+          "benefit": "入力の食い違いを探せます。",
+          "caution": "診療の有無は記録で確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "前回との差",
+          "explanation": "異なる項目を整理します。",
+          "benefit": "金額差の手がかりになります。",
+          "caution": "違いだけで理由を推測しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認が必要な項目",
+          "explanation": "医療職や責任者へ照会します。",
+          "benefit": "役割を越えずに調べられます。",
+          "caution": "回答までの見通しも伝えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "分かる言葉で返す",
+      "situation": "確認が済み、院内手順に沿って説明できる情報がそろいました。誤りがあれば所定の訂正を行います。",
+      "question": "説明の形は？",
+      "contextExplanation": "明細の意味を伝え、納得を強要せず質問の時間を残します。",
+      "insight": "最初の疑問に届く順で説明する",
+      "perspective": "患者が比べた二つの項目に戻って説明すると、聞きたかったことに答えたかをその場で確かめられます。",
+      "reflectionResponse": "「明細を上から全部読むより、自分が気にした行から説明してほしい。」",
+      "workConnection": "医療事務の会計案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "疑問の項目から",
+          "explanation": "最初の質問に答えます。",
+          "benefit": "知りたいことへ近づけます。",
+          "caution": "全体の金額との関係も示します。"
+        },
+        {
+          "id": "option-2",
+          "label": "前回との違いから",
+          "explanation": "確認できた差を説明します。",
+          "benefit": "比較で理解しやすいです。",
+          "caution": "医療上の必要性は医師へつなぎます。"
+        },
+        {
+          "id": "option-3",
+          "label": "明細の読み方から",
+          "explanation": "項目の見方を案内します。",
+          "benefit": "今後の確認に使えます。",
+          "caution": "説明を長くしすぎません。"
+        }
+      ]
+    }
+  ]
+}

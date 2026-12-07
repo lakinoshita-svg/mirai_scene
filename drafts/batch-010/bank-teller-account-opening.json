@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-account-opening",
+  "order": 276,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "口座を作る前に、使い方を聞く。",
+  "description": "口座開設の案内を目的と手続から整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の学びは、取引の仕組みと正確な事務処理につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "銀行窓口担当者の仕事を参考にした架空の職場設定です。銀行ごとの本人確認・受付手順に従う。相続の権利判断は担当窓口等へつなぎ、一律の必要書類・手数料・発行期日を断定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "使う目的を聞く",
+      "situation": "銀行窓口で口座開設の相談です。本人確認、取引目的等の所定確認は必ず行います。金融商品の勧誘を前提にはしません。",
+      "question": "案内の入口は？",
+      "contextExplanation": "同じ口座でも利用目的は異なります。不要な商品を足さず、必要な機能を確認します。",
+      "insight": "よく使う場面から口座の案内を選ぶ",
+      "perspective": "給与を受け取りたい人と、現金を近くで扱いたい人では、同じ口座でも先に知りたい機能が違います。",
+      "reflectionResponse": "「自分がいつ使いたいかを話すと、必要な説明が絞れそう。」",
+      "workConnection": "銀行窓口担当者の口座開設の相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "入出金の場面",
+          "explanation": "給与受取などの用途を聞きます。",
+          "benefit": "必要な機能を案内できます。",
+          "caution": "利用可否は銀行の条件で確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "利用する場所",
+          "explanation": "窓口や機器の希望を聞きます。",
+          "benefit": "使い方を考えられます。",
+          "caution": "近さだけで費用は決まりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "操作の不安",
+          "explanation": "困りそうな所を尋ねます。",
+          "benefit": "説明を合わせられます。",
+          "caution": "年齢で操作能力を決めつけません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "必要な準備を案内",
+      "situation": "正式な手続条件を確認しました。必要書類や受付方法は銀行・状況によって異なります。",
+      "question": "伝える重点は？",
+      "contextExplanation": "全国共通の書類を勝手に決めず、現行の銀行の案内を使います。",
+      "insight": "その人の条件に合う手続を案内する",
+      "perspective": "受付方法に合った正式な準備物を示すと、本人が今用意できるものと、来店前に確認することを分けられます。",
+      "reflectionResponse": "「自分が選んだ受付方法で使える書類が知りたい。」",
+      "workConnection": "銀行窓口担当者の手続案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "準備する物の一覧",
+          "explanation": "該当する案内を示します。",
+          "benefit": "不足を確認できます。",
+          "caution": "一覧だけで本人確認を済ませません。"
+        },
+        {
+          "id": "option-2",
+          "label": "手続の順番",
+          "explanation": "受付から完了までを示します。",
+          "benefit": "見通しを持てます。",
+          "caution": "完了時期を無条件に約束しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "不明点の確認先",
+          "explanation": "問い合わせ方法を伝えます。",
+          "benefit": "再来店前に確認できます。",
+          "caution": "個人情報を不用意に送らせません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "利用開始を支える",
+      "situation": "口座が開設され、所定の利用案内をします。暗証番号や認証情報は本人が管理します。",
+      "question": "説明の軸は？",
+      "contextExplanation": "操作を代行して秘密情報を預かるのではなく、本人が安全に利用できるよう案内します。",
+      "insight": "本人が自分で使い始められるようにする",
+      "perspective": "使いたい機能から操作の流れを説明し、費用や困った時の連絡先も公式案内で確かめられるようにします。",
+      "reflectionResponse": "「最初にしたいことが一人でできたら、次も使えそう。」",
+      "workConnection": "銀行窓口担当者の利用方法の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "よく使う操作",
+          "explanation": "秘密情報を尋ねず、本人がよく使う操作を案内用の資料で示します。",
+          "benefit": "最初の利用を想像できます。",
+          "caution": "実取引の操作は慎重に確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "費用の確認方法",
+          "explanation": "正式な料金案内を示します。",
+          "benefit": "利用条件を確認できます。",
+          "caution": "手数料を固定値で覚えさせません。"
+        },
+        {
+          "id": "option-3",
+          "label": "困った時の窓口",
+          "explanation": "公式の連絡先を伝えます。",
+          "benefit": "自己判断で迷いにくくなります。",
+          "caution": "不審な連絡と区別する案内も必要です。"
+        }
+      ]
+    }
+  ]
+}

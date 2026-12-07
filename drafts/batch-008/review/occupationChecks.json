@@ -1,0 +1,3340 @@
+{
+  "batchId": "batch-008",
+  "reviewType": "twoPassSelfReview",
+  "passes": {
+    "occupational": {
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "各体験の役割、担当範囲、連携する相手を原稿の参照資料に照合。隣接する職種の分担も確認。"
+    },
+    "editorial": {
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "全3場面を順に精読し、問い、各案の行動・説明・期待できる点・懸念点、振り返りが場面の条件に対応するか確認。"
+    }
+  },
+  "limitations": [
+    "独立レビュー、実務経験者による確認、高校生の試読、公開承認は未実施。",
+    "出典は職業の業務の根拠であり、架空の場面の手順や各案の効果を実証するものではない。",
+    "専門判断の具体値や処置は扱わない。医療・法律・金融・航空等の原稿は該当分野の担当者による確認を要する。",
+    "学びIDと広告カテゴリーは既存の共通設定を使用。本番の学校検索結果と導入先の設定一致は別途確認する。"
+  ],
+  "entries": [
+    {
+      "slug": "physician-specialist-referral",
+      "sha256": "4bdb696eab808205eca56e4b0eaa47df07ea73f794347dd8f9e3fff041ac61e8",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/404",
+        "docs/editorial/company-career-material.txt：直接対応：12 医師。診察・診断・治療の概要。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "内科医が紹介の必要性を判断した後の診療情報提供であり、紹介適応を高校生に判定させない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "緊急度と紹介の要否を医師が判断済み。紹介先への問いと診療経過を伝える。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "相談点を短くすると焦点が伝わるが、根拠となる経過の省略にはつながらない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "時系列は紹介に至る流れを示す。相談目的の明示も必要という限界が付く。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "確認済みと未確認を分けるので継続評価の範囲が見える。検査の一律追加は勧めない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "内科医による検査資料の整理と医師間の共有の範囲。数値の診断的解釈は出題しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "検査日・原資料・検査条件と本文をそろえる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "日付順の整理で検査の時点が分かる。条件まで同じとは限らない点を明示。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "焦点の案内で資料を探しやすくし、原資料の添付と不利な情報の保持を両立する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "本文と添付資料の照合は転記の誤りを捉える。紹介理由の説明までは代替しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "内科医が紹介目的を説明し患者の疑問に応える場面。受診先の診療結果を保証しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "病状と手続き、紹介後の診療について本人の不安を聞く。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "本人の言葉から心配の焦点を知るが、言語化を急がせないという配慮がある。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "確認済みの当日案内は未知の場所への疑問を具体化する。待ち時間等の未確認事項は確約しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "情報共有の予定を説明して診療のつながりを示す。未確定の方針や担当とは区別している。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nurse-personal-care-support",
+      "sha256": "10f52a9923b1b43e385d91107f3c006c0549bae5d066d8b52eb35aa95f9f004b",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/156",
+        "docs/editorial/company-career-material.txt：直接対応：12 看護師。療養上の世話と診療の補助。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "看護師の清潔保持と療養上の世話に対応し、体調と活動制限の確認を済ませている。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "清潔援助で本人が顔を拭く希望と疲れ・中断の意思を確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "希望する範囲を決めることで本人の意思を生かす。希望だけで任せず状態も見る。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "負担のある動きを聞くと支援箇所を絞れる。言葉だけに頼らず観察で補う。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "中断の合図は途中の調整を助ける。状態確認の責任を患者へ移さない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "病棟看護師による療養環境と尊厳への配慮。不要な露出の防止は選択肢によらず行う。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "人目を避ける配慮は共通で、時間・声かけ・物品を選べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "出入りの少ない時刻の相談は落ち着きにつながるが、病棟の必要な予定とも調整する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "事前の声かけで動きを見通せる。目隠しそのものの代わりにはならない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "覆いと物品を整えることで露出や中断を減らせる。必要な観察も妨げない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "看護師の援助後の観察・記録・計画に対応。疲れへの必要な対応は実施済みの設定。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "本人の心地よさと疲れを両方記録し、次回の体調で見直す。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "疲れた場面を特定して援助量を検討するが、その動作だけを疲労原因とはしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "できてよかった動作は次の支援で大切にできる。次回の体調を優先する条件がある。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "休憩や範囲の相談で次回の見通しが持てる。当日にも計画を調整する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pharmacist-medicine-stock",
+      "sha256": "e5036e4ffa1d86124f75f074a69deb9e6244962029099ec6015af7e682c81f2e",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/158",
+        "docs/editorial/company-career-material.txt：直接対応：12 薬剤師。調剤、服薬指導、医薬品管理。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "病院薬剤師の医薬品在庫管理と記録に対応。病院固有の受入手順を一般的義務とはしていない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "製造番号と期限を数量・保管場所に結び付ける。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "製造番号と期限を数量に結ぶので納品を追える。入力と現物の二者照合も必要。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "場所と管理番号の対応は所在把握に役立つが、期限と数量の管理は別途必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "期限別の区別は滞留在庫を捉える。期限の近さだけで処方条件を無視しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "病院薬剤師の医薬品供給を支える在庫管理。具体的な用量や発注点を教える設問ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "使用量・納品日・期限は過不足を検討する異なる材料。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "使用量の幅を示すので変動が見える。過去実績を将来の使用と同一視しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "納期と診療予定の対応で供給時期を検討できる。予定外使用と納品遅延も残る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "期限と使用見込みを合わせて数量だけでは見えない余剰を捉える。必要な供給を削る案ではない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "薬剤師の品質管理の情報収集に限定。払い出し保留と連絡は架空病院の共通手順として明示。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "記録欠落時は払い出し保留・連絡済みで、品質判断の根拠を集める。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "別記録があれば空白期間を調べられるが、別記録自体の信頼性も評価する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "品目と条件の一覧で照会範囲を特定できる。使用可否までは一覧のみで決めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "既知と未知を分けた照会は必要な追加資料を集める。回答前の推測による払い出しはしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "care-worker-mealtime-environment",
+      "sha256": "bc16904d14c90cce5693ad046e2a17e460007bbf7e537fa0285db19829dcd44e",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+        "docs/editorial/company-career-material.txt：直接対応：14 介護福祉士。日常生活の援助。job tagの施設介護員は資格保有者に限定されない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "施設の介護福祉士による食事の生活援助。食形態や嚥下の評価ではなく計画内の食器配置に限定。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "お茶を自分で取る希望を確認し、支援計画内で配置を検討する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "本人の希望を聞けば慣れた配置を検討できる。食器同士の干渉や倒れやすさも見る。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "動作観察は言いにくい不便を拾えるが、本人の希望を推測だけで決めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "同意と計画の範囲で位置を試すため比較できる。無理な動きやこぼれを避ける条件がある。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "介護福祉士の生活環境調整であり、体調の変化は看護師に共有済み。環境だけで状態を説明しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "静かな席・会話・周囲の希望を調整し必要な観察を続ける。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "援助が届く静かな席で音を調整できるが、本人が孤立感を覚えないか確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "会話量を減らせば慣れた席に残れる。観察や呼び出しの機会は減らさない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "周囲も含めた相談で同席と静けさの両立を考える。一方的な我慢を求めない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "施設介護の観察記録とチーム共有に対応。食べ残しから疾病や固定した嗜好を判断しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "量だけでなく発言・配置・動作を区別して次の食事へ引き継ぐ。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "日時付きの本人の発言は次の確認材料になる。毎回の希望として固定しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "配置と援助量を含む動作記録は支援を相談する材料になる。毎回できるとは保証しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "席や会話の条件を観察事実として残す。静かさと食事量の因果を断定しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "medical-clerk-claim-review",
+      "sha256": "ad776adb401395a445086cc1d0224fc5477f6d06386d03849e03c4df17d983e2",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+        "docs/editorial/company-career-material.txt：直接対応：13 医療事務／医療秘書のうち受付・会計・請求の部分。秘書業務とは分ける。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "医療事務のレセプト点検に対応。実施内容の判断は医療職への確認に分けている。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "同名の検査二件を勝手に削らず実施記録・入力履歴・医療職に照会する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "実施記録との対応で由来を区別できる。記録があることと算定条件を満たすことは別とする。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "入力履歴は事務上の重複を調べる根拠になるが、実施回数を単独では確定しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "不明点をまとめて医療職へ聞くことで推測を避ける。回答後の反映確認も残す。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "job tagの返戻対応に直接対応。通知理由と個別の期限に従い、架空の一律ルールは作っていない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "個別の返戻通知に沿い該当欄・分担・期限を整理する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "通知と該当欄の対応は不要な訂正を防ぐ。意味不明の理由を推測処理しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "事務と医療職の確認を分けるので役割が明確になる。回答は全体で集約する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "確認待ちを含めて逆算するので遅れに備えられる。期限のために未確認内容を確定しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "医療事務が照会結果を提出明細に反映して点検する場面。支払結果は保証しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "患者と診療月、回答の反映、未解決事項を再提出前に照合する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "対象照合は別患者や別月への誤反映を捉える。項目内容まで保証しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "回答と該当欄の読み合わせは反映漏れを探す。曖昧な回答を勝手に補わない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "照会一覧で未解決を捉えられる。完了印だけでなく回答と根拠まで確かめる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "materials-research-film-requirements",
+      "sha256": "4d7054fbd74064afc112521583e3f4ec249c1570ac7b63ce63e219fa5fd6d91a",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/308",
+        "docs/editorial/company-career-material.txt：該当職種なし：11 スポーツ用品研究者は用途の限られた関連職であり、高分子研究全般の根拠にしない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "高分子材料研究者の用途に沿う研究課題設定に対応。文具包装の条件は架空の依頼である。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "袋の用途・力のかかり方・必要条件を試験の問いにする。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "重さや角の情報は負荷を試験へ結ぶが、輸送や開封の条件も必要になる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "既存の破損場面は解決課題を示すが、一例を全使用条件の代表にしない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "材料削減と維持性能を分ければ衝突時の軸になる。実現可能性は試験で確かめる。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "材料性質の評価と製品化検討の範囲。試験規格や装置操作を独自に教えていない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "引張り・角の接触・袋への加工・厚さの影響を区別する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "角の条件を再現するので別種の弱点を調べられるが、再現外の形や力には一般化できない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "袋の試作は加工部分も確認できる。材料と加工の寄与を分ける必要がある。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "厚さを変える比較は薄さと性能の関係を調べる。用途に合った同じ評価を行う条件がある。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "研究結果を開発チームへ共有する業務に対応。製品認証や環境性能の保証とは区別している。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "薄さだけで環境負荷全体や用途適合を保証しない。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "要求と結果の表で判断材料の有無が分かる。単なる合否記号に根拠を隠さない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "得意条件を示すことで用途との適合を議論できる。不利な結果も同じ基準で示す。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "未確認条件を次の試験目的にする。追加試作の費用と時間も含めて優先を相談する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mechanical-designer-maintenance-cover",
+      "sha256": "ef5092c20d2939aca938946b98246c88c29be89b7208c995d27df3cc274c61d2",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/262",
+        "docs/editorial/company-career-material.txt：該当職種なし：4の建築・CAD関連項目を機械設計の職務の代用にしない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "機械設計技術者が保守側の指摘を試作・図面へ反映する業務。停止と安全措置を共通前提にする。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "停止と安全措置後の交換部品と手・工具の通り道を調べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "保守動作の説明は図面外の空間を捉える。個人流ではなく所定の方法で照合する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "取り出す経路で寸法干渉を探せるが、手や工具の空間は別に確保する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "カバーの役割を整理すれば制約を共有できる。実際の作業性確認を代替しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "設置条件を含む機械設計の仕様調整。保護性能を維持した案の検討に限定する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "保護を保ち配置・開閉方向・部分開放の候補を比べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "配置側も相談すればカバー以外の解決が見える。通路と他設備への影響が残る。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "開く方向を変える案は壁の制約を避け得るが、新しい方向の作業空間も必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "分割して開ける案は動かす範囲を減らせる。部品数と組立工程の負担を示す。"
+            }
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/maintenanceCoverSpace.svg",
+            "purpose": "製品外側の保守空間を示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "製品外側の保守空間を示す。装置の横に壁があり、カバーを大きく開くと壁に重なる可能性がある模式図。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "機械設計と製造チームの図面検証。加工・組立の採否を設計者一人で決めない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "組立の順・工具の空間・強度への影響を製造と照合する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "工具範囲の照合で干渉を具体化できる。入ることと締結・検査ができることは区別する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "組立順序を追えば工程での対処を探せる。保守時にも成立するか別途見る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "固定位置の比較は強度と加工も検討できる。小さな移動でも関連部品を照合する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "auto-mechanic-tire-wear",
+      "sha256": "405f1b276e6dfe30d98bbdcdf75105dd5939949cf468902061e5e9fbcde16a3c",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+        "docs/editorial/company-career-material.txt：直接対応：2 自動車整備士。点検・整備・修理。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "自動車整備士の定期点検と測定に対応。走行可否や摩耗原因の即断は求めない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "摩耗の偏りを測定・全輪との比較・点検記録で調べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "場所別の測定で偏りが具体的になるが、原因まで値だけで決めない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "車両内の比較で偏りを捉えられる。同じ摩耗でも正常とみなさず基準評価を行う。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "以前の記録は経過を示す。欠けた期間を推測せず現在の測定を使う。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "整備士による使用状況の聞き取り。聞き取りを点検の代用や利用者への責任追及にしない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "走行条件・積載・感覚を聞き、使い方だけを原因にしない。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "走行場面で使用環境が見える。道の種類だけで摩耗原因を特定しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "積載の変化は車への条件を知る材料になる。車両の条件との照合も要る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "運転時の違和感は点検の注目点になる。自覚がなくても必要な点検は行う。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "整備士の点検結果と見積もりの顧客説明に対応し、作業は説明と同意後の共通条件。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "測定結果・整備理由・費用を対応させ利用者の同意を得る。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "測定箇所と値は整備の根拠を示すが、数値の意味と対応まで説明する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "作業と点検結果をつなぐと費用項目が理解しやすい。未確定の追加作業は分ける。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "疑問を聞けば理解や予定に合わせて補足できる。質問されない安全上の案内も行う。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "food-sales-restaurant-pack-size",
+      "sha256": "077524993f0ad793e7833c4b93a467761dc16613e7db7316e0913ed45ef5d2c8",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/527",
+        "docs/editorial/company-career-material.txt：該当職種なし：9 マーチャンダイザーは関連職。メーカー営業の根拠はjob tagで確認。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "食品メーカー営業の飲食店向け業務用食品提案。料理人の判断と製品の保存条件を尊重する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "ソースの消費量・保管・注文単位を店と照合する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「一皿に使う量と提供数を聞く」で扱う行動：料理人に実際の使用量と日ごとの提供数を聞き、消費量の幅を整理します。 期待できる点：必要な袋数を店の営業に合わせて考えられます。 確認が残る点：今後も同じ数が出るとは限らず、曜日や季節の差も確かめます。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「開封後の扱いと保管場所を確認する」で扱う行動：商品の条件を説明し、店の設備でどの単位なら管理できるか相談します。 期待できる点：買った後の保管まで含めた提案にできます。 確認が残る点：場所が足りても使い切れるとは限らず、使用量と合わせます。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「仕入れの頻度と最低注文量を整理する」で扱う行動：注文や配送の条件を示し、少量ずつ受け取る場合の手間と費用を話し合います。 期待できる点：大袋の単価だけに寄らない購入方法を比較できます。 確認が残る点：配送条件は確認できた内容で案内し、希望日に届くと先に約束しません。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "食品営業による試食・商品説明と料理人への提案支援。実際の調理は店と進める。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "試食と営業中の調理条件は異なり、味・工程・包装を料理人と確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "一皿で量と味を見るので原価検討につながる。試食一回で最終量を固定しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "調理の流れに当てはめると負担が見える。営業時間外の確認で時短を保証しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "開封から残量管理まで見ると包装の作業性が分かる。扱いやすさを理由に保存条件を変えない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "食品営業の見積もりと取引条件調整。分納や小口の可否は確認済みの範囲に限る。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "初回の量・分納・次の相談を合意し、予測と注文を分ける。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "少量の量と総費用で初回負担を把握できる。少量時の高い単価も示している。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "納品を分けると保管と受取負担を比較できる。分納費用と制約を省かない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "使用実績で再相談する時点を決めれば見込みを検証できる。欠品防止の保証とはしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "it-sales-service-renewal",
+      "sha256": "4e9d7a39382bbda0bd7ed409754c3ed5d19a8c69936b5ef32e885f92351fca92",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/452",
+        "docs/editorial/company-career-material.txt：該当職種なし：1 システムエンジニアは協働相手であり営業と開発を区別する。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "IT営業の導入後の利用状況把握と契約相談。顧客が許可した集計のみを使う。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "契約席数と利用記録を業務目的・制約・今後の予定から読む。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "業務目的と実態を照合するので必要利用を整理できる。古い導入目的を押し付けない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "使いづらさの確認は利用を支える案につながる。機能制約は技術者へ照会する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "将来予定を聞けば現在値だけの契約判断を避けられる。予定と確定事項、増減条件を分ける。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "SE等の技術担当と連携するIT営業の提案準備。営業が設定や安全性を独断で確定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "共有の困りごとを技術者と確認し、情報公開範囲を緩めず提案する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "困る画面の具体例は技術調査に役立つ。機密を避け、一例を全利用に一般化しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "現契約内の方法を調べれば追加購入なしの案も見える。機能の存在と社内規程適合を区別する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "費用と対応範囲の整理は顧客の比較材料になる。未確認機能や効果を見積前提にしない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "IT営業の見積提示と契約条件の説明に対応。個別サービスの制度を一般規則としない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "期間総額・支援分担・目的別の範囲で更新案を比較する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "期間費用は月額以外の負担を示す。従量部分は確定額と分け前提を示す。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "役割分担で契約後の作業が見える。支援の存在を問題解消の保証にしない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "目的別の比較は機能数より必要性を考えられる。短い表でも重要な制約を落とさない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "real-estate-sales-viewing-details",
+      "sha256": "c4db1c675d7b53711c5d804ae673ae2f7861f159fe35c799776d2aeb8dd0d0df",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/59",
+        "docs/editorial/company-career-material.txt：該当職種なし：建築やインテリアの原文で不動産営業の職務を代用しない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "不動産営業の内見案内と住まいの機能説明。採寸は許可済みで、搬入を単独で保証しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "机を置ける寸法・搬入・生活動線を許可内で確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "椅子や通路の余裕を見ることで使用後の姿が分かる。搬入経路は別途必要。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "経路寸法は運搬の制約を探す材料になる。必要に応じ運搬業者へ可否を確認する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "使う時間と動きを聞くと生活に合う配置を考えられる。現地確認の時間帯に限界がある。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "不動産営業による周辺情報提供。夜の騒音の断定や近隣の私生活の調査をさせない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "昼と夜を分け、再訪や公開情報を使い周辺環境を保証しない。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "再訪は近い時間帯を知る機会になるが、一日の状態を普段全体と同一視しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "施設や交通の情報は変動要因を示す。存在だけで騒音の程度を決めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "管理側の情報は現地観察を補える。無回答を問題なしの証拠としない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "営業が内見結果を比較資料にする業務。宅地建物取引士の法定説明を内見メモで代用しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "内見の記録と法定の重要事項説明を区別する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「希望ごとに現地の確認結果を並べる」で扱う行動：机の配置や環境など、お客さんが重視した項目を同じ順序でまとめます。 期待できる点：別の物件とも条件をそろえて比べやすくなります。 確認が残る点：比較表にない条件も判断に関係するため、追加の疑問を聞きます。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「採寸と確認日時を添えたメモを渡す」で扱う行動：許可された記録に、測った箇所と日時、測れていない箇所を示します。 期待できる点：数字や印象の前提をたどれる資料になります。 確認が残る点：採寸に誤差があり得ることや、環境が変わる点も説明します。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「問い合わせ中の事項をまとめる」で扱う行動：未回答の内容、確認先、返答の予定を分けて案内します。 期待できる点：何が分かれば次の判断ができるか整理できます。 確認が残る点：返答の期限や内容が未確定なら、その点を明示します。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "accountant-monthly-expense-analysis",
+      "sha256": "3e9a0e7b58b12076716bc5105559c79250949971462e62d331ae875960e20d71",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/430",
+        "docs/editorial/company-career-material.txt：直接対応：7 経理担当者。取引の記録・会計処理・決算。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "経理の月次集計と管理資料作成。会計処理や税務の具体的判断は責任者との確認に分ける。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "費用の増加を取引・拠点・対象期間に分けて確かめる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「費用の大きな取引から内訳を確かめる」で扱う行動：請求書などの根拠を見て、何の購入や利用に関する記録かを確認します。 期待できる点：合計を押し上げた取引を具体的に把握できます。 確認が残る点：少額でも件数が多い取引が影響するため、大きい金額だけで終えません。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「事業所ごとに費用を分けてみる」で扱う行動：計上先を確認し、新しい事業所と既存の事業所の費用を分けます。 期待できる点：事業の動きと費用の変化を対応させやすくなります。 確認が残る点：配分の方法が同じか確かめ、分けた数字だけで良し悪しを判断しません。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「どの期間の費用かを照らす」で扱う行動：請求書の対象期間と、帳簿に計上した期間を会社の方針に沿って確認します。 期待できる点：月の区切りによる見え方の違いを調べられます。 確認が残る点：支払日だけで期間を決めず、判断に迷う取引は責任者に確認します。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "経理が経営管理用の内訳を提示する範囲。補足分析と帳簿の変更を混同しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "開設関連・同一拠点・予算の比較は帳簿を変えない補足資料。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "継続費と開設関連を分けると次月を考えやすい。開設名目でも継続費用を含み得る。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "同じ拠点だけの比較で拠点数の影響を分けられる。活動量まで同一とは言わない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "予算前提と実績を並べれば差の理由を計画へ生かせる。予算超過を即無駄としない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "経理の月次報告に対応し、経営判断自体は会議側へ分ける。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "開設で説明できた差と確認中の増減を区別して報告する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "合計と主因で大きな動きが見える。残りの増減まで説明済みにはしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "見る費用と理由を提案すれば継続管理になる。管理項目を無制限に増やさない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "未確認事項と予定で情報がそろう見通しを示す。既知の数字の報告も省略しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hr-recruitment-job-description",
+      "sha256": "0d3645f554152255d4e02d6cd87df4c05515c68c787b28be2c73630938056ed3",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/432",
+        "docs/editorial/company-career-material.txt：該当職種なし：7の経理・秘書等を人事業務全般の根拠にしない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "人事の採用部門への聞き取りと求人準備。職務上の行動を整理し属性や性格で選別しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "採用部門の抽象的な希望を具体的な行動に置き換える。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "役立った行動の例は必要条件を言語化する材料になる。特定社員の性格を理想像にしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "最初と後の業務を分けると入社時条件を絞れる。将来の業務を隠さない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "迷う場面は判断や協働の条件を示す。難所だけで通常業務を覆わない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "人事の採用案内作成で、勤務条件は確認済み。必須表示はすべての案でそろえる。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "応募前の必須条件・仕事の一日・一緒に働く人は、応募者に示せる異なる手がかり。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "一日の流れは作業のつながりを伝える。繁忙期や月末には異なることを補う。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "協力相手の説明は分担を想像しやすくする。支援が常にあると過剰に約束しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "担当範囲と研修を分けるので事前経験と学習を区別できる。未整備の研修を約束しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "人事の応募者対応と部門との情報照合。質問数や採用効果の根拠のない数値を出さない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "問い合わせを分類し、現場に確認できる事例から募集情報を整える。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "具体例は電話等の作業を想像しやすくする。必須条件を埋もれさせないよう量を調整する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "共通FAQで個別の問い合わせ負担を減らせる。重要条件は本文にもそろえる。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "現場と案内の読み合わせで説明のずれを探せる。言い方だけでなく実態に照らす。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bank-teller-day-end-balance",
+      "sha256": "7b8c50a513d61fd317e1d7b05e1dd55c31a48a19977040328944f656ebea51be",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+        "docs/editorial/company-career-material.txt：該当職種なし：7の簿記・会計を銀行窓口の固有業務の根拠にしない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "銀行窓口事務の営業終了時の現金・取引高照合に直接対応。責任者報告は共通前提。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "繰越と受け払いを含む帳簿残高との照合。現金の差は保全・報告を前提に切り分ける。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「現金の集計内訳を確かめる」で扱う行動：所定の確認方法で、金種別の枚数と集計が一致しているか照合します。 期待できる点：計数や集計に関わる差を調べられます。 確認が残る点：現金を数え直して合っても、取引記録の確認を省きません。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「取引記録と伝票の対応を確かめる」で扱う行動：権限内で対象の記録を照らし、処理の抜けや重複がないか確認します。 期待できる点：記録側に調べるべき箇所がないか整理できます。 確認が残る点：同額の取引もあるため、金額だけで同じ取引と判断しません。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「窓口間の現金移動を照合する」で扱う行動：所定の現金受け渡し記録を確認し、対象窓口の合計に反映されているか見ます。 期待できる点：お客さんとの取引以外の移動も確認できます。 確認が残る点：移動記録だけで原因を決めず、現金と他の記録との対応を確かめます。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "権限内の取引記録照合で、個人の具体情報や銀行内部の詳細手法を掲載していない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "同額の記録は取引識別番号・時刻・照合状況を分けて確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "識別情報は偶然の同額から区別する材料になる。転記誤りもあるため原記録を残す。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "時系列は処理を追う助けになる。時刻の近さだけで関連付けない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "確認状態を分ければ重複調査や見落としを減らせる。印だけでなく根拠も記録する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "窓口担当から責任者への照合報告。正式処理や訂正の権限と原因調査を区別する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "確認済みの範囲、根拠の記録、未照合の事項を後任に区別して渡す。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "差額と範囲は調査対象を示す。根拠なく関連する取引を除外しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "実施した照合と記録を並べるので次の担当が追える。作業量と結果を混同しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "未確認と必要照会は次の調査を相談する材料になる。仮説を原因として報告しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lawyer-contract-delivery-terms",
+      "sha256": "932c0e2e9cbb63b8327f68af4c3bc59ac14e27a3db48b07325b13c8a11c26cd2",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+        "docs/editorial/company-career-material.txt：直接対応：7 弁護士。法律相談・交渉・裁判を通じた支援。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "弁護士の契約相談と紛争予防。納品条件を整理する場面で、契約の有効性を利用者に判定させない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "納品物・検収条件・依頼者の懸念から契約上の完成を検討する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "成果物の範囲を聞けば完成条件の材料になる。確認手続きと時期も必要と示す。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "誰が何を確認するかで停滞を見つけられる。社内の実行可能性だけでなく相手の合意も必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "避けたい行き違いは優先条件を示す。個別の心配だけで契約全体を見落とさない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "契約の修正範囲に関する法律相談。回数の標準や無償義務を創作していない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "契約に含まれる修正と追加依頼の境目を双方が確かめられる表現にする。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "修正例の区別は混ざった希望を整理する。費用と責任は分類だけで決まらない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "確認の段階を整理すると大きな認識のずれに備えられる。事前にすべて発見できるとはしない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "範囲外の希望を相談する手順で追加交渉が可能になる。当初の範囲の明確化も必要。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "依頼者の意思を確認する弁護士の交渉支援。法的影響の検討と取引上の優先を合わせる。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "期間延長の要望を受け、依頼者に影響や代替案を説明して意思を確かめる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "修正対応の延長を工程へ当てはめると影響が見える。日程だけで契約全体の法的検討は代替できない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "守る条件と相談できる条件の整理は交渉軸になる。具体条件への合意は依頼者へ確認する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "複数の返答案で賛否以外を検討できる。相手の受諾や交渉成功を保証しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aircraft-mechanic-recurring-defect",
+      "sha256": "6f59627d01703e730012e895e8969e08d37e49855a91d322c3ff06d49187db46",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
+        "docs/editorial/company-career-material.txt：直接対応：3 航空整備士。航空機や装備の点検・整備。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "整備記録の点検とメーカーへの改善提案という航空整備士の業務に対応。運航確認は所定手順で行う前提。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "部位、使用条件、症状を分け、同じ不具合かを整備記録から確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "識別と適用をそろえれば異条件の混同を避けられる。仕様一致だけで使用条件も同じとはしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "現象を読むと部品名だけでない差を拾える。表現差は記録者への確認で補う。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "使用と整備の経過は発生条件を探す材料になる。似た経過から因果を断定しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "整備現場から技術部門への資料提供に限定。統計的な結論や部品寿命の判断は出題しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "交換の有無と不具合の有無を区別し、点検範囲や稼働条件も比較する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "使用量を集めれば件数の分母を考えられる。そろった都合のよい範囲だけを採らない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「交換しなかった点検記録も集める」で扱う行動：交換しなかった回の点検記録も対象にし、不具合の有無と点検した範囲を一件ずつ確認します。 期待できる点：不具合が起きた例だけに偏らず考えられます。 確認が残る点：記載がないことを正常の証拠とせず、点検内容を確認します。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "記録方法を確かめると見かけの件数差を検討できる。表記の統一で原因まで分かったとはしない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "技術部門と連携したメーカーへの現場情報提供。設計や整備手順の承認権限は所定の役割へ分ける。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "観察事実と再評価の提案を分けて所定の判断につなぐ。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "事例ごとの条件はメーカーの比較に役立つ。共有範囲と正確さを確かめる条件がある。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "整備とその後の結果を示せば既実施の範囲が伝わる。不再発だけで根本解決とはしない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "合意した質問を添えるので求める回答が明確になる。仮説による独自手順の実施はしない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fashion-designer-uniform-material",
+      "sha256": "ba45035784695b99b11c333805630783130a5d46f777fec9a110799f4aa5d7fd",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+        "docs/editorial/company-career-material.txt：直接対応：9 ファッションデザイナー。衣服の形・素材・色の設計。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "ファッションデザイナーのコンセプト、素材、形の検討に対応。書店の架空の制服依頼を扱う。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "着る人の印象、実際の動き、洗い方を確かめて制服案を考える。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "見せたい場面を聞くと素材の表情の目的が決まる。動作や手入れも欠かさない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "よくする動きから形と素材の必要条件を検討できる。一人の体格だけを基準にしない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "洗濯と保管の確認で継続使用を考えられる。管理の楽さだけで着心地と印象を失わない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "衣服の試作と着用評価。小さな素材見本や画像だけで物性を判断する設問ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "試着時の条件をそろえ、動きやすさ・見え方・着用感の観点を比べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "つっぱりを見ると静止時にない不便が分かる。素材と型紙・サイズの影響を分ける。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "同じ条件で着た感覚は継続着用の材料になる。短時間で全日や全季節を保証しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "動いた布の落ち方で店の印象と合わせられる。見る側だけでなく着る本人と機能も確認する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "試作結果を素材・形・製作条件に反映するデザイナーの仕事。性能認証や洗濯表示判断とは分ける。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "現場での試着結果と生産条件を照らし合わせ、担当者と仕様を確かめる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "方法と変化を示せば維持条件を比べられる。未試験の方法や回数に結果を拡張しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "縫製側と形を相談すれば素材交換以外の案も見える。再試作で成立を確認する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "店が守れるか聞くことで配布後の負担を捉える。守れない条件は注意書きだけで解決しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "primary-teacher-plant-observation",
+      "sha256": "47150e581dc16f78c27d363b823102305f2cc8ecaf9d1620326f77e9dec341c4",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+        "docs/editorial/company-career-material.txt：直接対応：17 小学校教諭。各教科の授業と児童の生活・成長の支援。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "小学校教諭の理科の学習指導。特定の学年・植物の到達基準を独自に定めない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "前回の絵やメモとの比較には大きさの描き方の違いが影響する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「どの部分を見たか指で示してもらう」で扱う行動：葉や茎など、気になった場所を示しながら説明してもらいます。 期待できる点：同じ言葉の中にある異なる観察を捉えられます。 確認が残る点：場所を指せても変化の根拠は別なので、前との違いも聞きます。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「前の記録と並べて話してもらう」で扱う行動：以前の絵やメモを見て、今と違うと思う箇所を児童自身に探してもらいます。 期待できる点：「変わった」と感じた理由を具体化できます。 確認が残る点：前の記録の視点が違う場合もあり、絵の大きさだけで成長を判断しません。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「友達に伝えるなら何を足すか聞く」で扱う行動：植物を見ていない友達にも分かるよう、絵や言葉に加えたい情報を考えてもらいます。 期待できる点：伝える相手を意識して観察し直すきっかけになります。 確認が残る点：書くのが得意かどうかだけで観察の深さを評価しません。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "測り方の理解を支える教諭の指導で、植物の変化の原因を断定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "測り始める位置や測り方をそろえ、児童が異なる記録を自分で確かめる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "始点の確認は測定条件の差を示す。昨日の記憶が不確かなら断定しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "方法をそろえた再測定で条件の影響を体験できる。期待値に合わせる測り直しではない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "友達への説明で暗黙の方法が見える。多数決でなく教師が測定方法を指導する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "児童の学習状況から次の授業を計画する小学校教諭の業務。学力向上の保証はない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "児童の問いを残し、観察日と条件をそろえて続く授業へつなぐ。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "日付と位置の欄をそろえると経時比較できる。記入作業だけにならないよう問いを聞く。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "注目部分の選択は本人の興味を継続できる。その部分だけで植物全体を説明しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "異なる気づきの共有は視点を増やす。発表の得意さに偏らない参加方法を用意する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "municipal-officer-facility-use",
+      "sha256": "fec01a76cd328869d8f1fcc3d19dea7c1dc2e88f643ad4cc1eaedf07a84f8732",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+        "docs/editorial/company-career-material.txt：直接対応：18 国家公務員／地方公務員のうち地方自治体の行政サービス。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "行政事務の施設運営・住民相談・調査に対応。職員が独断で予約規則を決める場面ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "予約・取消・実際の利用と住民から見た空き時間を分けて調べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "日時を聞くと同じ場面の照合が可能になる。一人の体験だけを全体に広げない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "予約・取消・利用の比較で実態との差を調べる。定義と記録の欠落を確認してから使う。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "現場の運用を聞けば予約表外の条件が分かる。住民の見え方を現場説明だけで否定しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "行政の企画立案と調査の範囲。予約方式の採否は所定手続きに分けている。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "申込機会の差は未利用者の声、時間帯、他自治体の運用条件から検討する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "非利用者の困りごとは利用実績では見えない条件を補う。回答者の偏りを残す。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "時間帯ごとの需要と空きを見ると混雑の違いが分かる。空き時間への移動を一方的に求めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "他方式の調査は案を広げる。地域の規則と体制が異なるためそのまま採用しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "施設運営の事業計画と予算検討用資料の作成に対応。提案は承認済みの制度ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "取消枠の告知に必要な作業・費用・効果の確かめ方を整理して庁内で相談する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "作業と担当の表は抜けを探せる。担当名だけでなく処理量を確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "費用と減らす不便を結べば予算目的が伝わる。効果は見込みとして検証法を添える。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "利用状況と問い合わせを併せると混乱も捉えられる。数字だけで満足を決めない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sports-instructor-tennis-rally",
+      "sha256": "6cae4c94c7f7539441482165e92a1d69b02affc6eff7a5cb34307c5c54085b4d",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/120",
+        "docs/editorial/company-career-material.txt：直接対応：11 スポーツインストラクター。施設等での実技指導。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "スポーツ指導者の技能観察と水準に合う指導。体調と安全確認は全案で行い、傷病の診断はしない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "ラリー直前の位置・打球・本人の感覚を観察し、原因を一球で断定しない。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "直前の位置は準備の課題を探す材料になる。球の条件や感覚も合わせる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "返球の行き先は練習目標を具体化する。原因を知るには動作も見る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "難しい瞬間を聞けば外から見えない焦りを拾える。感覚だけで指導を決めない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "参加者の状態に合う練習メニューの設計に対応。距離や負荷の具体的安全値は提示しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "返し続ける目標に対し、範囲・送る球・言葉で振り返る間隔を変えて練習できる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "範囲を絞れば広い移動と返球を切り分けられる。広いコートへの定着は別に確かめる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "球をそろえると動きに注目しやすい。一定球のみへの慣れを避け次の条件も考える。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "短い区切りの対話は感覚を次へ使える。説明が運動時間を過度に奪わないよう絞る。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "スポーツ指導者の振り返りと次の練習相談。回数の増加を技能の定着とは断定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "回数が増えた結果と本人の感覚や負担を合わせ、次の条件を相談する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "返しやすい動きを聞くと再試行の手がかりになる。感覚の言葉を指導者だけで解釈しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "別の機会の同条件確認で一度限りかを見る。回数だけを追わず負担と動作の質を守る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "条件を一つ広げることで難しさの変化が分かる。本人の状態と希望の範囲に限定する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "web-designer-empty-results",
+      "sha256": "e8a5e7874772999a3ee113307f053e491e5f6879ccd104981f222762869f8997",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/326",
+        "docs/editorial/company-career-material.txt：直接対応：6 Webデザイナー。Webのデザインと情報表現。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "Webデザイナーの画面構成と操作の設計に対応。検索処理の正しさはエンジニア確認済みとして分担する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "検索が正常で0件の場合に、条件と次の操作を表示する仕事。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "0件と現在条件を近くに置くので結果の意味が分かる。状態説明に加え次の操作も必要。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "検索語を見直す入口は別語で探す助けになる。0件の原因を語句だけに決めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "条件操作の入口は見直し行動につながる。条件を変えれば必ず見つかるとはしない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "WebデザイナーによるUI案の比較。図の共通入力条件をそろえ、検索アルゴリズムの変更は選択対象にしない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "個別解除と全件に戻る操作が希望条件に与える影響を比べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "Aは希望を残して再検索できるが、何を外すかを選ぶ負担がある。解除後の表示確認へつなぐ。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "Bは広く見直せる代わりに入力語と条件が外れる。再設定の導線を保持する条件が付く。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "A主・B補助で二つの探し方を支える。両方あれば最善とせず主従と文言を検証する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "Webデザイナーの利用確認と技術者との状態表示の照合。保持処理そのものは分担する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "画面内の表現案と利用者が残った条件を説明できるかの確認を、ともに選べる設問にする。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「残った条件が同じ場所で見つかるか確かめる」で扱う行動：操作前後で検索語と条件を見つけやすい位置に保ち、内容の変化を確認します。 期待できる点：何が残ったかを見比べやすくなります。 確認が残る点：表示位置が同じでも処理と食い違えば困るため、実際の状態を照合します。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「条件と件数を一緒に読めるか確かめる」で扱う行動：結果の件数と適用中の条件を近くにまとめる案を試します。 期待できる点：今の件数が何を表すかを把握しやすくなります。 確認が残る点：狭い画面で情報が詰まりすぎないよう、読みやすさも確かめます。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「操作後に何が変わったか説明してもらう」で扱う行動：利用者に実際に操作してもらい、残った条件をどう理解したか聞きます。 期待できる点：作り手が想定した意味と、受け取り方のずれを見つけられます。 確認が残る点：一人が説明できても全員に通じるとは限らず、複数の利用条件で確認します。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "designer-exhibition-map",
+      "sha256": "85dbbb410a72b46a7304c1e1aca38ce26807998533234a173fc11d99cd8ba4a5",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/334",
+        "docs/editorial/company-career-material.txt：直接対応：6 グラフィックデザイナー。文字・図等による視覚的な伝達。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "グラフィックデザイナーの依頼目的整理と視覚化。会場の安全計画・移動規則は運営側の情報を前提とする。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "案内図を渡す場所、初来場者の目的、任意のおすすめ順を運営側へ確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "探す場所を聞けば情報の優先が決まる。想定だけでなく問い合わせや試作で確かめる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "渡す場所と見る動作は向きや大きさの材料になる。入口後の利用も考える。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "推奨か自由かを聞けば図の意味を決められる。推奨を強制順路のように示さない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "平面情報デザインのラフ検討に対応。位置図と流れ図を比較し、建築や避難動線設計と区別する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "自由回遊を前提に、見取り図・おすすめ経路・併記案の情報量を比べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "Aは場所を自分で選びやすいが、初来場者の順序の迷いには補足が必要。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "Bは最初の行動を考えやすいが、位置は読み取れないので別の場所情報が必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "A中心の併用は目的地と順の両方を扱える。情報量で図や文字が小さくなる懸念もある。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "運営側と名称を確認するデザイナーの制作調整。正式名を独断で変えない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "正式名と休憩できる役割を現地の看板に照らして確かめる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "名称表は表記差をまとめて探せる。統一語が初来場者に分かるかは別途確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "現地試用は作り手が見逃す迷いを観察できる。一目的地の結果で全図を評価しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "役割の補足でラウンジの意味が伝わる。情報量と文字サイズの負担を点検する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "editor-book-project-scope",
+      "sha256": "6ce32c38ce1c65ed114b0d5298efdbe46b3696bb8f919af3d95dcb82c3119899",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/210",
+        "docs/editorial/company-career-material.txt：直接対応：6 編集者。企画、原稿整理、制作の進行。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "図書編集者の読者ニーズに沿うテーマと構成の企画に対応。植物の栽培指導を事実として創作しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "96ページの企画を最初の一鉢・一か月・置き場所という読者の使い方で絞る。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "最初の一鉢に絞るので使用場面が明確になる。購入後までの掲載範囲を示す必要がある。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "最初の月を軸にすると行動順に構成できる。植物種による差を著者と確認する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "置き場所を軸にすると種類の羅列とは別の入口になる。次の行動が分かる例も必要。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "編集者と著者の打合せ・原稿整理に対応。削除や短縮は著者と相談して意味を保つ。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "品種史を短い例、コラム、資料案内のどこに置くかを著者と相談する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "例へ絞れば専門性と本筋を保てる。短縮で意味が変わらないか著者が確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "コラムで本文と楽しみを分けられる。追加欄も96ページ内の分量に含める。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "参照先の検討で基礎の分量を確保できる。本書の理解に必要な説明は外任せにしない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "編集者の企画検討と読者の反応確認。少数の好意的意見を販売数の根拠にしない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "仮目次を使い、読者の疑問と期待を確かめる。販売見込みには直接置き換えない。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "疑問に対応する項目を選んでもらうと目次の探しやすさを見られる。本文で解決できるかは別途確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "読めそうな内容を自由に話してもらうと期待とのずれが分かる。一人の解釈に固定しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "興味の理由は本の具体的価値を考える材料になる。人気だけで基礎を省かない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pastry-restaurant-dessert-service",
+      "sha256": "92abaef86bf275aa53c2965d5a662a495d6cd972619cf3d2cdeff5c74a772e3d",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/3",
+        "docs/editorial/company-career-material.txt：直接対応：10 パティシエ／和菓子職人／パン職人のうち洋菓子製造。各職業を同一視しない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "レストランのパティシエの製造・盛り付け・提供に対応。衛生条件を全案に共通化している。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "厨房から客席までの時間、仕上げ順、食べ合わせを衛生条件の範囲で試す。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "待つ時間を変える試作で状態の範囲を見られる。実営業の混雑まで代表するとはしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "仕上げ時点を比べると直前工程を検討できる。作業集中による遅れも見る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "一緒に試食するので部品でなく一皿を評価できる。好みと商品意図を分けて扱う。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "厨房内の段取りと接客側との受渡し連携に対応。効率より品質・衛生の共通条件を守る。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "四皿をそろえるため共通工程、仕上げ時点、受け渡しの役割を考える。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "共通工程をそろえると待ち時間差を減らせ得る。場所と取り違えのリスクを確認する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "温度が変わる工程を提供直前にすると食べる時を意識できる。集中する作業時間と人手が必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "役割分担で連絡による中断を減らせる。分担相手への状態共有を欠かさない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "パティシエが提供後の反応を次の試作に使う場面。残量から嗜好や原因を即断しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "残ったソースの理由を決め付けず、食べ方の聞き取りも次の試作の材料にする。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「ソースの量で味の印象がどう変わるか」で扱う行動：ほかの条件をそろえ、量を変えた時に一皿の狙いがどう伝わるか試します。 期待できる点：適した量を食べ合わせから検討できます。 確認が残る点：量を減らせば解決するとは限らず、味や食べ方も確認します。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「どんな食べ方がされていたか」で扱う行動：接客側が見聞きした範囲で、別々に食べたかなどを聞き、試作の観点にします。 期待できる点：作り手が想定した食べ合わせとの違いを考えられます。 確認が残る点：見ていない部分は推測せず、客の食べ方を間違い扱いしません。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「ソースの役割が味で伝わるか」で扱う行動：ケーキと合わせた時に加えたい味が明確か、チームで試食して検討します。 期待できる点：飾りだけでなく一皿の味として必要な働きを考えられます。 確認が残る点：チームの好みだけで決めず、店の客層や提供時の条件も踏まえます。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "video-director-scene-continuity",
+      "sha256": "cdcf26e12eca7c50e6e05ee076fe7ed89449262e4aa74c4d682f009f0087e88e",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/217",
+        "docs/editorial/company-career-material.txt：直接対応：5 映像・CMディレクター。企画・演出と撮影・編集スタッフとの協働。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "自社の映像・CMディレクターと放送ディレクター資料の構成・演出・撮影指示に対応。編集実作業とは分担する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "全体・表情・机上の資料がそれぞれ何を伝えるかを撮影前に共有する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "全体の画は人物と資料の関係を伝える。細部の表情は補足撮影が必要になる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "表情の構成は感情のやり取りを示す。位置関係を示す全体素材も確保する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "資料中心なら話題の中身を説明しやすい。人物関係が見えなくなる割合を点検する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "ディレクターの撮影確認と小道具・出演者との調整。連続性を専任一人の仕事と固定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "前の映像・小道具の記録・リハーサルで同じ会話の動きの連続性を確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「直前の映像を見て状態を合わせる」で扱う行動：関係する部分を再生し、小道具の位置や出演者の動きをチームで照合します。 期待できる点：記憶だけに頼らず、映像で確認できます。 確認が残る点：全部を何度も見ると時間がかかるため、つなぐ箇所を絞って確認します。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「位置と動きの記録を共有する」で扱う行動：撮影時に残した記録を使い、次の角度で必要な状態を確認します。 期待できる点：複数の担当者が同じ条件を見ながら準備できます。 確認が残る点：記録が映像と違う可能性もあるため、疑問があれば素材へ戻ります。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「つなぐ部分を短くリハーサルする」で扱う行動：小道具を整えたうえで、前後の動きを出演者と撮影チームで合わせます。 期待できる点：静止した配置だけでなく動きのつながりを確かめられます。 確認が残る点：リハーサルで合っても本番で変わり得るので、撮影後も確認します。"
+            }
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/videoCupContinuity.svg",
+            "purpose": "出演者を基準にした位置の違いを示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "出演者を基準にした位置の違いを示す。同じ向きから見た配置図。直前は出演者の右手側に、次の準備では左手側にカップがある。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "ディレクターが編集者へ意図を伝え素材を確認する業務。別発言への反応を虚偽の賛同に使う案はない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "違う発言へのうなずきが賛同に見えるため、元の文脈と一致する素材を選ぶ。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "同じ発言への反応を選べば文脈を保てる。素材がなければ無理に反応を付けない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "話者を保てば別反応による誤解を避けられる。単調さには関連補足を検討する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "対応資料で内容を見せながら画を変えられる。無関係な資料で意味を変えない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "product-developer-refill-notebook",
+      "sha256": "7c310ec245ac0dd7fe40bd4852b3a6c083b0eb0c311a290c860d4a00b2c29b2a",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/461",
+        "docs/editorial/company-career-material.txt：関連のみ：9 マーチャンダイザー、11 スポーツ用品研究者。商品企画全般の直接資料ではない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "チェーンストアの商品企画開発に合わせて役割を明記。交換式ノートの需要調査は架空の題材。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "ノートを使い終えた後の保管、表紙に求める価値、買い替え方を調べる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "使用済みの扱いを聞けば交換後の困りごとが見える。使い切った人だけの偏りを避ける。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "表紙の良さを聞けば守る価値が分かる。交換の手間の受容も確かめる。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "買替方法を調べると補充経路との適合を考えられる。購入希望を継続購入の実証としない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "商品企画が生産・販売条件を調整する業務。供給期間を根拠なく保証していない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "交換できる構造に加え、補充品の品ぞろえ・陳列・販売経路を生産販売側と詰める。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "本体と中身の対応表示は選び間違いへの対策になる。売場面積と種類数も調整する。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "種類を絞れば在庫供給の複雑さを減らせる。落ちる用途を利用者の声と照合する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "購入経路と条件で次の入手を見通せる。未確認の在庫配送を約束しない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "商品企画の試作と販売実験前の利用確認。寿命や環境優位性を試用だけで断定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "交換、使用済みページの保管、適合する中身の選び方を試用に含める。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "実際の交換で構造上の使いづらさを拾える。一度の成功を日常の継続と同一視しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "外した中身の保存を試すと新しい不便を探せる。追加部品の価格と収納も検討する。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "予定案内で合う中身を選べるか見るので商品と情報の接続を検証できる。実店の在庫は別確認。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism-workshop-visit",
+      "sha256": "15bf9158cc7b17a0323ad6728961c6fbf71853158654b863bb229dd57668b589",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/109",
+        "docs/editorial/company-career-material.txt：該当職種なし：旅行会社での手配業務はjob tagで補う。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "旅行会社の希望聞き取りと手配旅行の提案に対応。工房の仕事を指導する役ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "希望する工程、制作体験、日程の確認が手配内容を左右する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "見たい工程を聞くと工房への照会が具体化する。当日の工程は別途確認が必要。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "見学か制作体験かを分けると予約と時間を考えられる。体験商品があると決めない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "旅全体の時間を聞けば候補を絞れる。工房への無理な対応を前提にしない。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "受入先の条件と顧客の優先を調整する旅行提案。枠を独断確保する案ではない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "希望日か体験かを優先する案と施設を組み合わせる案の双方を、設問が受け止める。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「希望日の見学を中心にする案」で扱う行動：その日は制作を見る時間を大切にし、前後の移動に余裕を持たせた案を示します。 期待できる点：日程を保ちながら工房の仕事に触れられます。 確認が残る点：制作体験は含まれないことを明確にし、期待のずれを防ぎます。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「制作体験がある日へ動かす案」で扱う行動：お客さんが日程を動かせるか聞き、空き状況と他の手配への影響を確認します。 期待できる点：自分で作る希望を中心に旅を考えられます。 確認が残る点：変更にかかる費用や制約は取引条件を確認して案内します。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「別の体験先と組み合わせる案」で扱う行動：対応できる別施設の内容と移動を確認し、工房見学との組み合わせを提案します。 期待できる点：同じ旅で異なる体験に触れる可能性を広げられます。 確認が残る点：内容が同じとは限らず、移動の負担と費用も示します。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "旅行会社の出発前説明と行程案内に対応。撮影等の扱いは受入先へ確認した情報を用いる。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "集合から退出までの流れ、撮影可否、連絡先は工房が確認した条件で案内する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "集合から退出の順で自分の動きを想像できる。重要な注意は流れに埋め込むだけにしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "できることとできないことを対にして期待を合わせる。禁止だけでなく見学の価値も伝える。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "連絡先をまとめると現地の相談先が分かる。時間と役割の違いを混同しない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beauty-shampoo-comfort",
+      "sha256": "8877cffbcfc9308c7332efa86790909e8aaf50c49bc5ed0491d055f180548283",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+        "docs/editorial/company-career-material.txt：直接対応：8 美容師。希望や状態を踏まえた美容施術。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "美容師のシャンプー、状態確認、希望の聞き取りに対応。疾患診断や治療の効果を扱わない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "力加減、姿勢、会話量を美容師が本人に聞き、施術上の確認も行う。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "加減の希望は好みを話す入口になる。強さの希望が安全な施術範囲を超えることは認めない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "姿勢の相談で負担を早く知れる。設備で対応できない不調を我慢させない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "静かにしたい希望に合わせて距離感を調整する。温度や不快感の確認は維持する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "美容師の施術中の対話と観察。短い返事や表情から心理・身体の状態を断定しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "短い返事の意味を決め付けず、加減を具体的に比べる・変えられると伝える・工程ごとに聞く。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "具体的な強さの比較は答えやすくする。二択に閉じず別の不快や希望も受け付ける。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "途中の調整を知らせるので希望を言いやすい。美容師の観察を申し出待ちに置き換えない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "区切りで聞けば対象が分かりやすい。異常の兆しがあれば区切り前でも止めて確認する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "美容師間の施術情報の記録と共有。顧客の恒常的性格や診断を記録しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "弱めが好評だった場面と本人の言葉を残し、次回来店時に再確認する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "場面付きの本人の発言は次回の確認材料になる。一度の好みを固定しない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "調整と反応を分ければ行動と感想の関係を追える。加減の再現を数値のように保証しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "次回の問いを添えるので記録が会話につながる。不要な項目を増やさない。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "data-scientist-click-counts",
+      "sha256": "a89486a447d68ec7963edcdd21241db89837383f976ec93f651b2264e1da29fb",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/323",
+        "docs/editorial/company-career-material.txt：該当職種なし：1の情報システム関連職をデータ分析職の直接資料にはしない。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "データサイエンティストの目的整理とデータ定義確認。無断追跡や個人情報収集は行わない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "クリック、再生開始、訪問、実人数の違いを記録条件と照合する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "利用者の意味を定めれば答える問いが明確になる。現データで数えられるかは別確認。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "クリック計測条件を知れば回数と利用人数の誤認を減らせる。目的との対応も必要。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "開始記録との対応は押すことと使えたことの違いを捉える。対応不能な範囲は明示する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "データの加工と分析単位の検討に対応。訪問を実人数として報告しない条件がある。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "特定できない人数の代わりに、対象訪問の定義と計測範囲をそろえて分布や割合を比較する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "「訪問ごとのクリック回数を分けて見る」で扱う行動：一回だけ押した訪問と複数回押した訪問など、回数の分布を調べます。 期待できる点：少数の多い操作が総数に影響していないか検討できます。 確認が残る点：繰り返し押す理由までは分からず、操作の記録だけで不満と決めません。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "「再生が始まった訪問の割合を調べる」で扱う行動：同じ長さの期間を比べ、動画ページを開いた訪問のうち、少なくとも一度再生開始の記録がある訪問の割合を出します。 期待できる点：クリック総数と異なる利用の見え方を得られます。 確認が残る点：計測漏れや対象範囲の違いを確認し、正確な人数とは呼びません。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "「端末や期間で傾向が違うか調べる」で扱う行動：共有が認められた集計項目で分け、回数や開始記録に偏りがないか見ます。 期待できる点：全体の数字に隠れた条件差を見つけられます。 確認が残る点：小さな集団の偶然や記録条件の違いを、利用者の特徴と決め付けません。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "データ分析結果の報告と次の検証提案に対応。視聴時間・満足・増加原因は未確認に保つ。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "総クリック数と再生開始した訪問数を正しく呼び、増加理由と視聴時間は未確認として報告する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "二指標を同期間で並べるので差を示せる。開始訪問の数を人数と見せない名称を用いる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "既知と残る問いを分ければ仮説と根拠を区別できる。目的に重要な問いへ絞る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "追加確認を目的別に示して検証へ進める。新規計測には必要性と許可を確認する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "childcare-morning-separation",
+      "sha256": "3d78a9641e2b864f7acb35c3efad47fea1e442004e7b3c7c004335ea16870c8d",
+      "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/131",
+        "docs/editorial/company-career-material.txt：直接対応：17 保育士。子どもの生活・発達を支え、保護者と連携する。",
+        "drafts/batch-008/review/sourceEvidence.md"
+      ],
+      "scenes": [
+        {
+          "sceneId": "scene-1",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "保育士の情緒の安定を支える受入れと保護者連携。別の保育士が他児を見る条件を明記する。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "登園時の気持ちを受け止め、保護者と短い別れ方や落ち着ける場所を相談する。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "気持ちを言葉で受け止めると次の対話の入口になる。すぐ落ち着くと保証せず状態に合わせる。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "別れの流れは次を見通す手がかりになる。決めた手順を状態に反して強制しない。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "場所の候補は離れた後の過ごし方を具体化する。玩具でそらすだけにせず寂しさも受け止める。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-2",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "保育士の個別の興味に応じた関わりと環境づくり。観察中の子を消極性や発達問題と判断しない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "そばで見守る、小さな遊びを提示する、一緒に見に行くなど選べる距離を保つ。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "一緒に眺めれば保育士のそばで関心を向けられる。待つことを放置にはしない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "小さな遊びなら集団参加以外の入口をつくれる。提示した物を選ばない自由を残す。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "一緒に見る誘いは近づく選択肢をつくる。視線から興味を断定せず残る希望も尊重する。"
+            }
+          ]
+        },
+        {
+          "sceneId": "scene-3",
+          "optionIds": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "occupational": {
+            "status": "pass",
+            "reason": "保育士が送迎時に具体的な様子を共有する業務。家庭への原因帰属や今後の登園の保証はない。"
+          },
+          "editorial": {
+            "status": "pass",
+            "reason": "泣いた後に絵本を見て参加した経過を保護者に伝え、家庭の様子を尋ねる。"
+          },
+          "optionChecks": [
+            {
+              "optionId": "option-1",
+              "status": "pass",
+              "reason": "絵本等の具体例で保護者が不在時を想像できる。良い場面だけで困りごとを隠さない。"
+            },
+            {
+              "optionId": "option-2",
+              "status": "pass",
+              "reason": "家庭の朝を聞くと園外の条件も分かる。一方的な原因とせず必要な範囲で受け取る。"
+            },
+            {
+              "optionId": "option-3",
+              "status": "pass",
+              "reason": "次の朝を相談すると協力の見通しが持てる。毎回同じ反応とはせず当日の状態で調整する。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

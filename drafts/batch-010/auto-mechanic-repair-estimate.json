@@ -1,0 +1,136 @@
+{
+  "slug": "auto-mechanic-repair-estimate",
+  "order": 292,
+  "name": "自動車整備士",
+  "category": "自動車",
+  "entryTitle": "見積もりに、作業の理由を添える。",
+  "description": "点検結果と修理の範囲を説明する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "自動車整備",
+    "自動車工学"
+  ],
+  "learningIds": [
+    "automotive"
+  ],
+  "learning": "整備技術と記録・説明は、車を使う人との信頼を支えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "自動車整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+    "checkedAt": "2026-11-19",
+    "background": "自動車整備士の仕事を参考にした架空の職場設定です。整備手順と顧客の承諾範囲を守る。危険な再現走行や基準値の推測を求めない。指定工場の完成検査などの最終判断は所定の体制で行う。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "作業を整理する",
+      "situation": "点検後の自動車整備士です。必要な修理と、利用者が希望した付加的な作業があります。安全上必要な対応は曖昧にしません。",
+      "question": "見積もりの軸は？",
+      "contextExplanation": "金額だけを示さず、点検結果と作業の関係を説明します。",
+      "insight": "見積もりを症状と作業に結び付ける",
+      "perspective": "状態、修理内容、部品代や作業費を対応させ、希望で追加する作業を別に示すと、必要な範囲を相談できます。",
+      "reflectionResponse": "「合計額だけより、どの修理に何の理由があるか知りたい。」",
+      "workConnection": "自動車整備士の整備見積もりの説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "状態と作業を結ぶ",
+          "explanation": "不具合と対応を並べます。",
+          "benefit": "理由を理解しやすいです。",
+          "caution": "原因が未確定なら明示します。"
+        },
+        {
+          "id": "option-2",
+          "label": "費用の内訳",
+          "explanation": "部品と作業を分けます。",
+          "benefit": "金額の構成が分かります。",
+          "caution": "金額だけで必要性は伝わりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "希望作業を区別",
+          "explanation": "依頼された追加作業を分けます。",
+          "benefit": "範囲を選びやすいです。",
+          "caution": "必須の安全対応を任意扱いしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "追加の確認が必要",
+      "situation": "分解点検で確認するまで、修理範囲が確定しない箇所があります。作業着手前に承諾の範囲を確認します。",
+      "question": "どう説明する？",
+      "contextExplanation": "不明な費用を確定額のように示さず、確認後に相談する条件を決めます。",
+      "insight": "どこまで任せるかを先に相談する",
+      "perspective": "点検を進める承諾と、追加修理をする承諾を分けておくと、初めて見つかった不具合でも依頼者と判断を共有できます。",
+      "reflectionResponse": "「確認だけを頼んだつもりで、修理まで進んだら困る。」",
+      "workConnection": "自動車整備士の作業承諾の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "未確定の箇所",
+          "explanation": "理由を分けて示します。",
+          "benefit": "見込みの範囲が分かります。",
+          "caution": "曖昧なまま無制限に進めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認後の連絡",
+          "explanation": "相談する時点を決めます。",
+          "benefit": "勝手な追加を避けやすいです。",
+          "caution": "連絡できない場合の扱いも確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "日程への影響",
+          "explanation": "確認と部品手配を説明します。",
+          "benefit": "予定を考えられます。",
+          "caution": "完成時期を保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "合意を記録する",
+      "situation": "利用者と作業内容を合意しました。整備チームへ依頼範囲を渡します。",
+      "question": "記録の重点は？",
+      "contextExplanation": "口頭の了承を広く解釈せず、対象と条件を明確にします。",
+      "insight": "承諾の範囲をチームに伝える",
+      "perspective": "作業一覧に承諾済みと保留を分け、どの時点で連絡するかを添えると、作業を引き継ぐ人も条件を守れます。",
+      "reflectionResponse": "「引き受けた仕事だけでなく、保留にした仕事も残しておきたい。」",
+      "workConnection": "自動車整備士の整備依頼の連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "承諾した作業",
+          "explanation": "対象を一覧にします。",
+          "benefit": "実施範囲が分かります。",
+          "caution": "未承諾を混ぜません。"
+        },
+        {
+          "id": "option-2",
+          "label": "保留した内容",
+          "explanation": "相談待ちを分けます。",
+          "benefit": "誤着手を減らせます。",
+          "caution": "安全上必要な対応は責任者と確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "連絡する条件",
+          "explanation": "追加確認の時点を示します。",
+          "benefit": "対応をそろえられます。",
+          "caution": "現場判断で範囲を広げません。"
+        }
+      ]
+    }
+  ]
+}

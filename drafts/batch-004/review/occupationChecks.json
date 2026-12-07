@@ -3,14 +3,14 @@
   "reviewType": "twoPassSelfReview",
   "passes": {
     "occupational": {
-      "reviewer": "Codex（同一担当による自己確認）",
-      "checkedAt": "2026-10-26",
-      "method": "自社原文と職種対応表、job tagの仕事の内容、厚生労働省・文部科学省・図書館・博物館・制作会社の一次資料の本文を照合。技術事項はMDNとAWSの資料で補完し、全30シーンの対象物と権限、隣接職との分担を確認。資料ごとの確認範囲はsourceEvidence.mdに記載。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "各体験の役割、担当範囲、連携する相手を原稿の参照資料に照合。隣接する職種の分担も確認。"
     },
     "editorial": {
-      "reviewer": "Codex（同一担当による二巡目の自己確認）",
-      "checkedAt": "2026-10-26",
-      "method": "全30シーンと90案を、状況・問い・共通解説・説明・利点・懸念・振り返りまで再読。選択前の条件、三案の違い、事実と推測、前の回答への非依存を確認。passは架空の条件での編集整合を示し、実務上の最善や効果を認定しない。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "全3場面を順に精読し、問い、各案の行動・説明・期待できる点・懸念点、振り返りが場面の条件に対応するか確認。"
     }
   },
   "limitations": [
@@ -23,8 +23,8 @@
     {
       "slug": "animal-keeper-feeding-enrichment",
       "sources": [
-        "docs/editorial/company-career-material.txt：第16章 動物トレーナー／動物飼育係（飼育の範囲）",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/220"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/220",
+        "docs/editorial/company-career-material.txt：第16章 動物トレーナー／動物飼育係（飼育の範囲）"
       ],
       "scenes": [
         {
@@ -40,7 +40,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同じ場所にいることと退屈の推定を分離。時間、場所、動作という三つの記録の入口があり、全案で複数日と条件を確認する。"
+            "reason": "時間経過・場所・餌を見つける動きを観察。動かない姿から退屈と断定しない。"
           },
           "optionChecks": [
             {
@@ -73,7 +73,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "時間帯等、行動分類、実施内容を同じ計画段階で比較する。中止の判断と健康確認は全案必須で、比較条件を完全にそろえられるとはしない。"
+            "reason": "環境条件・行動分類・配置と残餌を記録。健康確認と中止判断は全案共通で、給餌量を学生が変更しない。"
           },
           "optionChecks": [
             {
@@ -106,7 +106,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通試行例として前の回答に依存しない。時間が長くなった事実と改善の判断を分離し、健康と継続の判断を全案で共有する。"
+            "reason": "動きの中身・当日条件・複数日の記録で試行を判断。採食時間の延長だけを福祉向上としない。"
           },
           "optionChecks": [
             {
@@ -132,8 +132,8 @@
     {
       "slug": "farmer-planting-plan",
       "sources": [
-        "docs/editorial/company-career-material.txt：第15章 農業技術者（関連職。生産者の直接資料ではない）",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/505"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/505",
+        "docs/editorial/company-career-material.txt：第15章 農業技術者（関連職。生産者の直接資料ではない）"
       ],
       "scenes": [
         {
@@ -149,7 +149,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "間隔と通路幅は確認済みの計画として提示。水やり動線、台車と仮置き、列の識別が配置の異なる確認点になる。"
+            "reason": "給水経路・台車の動き・列と記録の対応を確認。確定した栽植間隔を独断で縮めない。"
           },
           "optionChecks": [
             {
@@ -182,7 +182,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "午前受け取りと午後作業を明示。物の移動、人の分担、開始条件を同じ準備段階で扱い、苗や環境の当日確認を全案に置く。"
+            "reason": "苗の移動・二人の作業分担・開始条件を計画。苗の当日の状態次第で予定を相談し直す。"
           },
           "optionChecks": [
             {
@@ -215,7 +215,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "日付・種類・本数・列は共通で記録済み。苗、設備、残る作業という補足があり、別の人が明日読む目的に対応する。"
+            "reason": "苗の観察・設備確認の状態・残作業を場所と時刻に結び付ける。病害診断や前日の点検による当日省略をしない。"
           },
           "optionChecks": [
             {
@@ -241,9 +241,9 @@
     {
       "slug": "logistics-picking-layout",
       "sources": [
+        "https://www.mhlw.go.jp/stf/newpage_08922.html",
         "自社資料に直接の物流プランナー項目なし",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/542",
-        "https://www.mhlw.go.jp/stf/newpage_08922.html"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/542"
       ],
       "scenes": [
         {
@@ -259,7 +259,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "図、注文、時間記録を選択前に提示。順路、注文の組み合わせ、混雑という違う入口を置き、近くへ寄せる案を未採用とする。"
+            "reason": "注文の移動順・同時注文の組合せ・通路の混雑から配置を検討。棚の保管条件や通路の安全は必須条件。"
           },
           "optionChecks": [
             {
@@ -292,7 +292,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同柄で容量違いの具体物を提示。全案でコード照合を継続し、表示、離隔、区画の三つを追加策として比べる。"
+            "reason": "容量表示・棚位置分離・区画で似た商品を見分ける。商品コード照合を表示の工夫で代替しない。"
           },
           "optionChecks": [
             {
@@ -310,7 +310,15 @@
               "status": "pass",
               "reason": "区画と表示を合わせ、補充で混ざる可能性を考慮。物理区画があるだけで誤補充を防げると保証しない。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/warehouseSimilarCases.svg",
+            "purpose": "容量だけ違う商品と棚表示を具体化する",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "容量だけ違う商品と棚表示を具体化する。同じ柄の収納ケースが隣り合う棚。左は8L・コードA08、右は12L・コードA12という架空の例。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-3",
@@ -325,7 +333,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "安全な試行の時間を提示し、時間分離、棚順、小分けの案を同じ試行段階へ置く。在庫切れと全体の負担を共通の確認にする。"
+            "reason": "補充の時刻・順序・一回量を検討し、待ち時間のみでなく欠品や補充の総負担も比較する。"
           },
           "optionChecks": [
             {
@@ -346,14 +354,14 @@
           ]
         }
       ],
-      "sha256": "b2e117969ba023e6c22c432731c495cdfd622ff65a64b4cf3032e8a866cb3af3"
+      "sha256": "9cc277876a53257b6b3a0bbcb1f7fefdea490608e3132d49f9f961a2d258492c"
     },
     {
       "slug": "librarian-storytime-preparation",
       "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/182",
         "docs/editorial/company-career-material.txt：第17章 司書教諭（公共図書館司書とは役割を区別）",
-        "https://www.library.metro.tokyo.lg.jp/junior/babies_toddlers/",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/182"
+        "https://www.library.metro.tokyo.lg.jp/junior/babies_toddlers/"
       ],
       "scenes": [
         {
@@ -369,7 +377,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "本を使用できる条件と、実物での読み合わせを事前に提示。見え方、言葉、全体の流れという三つの確認で、実在作品の内容を創作しない。"
+            "reason": "絵の見え方・声での言葉・会全体の流れを確認。幼児は聞き手なので、最後まで聞くことを強制しないと表現する。"
           },
           "optionChecks": [
             {
@@ -385,7 +393,7 @@
             {
               "optionId": "option-3",
               "status": "pass",
-              "reason": "本の順で実際に読むため全体の時間を検討できる。予定を優先して参加者へ継続を強いる案にはしない。"
+              "reason": "「ほかの本と続けて読み、時間と雰囲気を見る」で扱う行動：候補を会の順番に入れて読み、使う時間や、前後の本とのつながりを確かめます。 期待できる点：一冊の印象に加え、会全体でどんな時間になるかを司書どうしで話せます。 確認が残る点：予定時間ぴったりでも当日は変わります。余裕を持ち、最後まで聞くことを参加者へ強いません。"
             }
           ]
         },
@@ -402,7 +410,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "端の席の問題と配置調整の余地を明示。席、読み手、持ち方という違いがあり、安全と実物確認は全案共通。"
+            "reason": "席・読み手の位置・本の持ち方を実際に複数席から確認。避難路などは全案共通。"
           },
           "optionChecks": [
             {
@@ -435,35 +443,35 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "読んだ一冊は貸出中になるが別の一冊を探せる条件。題名案内、関連本実物、相談の三案で次の本探しを支える。"
+            "reason": "会で使った本は既に別の参加者へ貸出済みと明示。書誌案内・関連本・司書への相談で会後の読書を支える。"
           },
           "optionChecks": [
             {
               "optionId": "option-1",
               "status": "pass",
-              "reason": "題名・作者と検索情報を渡す行動が後日の探索に対応。現時点の貸出可否は別に確認する。"
+              "reason": "「読んだ本の題名と、所蔵を探せる案内」で扱う行動：題名と作者、館の蔵書検索で確認できる情報をまとめ、親子が後からも探せる形で渡します。 期待できる点：会場を離れてからも、聞いた本の名前を手掛かりに探せるようにできます。 確認が残る点：一覧だけで今借りられるとは分かりません。貸出状況の確認先や相談できる場所も示します。"
             },
             {
               "optionId": "option-2",
               "status": "pass",
-              "reason": "関連本を実際に見られる案は別の出会いへつながる。似た題材を同じ楽しさと断言せず、親子が選ぶ余地を保つ。"
+              "reason": "「関連する絵本を、選べる場所に用意する」で扱う行動：読んだ本に関係する題材や表現の絵本を、館の運用に沿って実物で見られるようにします。 期待できる点：一冊が貸出中でも、親子でページを開き、別の本に出会える入口を作れます。 確認が残る点：関連しているだけで同じ楽しみ方になるとは限りません。選び方を押し付けず、違いも紹介します。"
             },
             {
               "optionId": "option-3",
               "status": "pass",
-              "reason": "相談先と時間を具体化し、題名以外の記憶も使える利点を示す。急ぐ親子への後日案内も残す。"
+              "reason": "「本を探す相談へつなぐ案内を用意する」で扱う行動：会場の出口で司書に相談できる場所や時間を示し、借りたい本や子どもの反応を聞けるようにします。 期待できる点：「この絵が好きだった」など、題名以外の手掛かりも本探しへつなげられます。 確認が残る点：その場でゆっくり話せない親子もいます。口頭だけにせず、後から使える案内も残します。"
             }
           ]
         }
       ],
-      "sha256": "78a9e0504a88d6d581668f51a83dcf29b21bba2a04ea705a80fae39a479b75aa"
+      "sha256": "fc1af37cf17d3cb13de8957ba26ac2e6a2cfb37cb580adfc0d02170f1fe420be"
     },
     {
       "slug": "museum-curator-collection-loan",
       "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/185",
         "自社資料に直接の博物館学芸員項目なし",
-        "https://www.kahaku.go.jp/kenkyu/kenkyubu/hyohon.html",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/185"
+        "https://www.kahaku.go.jp/kenkyu/kenkyubu/hyohon.html"
       ],
       "scenes": [
         {
@@ -479,7 +487,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "未承認の依頼を整理する段階。展示目的、使用環境、全日程は同じ打ち合わせ準備の入口で、どれを選んでも必要な保存点検と承認は行う。"
+            "reason": "貸出可否を館の承認と保存担当の判断に置き、学芸員が展示目的・環境・工程を整理する三案は担当範囲に合う。予定や意義だけで貸出を確約しない。"
           },
           "optionChecks": [
             {
@@ -512,7 +520,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前回答とは独立する承認済みの例。必須記録を全部そろえた上で、位置、写真対応、過去記録の整理を比較する。"
+            "reason": "全体図との位置対応、全体写真と近接写真、過去と現在の所見は異なる記録の入口。初記録と新しい損傷を区別し、学芸員による保存処置の指示になっていない。"
           },
           "optionChecks": [
             {
@@ -545,7 +553,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "取扱い停止と所定保管は共通で実施済み。状態記録、受け渡し履歴、展示中の情報の三入口があり、写真の差を損傷と確定しない。"
+            "reason": "返却時の外観差を原因や責任へ直結させず、同箇所比較・受渡履歴・展示記録を集める各案の利点と限界が対応する。国立科学博物館の利用制限・管理担当者の指示に沿う設定。"
           },
           "optionChecks": [
             {
@@ -571,8 +579,8 @@
     {
       "slug": "product-developer-customer-use",
       "sources": [
-        "docs/editorial/company-career-material.txt：第9章 マーチャンダイザー（商品企画の関連業務）",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/434"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/434",
+        "docs/editorial/company-career-material.txt：第9章 マーチャンダイザー（商品企画の関連業務）"
       ],
       "scenes": [
         {
@@ -588,7 +596,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "少数の声と未確認の利用条件を提示。物、場所、行動の三視点で反対の感想を読み解き、購入者全体への一般化を防ぐ。"
+            "reason": "入れる物・置き場所・使用動作は相反する少数の感想を具体化する調査。いずれも購入者全体へ一般化せず、企画・調査担当の利用者理解に対応。"
           },
           "optionChecks": [
             {
@@ -621,7 +629,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前回答と別の対象設定を明示。面積を増やさず使いやすくする目的に、区分、可変区画、高さの三方向が対応する。"
+            "reason": "同じ設置面積の条件で頻度による区分・可動仕切り・高さ利用を提案し、構造と安全の可否を設計部署へ確認するため企画担当の範囲を超えない。"
           },
           "optionChecks": [
             {
@@ -654,7 +662,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "安全に試せる試作と協力者を提示。動作、机上空間、期待との差の三入口を、条件を記録する試用へ対応させる。"
+            "reason": "取り出す動作・机上の占有範囲・期待と使用後の差を観察し、売上実証や品質試験とは区別する。調査結果を次の企画へ結ぶjob tag434の業務と一致。"
           },
           "optionChecks": [
             {
@@ -680,9 +688,9 @@
     {
       "slug": "game-planner-tool-choices",
       "sources": [
+        "https://shirusen.mext.go.jp/job_library/ゲームクリエイター/",
         "docs/editorial/company-career-material.txt：第1章 ゲームプランナー／ゲームデザイナー",
-        "https://www.nintendo.co.jp/jobs/introduction/planning/index.html",
-        "https://shirusen.mext.go.jp/job_library/ゲームクリエイター/"
+        "https://www.nintendo.co.jp/jobs/introduction/planning/index.html"
       ],
       "scenes": [
         {
@@ -698,7 +706,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三道具と現在の同一効果を先に説明。役割分担、別経路、情報を重ねる三方向があり、情報不足で行き詰まらない経路を共通で確保する。"
+            "reason": "道具の差を情報種類・目的地までの経路・情報の重ね方として仕様化するためプランナーの職務。行き詰まり回避を共通に置き、制作量や往復負担の懸念も各案と対応。"
           },
           "optionChecks": [
             {
@@ -731,7 +739,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通試作の二つ所持・拠点交換を明示し前案に非依存。行き先情報、途中交換、帰路短縮は選択の意味と再選択負担を調整する異なる方向。"
+            "reason": "出発前の情報・途中交換地点・拠点への短い経路は二個の所持制限を残す調整案。便利さと選択の意味を試作で比較し、効果を保証しない。"
           },
           "optionChecks": [
             {
@@ -764,7 +772,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別の共通試作と統一した操作説明を明示。選択理由、使用箇所、選び直しの三軸でルールが生む行動を観察する。"
+            "reason": "選択理由・使用地点・選び直しの動作を分けて観察し、感想と行動を照合する。任天堂の他職種との連携、テストプレイと改善の職務説明に対応。"
           },
           "optionChecks": [
             {
@@ -790,10 +798,10 @@
     {
       "slug": "engineer-duplicate-submission",
       "sources": [
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/314",
         "docs/editorial/company-career-material.txt：第1章 SE・プログラマ（Web業務は補完）",
         "https://developer.mozilla.org/ja/docs/Web/HTTP/Reference/Methods/POST",
-        "https://docs.aws.amazon.com/wellarchitected/2022-03-31/framework/rel_prevent_interaction_failure_idempotent.html",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/314"
+        "https://docs.aws.amazon.com/wellarchitected/2022-03-31/framework/rel_prevent_interaction_failure_idempotent.html"
       ],
       "scenes": [
         {
@@ -809,7 +817,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "許可済みテスト環境と二件登録を提示。操作送信、受信保存、保存応答の三地点で原因を絞り、連打防止のみの完了にしない。"
+            "reason": "画面操作・通信・保存・応答を分けて追う不具合調査であり、画面表示だけの企画ではない。POST再送で追加効果が生じ得るMDNの説明と整合。"
           },
           "optionChecks": [
             {
@@ -842,7 +850,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同じ申し込みに同じ番号を使用する共通設計。並行、応答喪失、内容違いの三境界条件を同じテスト設計段階へ置く。"
+            "reason": "同じ識別番号の並行送信、保存後の応答喪失、同番号で別内容の依頼を別々に試す。番号を付けるだけで重複防止を保証せず、正当な同内容の新規申込も区別する。"
           },
           "optionChecks": [
             {
@@ -875,7 +883,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "受付済み・処理中・結果不明を選択前に提示。全案で同じ依頼の番号を保ち、結果不明を成功や失敗と断言しない。"
+            "reason": "受付済み・処理中・結果不明のサーバー状態と画面の結合確認。通信失敗を未受付と断定せず、再確認手段と権限確認を含む各案の説明が一致。"
           },
           "optionChecks": [
             {
@@ -901,8 +909,8 @@
     {
       "slug": "childcare-block-town",
       "sources": [
-        "docs/editorial/company-career-material.txt：第17章 保育士",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/131"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/131",
+        "docs/editorial/company-career-material.txt：第17章 保育士"
       ],
       "scenes": [
         {
@@ -918,7 +926,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "四歳児の道と並行する遊びを提示。言葉、試す動き、周りとの位置関係を観察する三視点で、安全援助は全案に共通。"
+            "reason": "子どもの言葉・試す動作・周囲の空間を観察する三案。見守りを放置とせず、安全確保と本人の意図確認を共通条件にして保育士の環境援助を描く。"
           },
           "optionChecks": [
             {
@@ -951,7 +959,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別場面の橋、使用確認済み材料、空間の余地を提示。材料追加、場所調整、希望する子との関わりは同段階の援助。"
+            "reason": "橋を試す材料・場所・他児との関わりを選べるようにし、大人の完成形や共同活動を強制しない。各懸念は材料過多・大人都合・参加強制に対応。"
           },
           "optionChecks": [
             {
@@ -984,7 +992,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "場所を午後使うので作品は残せない条件を提示。写真、本人の絵、本人の言葉の三手段があり、明日の遊びを固定しない。"
+            "reason": "写真・本人の絵・保育士の記録はいずれも翌日の遊びの手掛かり。園の記録手順、本人の希望、翌日の気持ちの変化を尊重し、一場面から発達評価を行わない。"
           },
           "optionChecks": [
             {
@@ -1010,8 +1018,8 @@
     {
       "slug": "video-producer-location-sound",
       "sources": [
-        "docs/editorial/company-career-material.txt：第5章 映像・CMディレクター",
-        "https://homeworkers.mhlw.go.jp/casestudy/work/work10.html"
+        "https://homeworkers.mhlw.go.jp/casestudy/work/work10.html",
+        "docs/editorial/company-career-material.txt：第5章 映像・CMディレクター"
       ],
       "scenes": [
         {
@@ -1027,23 +1035,23 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "一分と撮れる三種の素材を提示。作業の流れ、空間の広がり、人の声という構成上の違いがあり、架空の同時性を作らない。"
+            "reason": "開店過程・通りから店・あいさつから展開の三案は演出構成を撮影音声担当へ伝える職務。あいさつ収録も相談可能な条件を設問前に明示する。"
           },
           "optionChecks": [
             {
               "optionId": "option-1",
               "status": "pass",
-              "reason": "作業映像と音を時間関係に沿ってつなぐ案。過程が見える利点に、通り全体が分かりにくい懸念が対応。"
+              "reason": "「開店の動きを追い、作業の音をつなぐ」で扱う行動：店を開け、品物を並べる流れを、使える素材の時間関係に沿って組み、手元と作業音を対応させる案を伝えます。 期待できる点：店が少しずつ整う過程を、動きと音の両方から見せられるか検討できます。 確認が残る点：細かな作業だけでは商店街の広がりが分かりにくいかもしれません。通りの様子を入れる位置も考えます。"
             },
             {
               "optionId": "option-2",
               "status": "pass",
-              "reason": "広景から店へ近づく構成で場所の導入を作る。長すぎる広景は店の時間を減らす一分内の制約を明記。"
+              "reason": "「通りの広い景色と音から、店へ近づく」で扱う行動：最初に通り全体を見せ、そこから店の手元へ寄る流れと、各場所で必要な音を撮影・音声の担当者へ伝えます。 期待できる点：初めて見る人が場所の雰囲気をつかんでから、一つの店へ目を向ける構成を検討できます。 確認が残る点：広い景色を長く見せると、一分の中で店の様子が薄くなります。切り替えるタイミングを試します。"
             },
             {
               "optionId": "option-3",
               "status": "pass",
-              "reason": "許可されたあいさつを入口にし、誰の声か文脈を保持。一つの声を全体の代表にしない。"
+              "reason": "「人のあいさつを入口に、開店の場面へ広げる」で扱う行動：許可を得て使えるあいさつの場面を入口にし、誰とどこで交わした声か分かる映像を添える案を作ります。 期待できる点：店の設備だけでなく、人の関わりから朝の空気を伝える方向を検討できます。 確認が残る点：一つの声を商店街全体の代表にしません。発言の文脈を保ち、ほかの場面とのつながりを確かめます。"
             }
           ]
         },
@@ -1060,7 +1068,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "現場再収録・別録り・発言不使用の可否を選択前に明示。全案で本人の了承と事実関係を確認し、聞こえない言葉を補作しない。"
+            "reason": "再収録時間、別録り、不使用の三方向を状況に提示。録音処理が必ず成功するとせず、意味と許諾を保つ演出判断で映像ディレクターの職務に合う。"
           },
           "optionChecks": [
             {
@@ -1093,7 +1101,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "初見の感想と使用可能素材を提示。比較対象以外の条件をそろえる方針を共通とし、少人数の声を全体へ一般化しない。"
+            "reason": "環境音の区間・広い景色の尺・音画の切替を比較する三案は漠然とした感想を検証する演出指示。状況にない『静かにした』というタイトルの前提を置かず、作業と場所の伝わり方の違いを示す。"
           },
           "optionChecks": [
             {
@@ -1114,7 +1122,7 @@
           ]
         }
       ],
-      "sha256": "92d3ca831bfe0352a0884c464bc20602f5f4600fe21151c0d67f20f9e03bc4e1"
+      "sha256": "b76f972f48fd236c6cc7846e2dd05970811ef3ee29a08e6a20175ce4782e4071"
     }
   ]
 }

@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-admission-guide",
+  "order": 273,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "入院前の手続きを、見通せる案内に。",
+  "description": "事務手続と医療上の説明を分けて案内する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務の学びでは、入院の手続を案内し、質問の内容に応じて院内の職種につなぐ役割を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "医療事務の仕事を参考にした架空の職場設定です。文書内容の医学的判断、診療の順番・必要性は医療職へつなぐ。旧い保険証手順、診療報酬の具体的な金額や点数は転用しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "準備することを分ける",
+      "situation": "医療事務として予定入院の手続きを案内します。治療や持病の相談は医療職へつなぎ、必要書類は院内の正式な一覧を使います。",
+      "question": "説明の入口は？",
+      "contextExplanation": "全部を一度に話すより、準備する人が順を追えるようにします。",
+      "insight": "家で準備できる順に案内する",
+      "perspective": "準備する人が、何を、いつまでに、どこへ出せばよいかをたどれると、複数の書類も整理しやすくなります。",
+      "reflectionResponse": "「入院の準備をする人が、家で何から始めればいいか考えたい。」",
+      "workConnection": "医療事務の入院手続の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "期限順に並べる",
+          "explanation": "いつまでに必要かを示します。",
+          "benefit": "準備の順番が見えます。",
+          "caution": "期限だけで内容を省略しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "提出先で分ける",
+          "explanation": "どこへ出すか整理します。",
+          "benefit": "窓口を間違えにくいです。",
+          "caution": "同じ書類の重複提出を求めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "本人が困る点から",
+          "explanation": "分かりにくい項目を聞きます。",
+          "benefit": "必要な説明を絞れます。",
+          "caution": "必須事項の案内も漏らしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "事務以外の質問",
+      "situation": "説明中に『薬はどう持っていけばよいか』と質問がありました。医療事務では判断せず、医療職へつなぎます。",
+      "question": "引き継ぎの重点は？",
+      "contextExplanation": "一般的な案内に見えても個別の医療判断が関わる場合があります。",
+      "insight": "薬についての質問を医療職につなぐ",
+      "perspective": "患者の言葉を保って医療職へ渡し、誰からどう返事が来るかを伝えると、事務手続の続きも分かります。",
+      "reflectionResponse": "「窓口で答えが出なくても、誰が返事をくれるかまで知りたい。」",
+      "workConnection": "医療事務の院内の連絡調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "質問を本人の言葉で",
+          "explanation": "内容を正確に伝えます。",
+          "benefit": "意図のずれを減らせます。",
+          "caution": "不要な診療情報は広げません。"
+        },
+        {
+          "id": "option-2",
+          "label": "連絡方法を確認",
+          "explanation": "直接説明か折り返しかを調整します。",
+          "benefit": "回答を受け取りやすいです。",
+          "caution": "折り返し時刻を独断で約束しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "事務手続と分ける",
+          "explanation": "残る手続を明確にします。",
+          "benefit": "全体が止まる混乱を減らせます。",
+          "caution": "医療上の回答を急がせません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "案内を持ち帰る",
+      "situation": "書類の説明が終わりました。本人は家で家族と準備を確かめたいと話します。",
+      "question": "補助資料の形は？",
+      "contextExplanation": "病院の正式な案内を基にし、個別の医療指示を勝手に書き換えません。",
+      "insight": "帰宅後の疑問も想定してまとめる",
+      "perspective": "準備の一覧、問い合わせ先、当日の流れはそれぞれ別の不安に答えます。病院の正式な案内と照らして手渡します。",
+      "reflectionResponse": "「家族と一緒に見た時に、次の行動が分かる案内にしたい。」",
+      "workConnection": "医療事務の事務案内の整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "準備の確認欄",
+          "explanation": "必要事項を一覧にします。",
+          "benefit": "済んだ項目を追えます。",
+          "caution": "確認欄が正式な提出の代わりにはなりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "問い合わせ先",
+          "explanation": "用件ごとの窓口を示します。",
+          "benefit": "疑問を解消しやすいです。",
+          "caution": "受付時間も明確にします。"
+        },
+        {
+          "id": "option-3",
+          "label": "当日の流れ",
+          "explanation": "来院からの手順を示します。",
+          "benefit": "動きを想像できます。",
+          "caution": "診療状況で変わる場合も伝えます。"
+        }
+      ]
+    }
+  ]
+}

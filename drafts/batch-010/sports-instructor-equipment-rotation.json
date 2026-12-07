@@ -1,0 +1,137 @@
+{
+  "slug": "sports-instructor-equipment-rotation",
+  "order": 239,
+  "name": "スポーツインストラクター",
+  "category": "スポーツ",
+  "entryTitle": "待つ時間も、学べる時間に。",
+  "description": "道具の数が限られた教室を組み立てる。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "体育学",
+    "健康科学",
+    "スポーツ指導"
+  ],
+  "learningIds": [
+    "sports"
+  ],
+  "learning": "運動の学びは、動きを観察し、本人と目標を考える指導にもつながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "スポーツインストラクター",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/120",
+    "checkedAt": "2026-11-19",
+    "background": "スポーツインストラクターの仕事を参考にした架空の職場設定です。専門範囲内の初心者向け教室を想定。安全・負荷の確認は全案共通。痛みへの診断や治療はせず、上達や健康効果を保証しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "道具が足りない",
+      "situation": "用具の点検と安全な人数管理を済ませた教室です。練習用の道具が全員分なく、交代が必要です。",
+      "question": "どう組む？",
+      "contextExplanation": "順番待ちを減らすだけでなく、休憩と安全な動線を確保します。",
+      "insight": "道具を使わない時間を設計する",
+      "perspective": "順番を待つ場所、別の動きをする場所、休む場所まで決めて初めて、道具の少ない教室が回ります。",
+      "reflectionResponse": "「自分の順番が来るまで、何に注目すればいいか分かる教室がいい。」",
+      "workConnection": "スポーツインストラクターの実技教室の構成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "少人数で順に回る",
+          "explanation": "グループごとに使う順と待機場所を決めます。",
+          "benefit": "順番が明確になります。",
+          "caution": "待つ間の場所も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "道具なしの練習と組む",
+          "explanation": "道具を使う練習と、使わない練習の負荷を合わせて見ます。",
+          "benefit": "参加の時間を作れます。",
+          "caution": "負荷が過剰にならないよう見ます。"
+        },
+        {
+          "id": "option-3",
+          "label": "観察する役を設ける",
+          "explanation": "待つ人には次の自分の番に生かせる観察点を一つ伝えます。",
+          "benefit": "他者の動きから学べます。",
+          "caution": "参加者に安全管理を任せません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "交代を分かりやすく",
+      "situation": "教室では交代時に道具と人の動きが重なります。混雑する場合は止めて配置を確認します。",
+      "question": "交代を分かりやすくする工夫は？",
+      "contextExplanation": "合図だけで安全は保てません。配置と人数を合わせて調整します。",
+      "insight": "人と道具が交差しない交代を作る",
+      "perspective": "練習を終えた人の動きと次の人が入る動きを別々に追うと、交差する場所が見つかります。",
+      "reflectionResponse": "「練習そのものより、交代するときが混むこともある。」",
+      "workConnection": "スポーツインストラクターの教室の進行を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "動く順を示す",
+          "explanation": "終えた人が出てから次の人が入る順序を示します。",
+          "benefit": "交差を減らせます。",
+          "caution": "全員に伝わったか確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "置く場所を決める",
+          "explanation": "通路を空けたまま戻せる位置に用具の置き場を作ります。",
+          "benefit": "次の人が受け取りやすいです。",
+          "caution": "通路を塞がない場所が必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "合図を二つ組む",
+          "explanation": "声が聞こえにくい人にも届くよう、同じ意味の合図を目でも示します。",
+          "benefit": "気づきやすくできます。",
+          "caution": "複雑な合図は避けます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "学べた内容を確かめる",
+      "situation": "交代方式を試した後、待つ時間の感じ方が人によって違いました。",
+      "question": "何を振り返る？",
+      "contextExplanation": "活動時間の長さだけで、練習の質を評価しません。",
+      "insight": "待ち時間をどう過ごせたかを聞く",
+      "perspective": "待った時間が休息になった人と、出番が足りなかった人を区別すると、次の配分を考えられます。",
+      "reflectionResponse": "「同じ待ち時間でも、休めた人ともっと試したかった人がいそう。」",
+      "workConnection": "スポーツインストラクターの指導内容の評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "練習できた回数",
+          "explanation": "人ごとの回数を見て、交代の順に偏りがなかったかを調べます。",
+          "benefit": "順番を調整できます。",
+          "caution": "回数だけで習得は分かりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "見て気づいたこと",
+          "explanation": "見ていて自分でも試したくなった動きを聞きます。",
+          "benefit": "見る時間の働きが分かります。",
+          "caution": "他人を採点させません。"
+        },
+        {
+          "id": "option-3",
+          "label": "疲れと待ち時間",
+          "explanation": "休めたか、待ちすぎたかを参加者自身に尋ねます。",
+          "benefit": "休憩との釣り合いを考えられます。",
+          "caution": "安全な負荷は指導者が確認します。"
+        }
+      ]
+    }
+  ]
+}

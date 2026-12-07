@@ -9,7 +9,11 @@
   "cardTheme": "solve",
   "color": "#e4f0fb",
   "ink": "#346d9b",
-  "interests": ["solve", "make", "support"],
+  "interests": [
+    "solve",
+    "make",
+    "support"
+  ],
   "estimatedMinutes": 3,
   "reviewStatus": "editorial-draft",
   "mission": "家族の玄関の使い方を聞き、収納と出入りを両立する改修案を考えます。",
@@ -19,9 +23,15 @@
     "goal": "必要な収納と通り道を、予算の中で相談できる案にする",
     "constraint": "現況の寸法と動かせない部分は調査済み。構造・設備・安全性の確認と依頼者の了承を経て計画する。"
   },
-  "studies": ["建築計画", "住居学", "建築材料"],
+  "studies": [
+    "建築計画",
+    "住居学",
+    "建築材料"
+  ],
   "learning": "暮らしの動きを聞き取り、収納の寸法や扉の開き方、工事費の違いを考えました。建築の学びで、図面・材料・設備をどのように組み合わせて計画するかを見てみましょう。",
-  "learningIds": ["architecture"],
+  "learningIds": [
+    "architecture"
+  ],
   "reference": {
     "title": "建築設計技術者",
     "publisher": "厚生労働省 job tag",
@@ -96,7 +106,11 @@
       "perspective": "物の寸法に、人が使うときの動きを重ねて考えます。",
       "insight": "置けることと使えることを分ける",
       "reflectionResponse": "棚だけなら収まるのに、扉を開けると人の通り道と重なる。その違いが気になったのかもしれません。物の大きさに、人が立つ場所や動く場所を重ねて考えてみたくなりそうです。",
-      "workConnection": "機能・空間の条件を調整し、設計図へまとめる業務に対応する。収納方式は比較の方向を示す案であり、現実の住宅で施工可能・安全と判定した設計ではない。"
+      "workConnection": "機能・空間の条件を調整し、設計図へまとめる業務に対応する。収納方式は比較の方向を示す案であり、現実の住宅で施工可能・安全と判定した設計ではない。",
+      "image": {
+        "src": "assets/entryStorageDoor.svg",
+        "alt": "収納棚の前に開く扉が、人の通り道に重なる配置の模式図。"
+      }
     },
     {
       "id": "scene-3",

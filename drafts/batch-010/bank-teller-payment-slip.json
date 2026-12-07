@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-payment-slip",
+  "order": 280,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "一枚の払込票を、確実な受付へ。",
+  "description": "税金などの支払い手続で情報を照合する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の学びは、取引の仕組みと正確な事務処理につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "銀行窓口担当者の仕事を参考にした架空の職場設定です。銀行ごとの本人確認・受付手順に従う。相続の権利判断は担当窓口等へつなぎ、一律の必要書類・手数料・発行期日を断定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "受付できるか確認",
+      "situation": "銀行窓口で払込票による支払いを受けます。本人等の必要な確認と取扱可否の照合は銀行の手順に従います。",
+      "question": "案内前の整理は？",
+      "contextExplanation": "銀行や票の種類で扱いが異なります。期限を過ぎても必ず受け付けられるとは言いません。",
+      "insight": "この窓口で取り扱える票かを確かめる",
+      "perspective": "同じように見える票でも、発行元、期限、取り扱う金融機関が異なる場合があります。票の記載と正式な取扱条件を照合します。",
+      "reflectionResponse": "「いつもの窓口でも、この票を受け付けられるかは別の確認なんだ。」",
+      "workConnection": "銀行窓口担当者の支払いの受付を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "払込票の種類",
+          "explanation": "発行元と様式を確認します。",
+          "benefit": "取扱手順を選べます。",
+          "caution": "見た目だけで判断しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "支払いたい内容",
+          "explanation": "複数枚なら対象を確認します。",
+          "benefit": "取り違えを減らせます。",
+          "caution": "金額は正式な票と照合します。"
+        },
+        {
+          "id": "option-3",
+          "label": "期限などの条件",
+          "explanation": "記載と銀行の案内を照合します。",
+          "benefit": "確認が必要な票を分けられます。",
+          "caution": "不明な点は発行元等へ確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "合計を確認する",
+      "situation": "受付可能な複数の払込票があります。利用者と対象・金額を確認して処理します。",
+      "question": "確認を支える工夫は？",
+      "contextExplanation": "計算が合うだけでは、払う対象が正しいとは限りません。",
+      "insight": "合計額と支払対象を別々に確かめる",
+      "perspective": "合計が合っていても、本日支払いたい票の組み合わせが違うことがあります。対象を特定してから合計を照合します。",
+      "reflectionResponse": "「足し算が合っていても、一枚が別の票なら違う支払いになる。」",
+      "workConnection": "銀行窓口担当者の支払内容の照合を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "一枚ずつ読み合わせ",
+          "explanation": "対象を順に確認します。",
+          "benefit": "行き違いを探せます。",
+          "caution": "周囲に個人情報が伝わらないようにします。"
+        },
+        {
+          "id": "option-2",
+          "label": "内訳と合計を分ける",
+          "explanation": "二段階で示します。",
+          "benefit": "全体を理解できます。",
+          "caution": "集計元の取り違えも確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "支払わない票を分ける",
+          "explanation": "今回の対象外を区別します。",
+          "benefit": "混入を減らせます。",
+          "caution": "勝手に対象から外しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "返す物をそろえる",
+      "situation": "処理が完了し、銀行の手順で控えや返却物を確認します。今回支払わなかった払込票も預かっています。",
+      "question": "渡し方の重点は？",
+      "contextExplanation": "受付済みと未処理を混ぜず、利用者が後で確かめられるようにします。",
+      "insight": "支払済みの控えと未処理の票を分ける",
+      "perspective": "控えと未処理の票を受け取る人に区別して示すと、帰宅後にもどの支払いが残っているかを判断できます。",
+      "reflectionResponse": "「どれが控えでどれが未払いか、封筒を開けても分かるようにしたい。」",
+      "workConnection": "銀行窓口担当者の処理後の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "処理済みの控え",
+          "explanation": "対象ごとに確認します。",
+          "benefit": "支払いを振り返れます。",
+          "caution": "保管の案内も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "未処理の物",
+          "explanation": "残る票を明確にします。",
+          "benefit": "払い忘れを防ぐ手がかりになります。",
+          "caution": "次の受付を無条件に保証しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "問い合わせ先",
+          "explanation": "疑問の確認方法を示します。",
+          "benefit": "後の対応を見通せます。",
+          "caution": "発行元と銀行の役割を分けます。"
+        }
+      ]
+    }
+  ]
+}

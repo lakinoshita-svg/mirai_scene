@@ -1,0 +1,136 @@
+{
+  "slug": "hr-interview-questions",
+  "order": 187,
+  "name": "人事担当者",
+  "category": "事務",
+  "entryTitle": "面接で、仕事につながる話を聞く。",
+  "description": "応募者の経験を公平に理解できる質問と記録を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経営学",
+    "人材育成"
+  ],
+  "learningIds": [
+    "business"
+  ],
+  "learning": "人事では仕事の条件を理解し、公平な採用を支える準備を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "人事事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/432",
+    "checkedAt": "2026-11-18",
+    "background": "募集採用の事務を参照。職務に関係する事項だけを扱い家庭や属性で評価しない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "人柄がよい人、では曖昧",
+      "situation": "あなたは人事担当者。部門と採用面接を準備します。「人柄がよい人」という希望を、仕事に関係する確認事項へ整理します。",
+      "question": "部門へ何を聞く？",
+      "contextExplanation": "抽象的な人物像だけでは、面接官ごとに好みが混ざります。実際の業務で必要な行動や経験を確認し、職務に関係のない家庭事情などは質問しません。",
+      "insight": "人物像を仕事の行動へ置き換える",
+      "reflectionResponse": "感じのよさという印象から離れ、仕事で何が必要か考える。その公平さが気になったのかもしれません。",
+      "perspective": "人物像を仕事の行動へ置き換える",
+      "workConnection": "職務に関連する採用基準の整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "よく起きる業務場面を聞く",
+          "explanation": "顧客対応やチーム作業で必要な行動を確認します。",
+          "benefit": "質問の対象を具体化できる。",
+          "caution": "現職者と同じ性格を求める基準にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "入社時に必要な経験を分ける",
+          "explanation": "入社後に学べることとの違いを相談します。",
+          "benefit": "過剰な条件を避けやすい。",
+          "caution": "育成体制があるかも確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "評価する根拠を言葉にする",
+          "explanation": "どんな話から判断するか部門と整理します。",
+          "benefit": "面接官の解釈をそろえやすい。",
+          "caution": "一つの行動で人格を決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "経験をどう聞き出す？",
+      "situation": "部門と「情報を整理して周囲に伝える仕事」が多いと確認しました。共通の質問案を用意します。",
+      "question": "仕事に関わる経験を聞くために、どの質問から始める？",
+      "contextExplanation": "経験の派手さより、どんな状況で何を考えたかを聞きます。職務に関連する同じ軸で確認し、話す速さや緊張だけで能力を決めません。",
+      "insight": "経験の中の考え方を聞く",
+      "reflectionResponse": "成果の大きさだけでなく、その人が何をしたかを知る。その聞き方が面白かったのかもしれません。",
+      "perspective": "経験の中の考え方を聞く",
+      "workConnection": "職務に対応した面接質問の準備。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "情報を整理した経験を尋ねる",
+          "explanation": "状況、行動、結果を順に聞く質問を作ります。",
+          "benefit": "具体的な行動を理解しやすい。",
+          "caution": "話の上手さだけを評価しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "伝える時に工夫した点を聞く",
+          "explanation": "相手や目的をどう考えたか尋ねます。",
+          "benefit": "判断の背景を知れる。",
+          "caution": "応募者の答えを望む方向へ誘導しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "困った時の対応を尋ねる",
+          "explanation": "情報不足や行き違いへの行動を聞きます。",
+          "benefit": "難しい場面での考え方を知れる。",
+          "caution": "失敗した経験を人格の欠点にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "印象が面接官で違う",
+      "situation": "面接後、ある面接官は「落ち着いていた」、別の面接官は「消極的」と話しました。共通基準に沿って記録を確認します。",
+      "question": "意見をどう整理する？",
+      "contextExplanation": "同じ様子も印象で言葉が変わります。応募者の発言や行動と評価を分け、基準に対応する根拠を確かめます。多数派の印象だけで結論を出しません。",
+      "insight": "印象と根拠を分ける",
+      "reflectionResponse": "人を判断する場だからこそ、印象を事実に戻す。その責任が気になったのかもしれません。",
+      "perspective": "印象と根拠を分ける",
+      "workConnection": "採用面接記録の整理と評価調整。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "評価の根拠となった発言を確認する",
+          "explanation": "各面接官が何を見聞きしたか共有します。",
+          "benefit": "同じ事実を比べやすい。",
+          "caution": "記憶にない発言を補いません。"
+        },
+        {
+          "id": "option-2",
+          "label": "職務の基準との対応を見る",
+          "explanation": "評価が確認したい能力と関係するか照らします。",
+          "benefit": "個人的な好みを減らす助けになる。",
+          "caution": "基準自体の妥当性も必要に応じ見直します。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認できなかった項目を分ける",
+          "explanation": "根拠不足を未確認として整理します。",
+          "benefit": "不明を低評価へ置き換えにくい。",
+          "caution": "追加確認は採用手順と公平性に沿って行います。"
+        }
+      ]
+    }
+  ]
+}

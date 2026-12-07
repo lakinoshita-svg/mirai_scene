@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { sourceSnapshot } from './lib/sourceSnapshot.mjs';
 const root = process.cwd();
 const before = sourceSnapshot(root);
-const commands = [['scripts/contentAudit.mjs'], ['node_modules/@astrojs/check/bin/astro-check.js'], ['node_modules/astro/bin/astro.mjs', 'build'], ['--test', ...fs.readdirSync('tests').filter(name => name.endsWith('.test.mjs')).map(name => `tests/${name}`)], ['scripts/syncInquiryLinks.mjs']];
+const commands = [['scripts/checkImages.mjs'], ['scripts/contentAudit.mjs'], ['node_modules/@astrojs/check/bin/astro-check.js'], ['node_modules/astro/bin/astro.mjs', 'build'], ['--test', ...fs.readdirSync('tests').filter(name => name.endsWith('.test.mjs')).map(name => `tests/${name}`)], ['scripts/syncInquiryLinks.mjs']];
 for (const command of commands) {
   const result = spawnSync(process.execPath, command, {stdio:'inherit'});
   if (result.status !== 0) process.exit(result.status || 1);

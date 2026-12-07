@@ -1,0 +1,136 @@
+{
+  "slug": "beauty-fringe-consultation",
+  "order": 227,
+  "name": "美容師",
+  "category": "美容",
+  "entryTitle": "少しの長さにも、好みがある。",
+  "description": "前髪の希望を言葉と確認で合わせる。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "美容",
+    "接客・コミュニケーション"
+  ],
+  "learningIds": [
+    "beauty"
+  ],
+  "learning": "美容の学びでは技術に加え、髪の状態と希望に合った説明も大切です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "美容師",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+    "checkedAt": "2026-11-19",
+    "background": "美容師の仕事を参考にした架空の職場設定です。美容師として希望と仕上がりを確かめる。写真の完全な再現や次回も同じ希望とは断定しない。眼鏡の修理・疾病の判断とは区別する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "短めの意味を聞く",
+      "situation": "美容師です。客は『前髪を少し短めに』と希望しています。髪や頭皮の状態は確認済みで、長さのイメージを合わせます。",
+      "question": "何を手がかりにする？",
+      "contextExplanation": "『少し』は人によって違います。確認する前に切り進めません。",
+      "insight": "「少し」を長さに置き換える",
+      "perspective": "眉との位置、避けたい短さ、いつもの分け方を合わせると、同じ「少し」から想像した長さの違いに気づけます。",
+      "reflectionResponse": "「私の「短め」って、どこまで切ることだろう。」",
+      "workConnection": "美容師のヘアスタイルの相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "残したい位置",
+          "explanation": "眉にかかるか、眉が見えるかを鏡で一緒に指します。",
+          "benefit": "長さを具体化できます。",
+          "caution": "乾いた時の違いも説明します。"
+        },
+        {
+          "id": "option-2",
+          "label": "避けたい状態",
+          "explanation": "以前短すぎると感じた位置を聞いて、残したい範囲を探ります。",
+          "benefit": "境界を共有できます。",
+          "caution": "避けたいことだけでは形は決まりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "普段の分け方",
+          "explanation": "下ろした時と横に流した時のどちらを基準にするかを聞きます。",
+          "benefit": "生活に合う案を考えられます。",
+          "caution": "日によって変える人もいます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "確認しながら進める",
+      "situation": "希望を聞き、施術内容を合意しました。専門的なカット操作ではなく、途中の確認の取り方を考えます。",
+      "question": "どう確かめる？",
+      "contextExplanation": "本人の返事を待ち、鏡で見える範囲を確認します。",
+      "insight": "途中で希望を合わせる",
+      "perspective": "正面と普段の分け方では見える長さが違います。さらに短くする前に、本人が確かめる機会をつくります。",
+      "reflectionResponse": "「もう少し切る前に、自分で見られると話しやすい。」",
+      "workConnection": "美容師の施術中の意思確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "正面で確認",
+          "explanation": "正面の鏡で眉との間隔を見てもらいます。",
+          "benefit": "本人の印象を聞けます。",
+          "caution": "横からの見え方も別に確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "普段の分け方で確認",
+          "explanation": "普段の向きに流し、目にかかる感じも確かめてもらいます。",
+          "benefit": "仕上がりを想像できます。",
+          "caution": "仕上げ途中と完成は異なります。"
+        },
+        {
+          "id": "option-3",
+          "label": "気になる箇所を聞く",
+          "explanation": "「もう少し残したいところはありますか」と本人の言葉を待ちます。",
+          "benefit": "言いにくい希望を拾えます。",
+          "caution": "美容師の推測で決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次回につながる記録",
+      "situation": "仕上がりを本人と確認し、希望する形になりました。客の同意と店のルールに沿って記録します。",
+      "question": "何を残す？",
+      "contextExplanation": "写真だけでは好みの理由が残りません。必要な情報を扱います。",
+      "insight": "好みを次の相談につなぐ",
+      "perspective": "長さは仕上がりの記録、感想はその人が気に入った理由です。次回は記録を見ながら今の希望を聞けます。",
+      "reflectionResponse": "「覚えてもらえるとうれしいのは、長さより好きだった理由かも。」",
+      "workConnection": "美容師の顧客記録の活用を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "長さと分け方",
+          "explanation": "分け目と仕上げた位置を組み合わせて残します。",
+          "benefit": "次回の相談に使えます。",
+          "caution": "次回も同じ希望とは限りません。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人の感想",
+          "explanation": "「横に流しやすい」など、本人が気に入った点を記します。",
+          "benefit": "好みを理解できます。",
+          "caution": "一言を固定的な好みにしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認した注意点",
+          "explanation": "避けたいと話した状態を、次回も確認できる言葉で残します。",
+          "benefit": "再相談の手がかりになります。",
+          "caution": "髪の状態は毎回確認します。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "municipal-officer-application-guide",
+  "order": 281,
+  "name": "地方公務員（市区町村の行政事務）",
+  "category": "公務",
+  "entryTitle": "申請の案内を、迷わず読める順に。",
+  "description": "自治体の制度案内を利用者の行動に沿って整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "行政",
+    "政治学",
+    "地域政策"
+  ],
+  "learningIds": [
+    "public-service"
+  ],
+  "learning": "公務では調査や資料作成を通じて、地域の事業を検討します。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "地方公務員（行政事務）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+    "checkedAt": "2026-11-19",
+    "background": "地方公務員（市区町村の行政事務）の仕事を参考にした架空の職場設定です。担当業務としての案内や企画資料を扱う。制度・予算・対応の可否を独断で決定せず、集計方法の差と未決定事項を明示する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "どこで迷うのか",
+      "situation": "自治体の行政事務職です。地域講座の利用補助について問い合わせが多く、案内を整えます。対象や条件は正式な制度資料で確認します。",
+      "question": "整理の入口は？",
+      "contextExplanation": "要件を勝手に簡略化せず、どの情報が見つからないのかを調べます。",
+      "insight": "どの情報で申請が止まるか探す",
+      "perspective": "問い合わせの多い言葉と、利用者が実際に迷った手順を対応させると、条件を保ったまま説明を整えられます。",
+      "reflectionResponse": "「申請したいのに進めない人が、どこで止まるか見てみたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の行政サービスの案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "質問を分類する",
+          "explanation": "対象・期限・書類に分けます。",
+          "benefit": "迷う箇所が見えます。",
+          "caution": "問い合わせしない人の困り事も考えます。"
+        },
+        {
+          "id": "option-2",
+          "label": "申請の順をたどる",
+          "explanation": "利用者の行動に沿って読みます。",
+          "benefit": "情報の飛びを探せます。",
+          "caution": "一つの利用経路だけで判断しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "言葉の意味を確認",
+          "explanation": "専門語の多い所を探します。",
+          "benefit": "説明を補えます。",
+          "caution": "正式な条件との対応を保ちます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "案内の形を決める",
+      "situation": "担当部署で内容を確認しました。Webと紙の両方で案内します。",
+      "question": "構成の重点は？",
+      "contextExplanation": "必要な例外や条件を残し、まず自分に関係があるか分かるようにします。",
+      "insight": "対象と次の行動が分かる順に並べる",
+      "perspective": "対象の判断と準備の手順は読み手の別々の疑問です。紙でも画面でも、必要な例外をたどれる位置に置きます。",
+      "reflectionResponse": "「自分が申し込めると分かった直後に、次に何をするか読みたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の広報文の作成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "対象者から説明",
+          "explanation": "利用できる条件を先に示します。",
+          "benefit": "関係があるか考えられます。",
+          "caution": "判定が必要な場合は窓口へつなぎます。"
+        },
+        {
+          "id": "option-2",
+          "label": "手順を順番に表示",
+          "explanation": "準備から提出までを並べます。",
+          "benefit": "行動を見通せます。",
+          "caution": "期限や必要条件も併記します。"
+        },
+        {
+          "id": "option-3",
+          "label": "よくある疑問を添える",
+          "explanation": "質問の多い所を補います。",
+          "benefit": "迷いを解消しやすいです。",
+          "caution": "疑問集だけに重要条件を置きません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "伝わり方を確かめる",
+      "situation": "案内の内容を正式に確認した上で、試読してもらいます。実際の個人情報は使いません。",
+      "question": "何を見る？",
+      "contextExplanation": "読みやすい感想だけでなく、必要な情報を見つけられるかを確かめます。",
+      "insight": "初めて読む人ができることを確かめる",
+      "perspective": "架空の利用者として書類や期限を実際に探してもらうと、書き手が「載せた」情報が見つかるかを確認できます。",
+      "reflectionResponse": "「「読みやすいですか」より、書類を探してもらうと気づけそう。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の行政案内の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "必要書類を探す",
+          "explanation": "架空の条件で読んでもらいます。",
+          "benefit": "情報の見つけやすさが分かります。",
+          "caution": "一例だけで全員に通じるとはしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "期限を説明してもらう",
+          "explanation": "解釈の違いを見ます。",
+          "benefit": "誤解を探せます。",
+          "caution": "読み手を試験する雰囲気にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "問い合わせ先を探す",
+          "explanation": "迷った場合の動線を見ます。",
+          "benefit": "相談につながるか分かります。",
+          "caution": "紙の利用者も確認します。"
+        }
+      ]
+    }
+  ]
+}

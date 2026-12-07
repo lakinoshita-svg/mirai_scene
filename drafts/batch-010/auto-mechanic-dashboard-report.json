@@ -1,0 +1,136 @@
+{
+  "slug": "auto-mechanic-dashboard-report",
+  "order": 291,
+  "name": "自動車整備士",
+  "category": "自動車",
+  "entryTitle": "消えた表示も、確認の手がかり。",
+  "description": "警告表示について聞き取り、点検へつなげる。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "自動車整備",
+    "自動車工学"
+  ],
+  "learningIds": [
+    "automotive"
+  ],
+  "learning": "整備技術と記録・説明は、車を使う人との信頼を支えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "自動車整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+    "checkedAt": "2026-11-19",
+    "background": "自動車整備士の仕事を参考にした架空の職場設定です。整備手順と顧客の承諾範囲を守る。危険な再現走行や基準値の推測を求めない。指定工場の完成検査などの最終判断は所定の体制で行う。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "表示の状況を聞く",
+      "situation": "自動車整備士です。車は整備工場に搬入済みで、利用者が『走行中に表示が出たが今は消えている』と話します。",
+      "question": "聞き取りの軸は？",
+      "contextExplanation": "消えたから安全とは判断しません。所定の点検と安全確認を行います。",
+      "insight": "消えた表示を言葉からたどる",
+      "perspective": "表示の形や出た場面を聞くと、今は見えない現象にも手がかりができます。覚えていない点は未確認のまま残します。",
+      "reflectionResponse": "「何色だったかを無理に思い出すより、覚えている場面を伝えたい。」",
+      "workConnection": "自動車整備士の不具合の聞き取りを扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "表示の見え方",
+          "explanation": "覚えている範囲で聞きます。",
+          "benefit": "対象を絞る手がかりになります。",
+          "caution": "記憶だけで表示を断定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "出た時の状況",
+          "explanation": "運転や周囲の条件を聞きます。",
+          "benefit": "点検条件を考えられます。",
+          "caution": "危険な再現走行は求めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "ほかの変化",
+          "explanation": "音や操作感の違いを聞きます。",
+          "benefit": "関連情報を集められます。",
+          "caution": "症状だけで原因を決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "記録と点検を合わせる",
+      "situation": "車種に合う資料と診断機器で確認します。記録された情報があっても、それだけで交換部品を決めません。",
+      "question": "整理の重点は？",
+      "contextExplanation": "利用者の話、車両記録、点検結果を分けて照合します。",
+      "insight": "利用者の話と車の記録を照合する",
+      "perspective": "記録にある情報と運転者が見た表示が同じ時のものかを確かめると、部品を決めつけずに次の点検を考えられます。",
+      "reflectionResponse": "「車の記録に何かあっても、その日の表示と同じかが最初の問いなんだ。」",
+      "workConnection": "自動車整備士の故障診断の情報整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "発生条件との対応",
+          "explanation": "聞き取りと記録を並べます。",
+          "benefit": "一致と違いを探せます。",
+          "caution": "時点が違う情報を混ぜません。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な確認項目",
+          "explanation": "資料に沿って整理します。",
+          "benefit": "点検の抜けを探せます。",
+          "caution": "基準や手順を独自に省きません。"
+        },
+        {
+          "id": "option-3",
+          "label": "未確認の範囲",
+          "explanation": "まだ分からない点を示します。",
+          "benefit": "次の点検を相談できます。",
+          "caution": "不明を問題なしと扱いません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "分かった範囲を説明",
+      "situation": "必要な点検を行い、責任者と対応方針を確認しました。利用者へ結果を説明します。",
+      "question": "説明の軸は？",
+      "contextExplanation": "確定した内容と可能性を区別します。走行可否の判断は所定の基準と体制に従います。",
+      "insight": "事実と点検後の見通しを伝え分ける",
+      "perspective": "確認できた状態、必要と考えた作業、その根拠をつなぐと、利用者が次の依頼を相談できます。",
+      "reflectionResponse": "「結果を聞くなら、確かめたこととまだ調べることを知りたい。」",
+      "workConnection": "自動車整備士の点検結果の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認した事実",
+          "explanation": "見つかった状態を伝えます。",
+          "benefit": "説明の根拠が分かります。",
+          "caution": "専門用語だけで済ませません。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な対応",
+          "explanation": "理由と作業を結びます。",
+          "benefit": "依頼内容を考えられます。",
+          "caution": "費用と承諾も確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "今後の連絡方法",
+          "explanation": "再び気づいた時の窓口を示します。",
+          "benefit": "相談につながります。",
+          "caution": "自己判断の走行を促しません。"
+        }
+      ]
+    }
+  ]
+}

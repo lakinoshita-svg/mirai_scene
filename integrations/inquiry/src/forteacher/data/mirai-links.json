@@ -83,6 +83,10 @@
       {
         "id": "architecture",
         "label": "建築"
+      },
+      {
+        "id": "civil-engineering",
+        "label": "土木・測量"
       }
     ],
     "careers": [
@@ -315,6 +319,10 @@
       {
         "id": "finance",
         "label": "経済・金融"
+      },
+      {
+        "id": "retail",
+        "label": "販売・店舗運営"
       }
     ],
     "careers": [
@@ -541,6 +549,10 @@
       {
         "id": "welfare",
         "label": "介護・福祉"
+      },
+      {
+        "id": "social-work",
+        "label": "社会福祉・相談援助"
       }
     ],
     "careers": []
@@ -559,6 +571,10 @@
       {
         "id": "materials",
         "label": "材料・化学"
+      },
+      {
+        "id": "food-science",
+        "label": "食品科学"
       }
     ],
     "careers": []
@@ -730,6 +746,271 @@
       {
         "id": "medical-administration",
         "label": "医療事務"
+      }
+    ],
+    "careers": []
+  },
+  "medical_physical_therapy": {
+    "fields": [
+      {
+        "id": "physical-therapy",
+        "label": "理学療法"
+      }
+    ],
+    "careers": []
+  },
+  "rehabilitation_physical": {
+    "fields": [
+      {
+        "id": "physical-therapy",
+        "label": "理学療法"
+      }
+    ],
+    "careers": []
+  },
+  "medical_occupational_therapy": {
+    "fields": [
+      {
+        "id": "occupational-therapy",
+        "label": "作業療法"
+      }
+    ],
+    "careers": []
+  },
+  "rehabilitation_occupational": {
+    "fields": [
+      {
+        "id": "occupational-therapy",
+        "label": "作業療法"
+      }
+    ],
+    "careers": []
+  },
+  "medical_clinical_test": {
+    "fields": [
+      {
+        "id": "clinical-testing",
+        "label": "臨床検査"
+      }
+    ],
+    "careers": []
+  },
+  "clinicalengineering_clinical_test": {
+    "fields": [
+      {
+        "id": "clinical-testing",
+        "label": "臨床検査"
+      }
+    ],
+    "careers": []
+  },
+  "medical_radiology": {
+    "fields": [
+      {
+        "id": "radiology",
+        "label": "診療放射線"
+      }
+    ],
+    "careers": []
+  },
+  "clinicalengineering_radiology": {
+    "fields": [
+      {
+        "id": "radiology",
+        "label": "診療放射線"
+      }
+    ],
+    "careers": []
+  },
+  "dental_dental_hygiene": {
+    "fields": [
+      {
+        "id": "dental-hygiene",
+        "label": "歯科衛生"
+      }
+    ],
+    "careers": []
+  },
+  "humanities_psychology": {
+    "fields": [
+      {
+        "id": "psychology",
+        "label": "心理"
+      }
+    ],
+    "careers": []
+  },
+  "nutrition_nutrition": {
+    "fields": [
+      {
+        "id": "nutrition",
+        "label": "栄養"
+      }
+    ],
+    "careers": []
+  },
+  "engineering_bioengineering": {
+    "fields": [
+      {
+        "id": "food-science",
+        "label": "食品科学"
+      },
+      {
+        "id": "biotechnology",
+        "label": "生命工学・バイオ"
+      }
+    ],
+    "careers": []
+  },
+  "agriculture_biotech": {
+    "fields": [
+      {
+        "id": "biotechnology",
+        "label": "生命工学・バイオ"
+      }
+    ],
+    "careers": []
+  },
+  "civilengineering_civil": {
+    "fields": [
+      {
+        "id": "civil-engineering",
+        "label": "土木・測量"
+      }
+    ],
+    "careers": []
+  },
+  "civilengineering_survey": {
+    "fields": [
+      {
+        "id": "civil-engineering",
+        "label": "土木・測量"
+      }
+    ],
+    "careers": []
+  },
+  "engineering_electrical": {
+    "fields": [
+      {
+        "id": "electrical",
+        "label": "電気・設備"
+      }
+    ],
+    "careers": []
+  },
+  "electronics_electronics": {
+    "fields": [
+      {
+        "id": "electrical",
+        "label": "電気・設備"
+      }
+    ],
+    "careers": []
+  },
+  "hotel_hotel": {
+    "fields": [
+      {
+        "id": "hotel",
+        "label": "ホテル"
+      }
+    ],
+    "careers": []
+  },
+  "fashion_business": {
+    "fields": [
+      {
+        "id": "fashion-retail",
+        "label": "ファッション販売"
+      }
+    ],
+    "careers": []
+  },
+  "tourism_railway": {
+    "fields": [
+      {
+        "id": "transport",
+        "label": "鉄道・交通"
+      }
+    ],
+    "careers": []
+  },
+  "tourism_airline": {
+    "fields": [
+      {
+        "id": "airline",
+        "label": "エアライン・空港サービス"
+      }
+    ],
+    "careers": []
+  },
+  "lawadmin_fire_police": {
+    "fields": [
+      {
+        "id": "public-safety",
+        "label": "警察・消防"
+      }
+    ],
+    "careers": []
+  },
+  "agriculture_veterinary": {
+    "fields": [
+      {
+        "id": "veterinary",
+        "label": "獣医学"
+      }
+    ],
+    "careers": []
+  },
+  "animal_vet_nurse": {
+    "fields": [
+      {
+        "id": "veterinary-nursing",
+        "label": "動物看護"
+      }
+    ],
+    "careers": []
+  },
+  "humanities_language": {
+    "fields": [
+      {
+        "id": "languages",
+        "label": "語学・通訳・翻訳"
+      }
+    ],
+    "careers": []
+  },
+  "language_language": {
+    "fields": [
+      {
+        "id": "languages",
+        "label": "語学・通訳・翻訳"
+      }
+    ],
+    "careers": []
+  },
+  "agriculture_forestry": {
+    "fields": [
+      {
+        "id": "forestry",
+        "label": "森林科学"
+      }
+    ],
+    "careers": []
+  },
+  "agriculture_fisheries": {
+    "fields": [
+      {
+        "id": "fisheries",
+        "label": "水産"
+      }
+    ],
+    "careers": []
+  },
+  "agriculture_environment": {
+    "fields": [
+      {
+        "id": "environment",
+        "label": "環境"
       }
     ],
     "careers": []

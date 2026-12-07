@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-fastening",
+  "order": 264,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "留めやすさも、服の魅力。",
+  "description": "衣服の留め具を使い方から検討する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "ファッションデザイナーの仕事を参考にした架空の職場設定です。型紙を作るパタンナー、縫製・生地・品質担当と協働する。衣服の印象と着用感を分け、体形を評価する言葉や未検証の性能保証を使わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "留める場面を聞く",
+      "situation": "日常着の留め具を検討するデザイナーです。見た目と着脱のしやすさを両立させたいと考えています。",
+      "question": "何を聞く？",
+      "contextExplanation": "年齢や外見だけで使いやすさを決めつけず、使う人の動きを確認します。",
+      "insight": "留め具を使う手の動きから考える",
+      "perspective": "荷物で片手がふさがる時と、一日に何度も脱ぎ着する時では、留め具に求める使いやすさが違います。",
+      "reflectionResponse": "「小さいボタン一つでも、いつ使うかで選び方が変わる。」",
+      "workConnection": "ファッションデザイナーの衣服の使用条件の調査を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "片手で扱う場面",
+          "explanation": "日常の状況を聞きます。",
+          "benefit": "必要な操作を考えられます。",
+          "caution": "全員に同じ困り事を想定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "留める回数",
+          "explanation": "脱ぎ着の頻度を確認します。",
+          "benefit": "耐久性や手間を検討できます。",
+          "caution": "頻度だけで選びません。"
+        },
+        {
+          "id": "option-3",
+          "label": "見せたい印象",
+          "explanation": "目立たせたいのか、服になじませたいのかを聞きます。",
+          "benefit": "意匠と機能を合わせられます。",
+          "caution": "外見の希望も一人ずつ異なります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "候補を試す",
+      "situation": "安全性と素材への適合を品質担当と確認し、試作品で使い方を比べます。",
+      "question": "評価の重点は？",
+      "contextExplanation": "扱いやすい留め具でも、意図せず外れるなど別の課題があり得ます。",
+      "insight": "留めやすさと外れにくさを試す",
+      "perspective": "操作が楽か、留まったと本人に分かるか、着て動く間に外れないかは別々に確かめます。",
+      "reflectionResponse": "「自分で留まったと確かめられることも、使いやすさなんだ。」",
+      "workConnection": "ファッションデザイナーの付属品の試作評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "つかみやすさ",
+          "explanation": "本人に操作感を聞きます。",
+          "benefit": "力のかけ方を考えられます。",
+          "caution": "試す人の条件を広げます。"
+        },
+        {
+          "id": "option-2",
+          "label": "留まった感覚",
+          "explanation": "閉じたときに、手応えや見た目で本人が判断できるかを見ます。",
+          "benefit": "留まったか分かりにくい場面を見つけられます。",
+          "caution": "感触だけで強度は判断できません。"
+        },
+        {
+          "id": "option-3",
+          "label": "着用中の影響",
+          "explanation": "動きとの干渉を見ます。",
+          "benefit": "使う時の課題を探せます。",
+          "caution": "安全な範囲で試します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "形へ反映する",
+      "situation": "留め具の候補を選び、位置や周囲の布をパタンナー（型紙を作る担当）と調整します。",
+      "question": "確認の軸は？",
+      "contextExplanation": "部品だけでなく服全体で評価し直します。",
+      "insight": "服に付けた状態で操作を確かめる",
+      "perspective": "留め具単体が使いやすくても、付く位置や周囲の布が変わると、指の届き方や留めやすさが変わります。",
+      "reflectionResponse": "「台の上で試すだけでなく、実際に着た状態で触りたい。」",
+      "workConnection": "ファッションデザイナーの製品化に向けた調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "取り付け位置",
+          "explanation": "手の届き方を見ます。",
+          "benefit": "操作しやすくできます。",
+          "caution": "見た目との調整も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "周囲の布の状態",
+          "explanation": "留める時に周囲の布を巻き込んだり引っ張ったりしないかを見ます。",
+          "benefit": "操作の邪魔を探せます。",
+          "caution": "補強で硬さが変わる場合があります。"
+        },
+        {
+          "id": "option-3",
+          "label": "手入れ後の状態",
+          "explanation": "品質担当の評価と照合します。",
+          "benefit": "継続使用を考えられます。",
+          "caution": "確認した手入れ条件を明記します。"
+        }
+      ]
+    }
+  ]
+}

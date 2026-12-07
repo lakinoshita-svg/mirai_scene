@@ -1,0 +1,137 @@
+{
+  "slug": "municipal-officer-public-meeting",
+  "order": 285,
+  "name": "地方公務員（市区町村の行政事務）",
+  "category": "公務",
+  "entryTitle": "説明会の声を、検討できる形に。",
+  "description": "地域事業への意見を整理して共有する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "行政",
+    "政治学",
+    "地域政策"
+  ],
+  "learningIds": [
+    "public-service"
+  ],
+  "learning": "公務では調査や資料作成を通じて、地域の事業を検討します。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "地方公務員（行政事務）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+    "checkedAt": "2026-11-19",
+    "background": "地方公務員（市区町村の行政事務）の仕事を参考にした架空の職場設定です。担当業務としての案内や企画資料を扱う。制度・予算・対応の可否を独断で決定せず、集計方法の差と未決定事項を明示する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "違う意見を受け取る",
+      "situation": "行政事務職として公共施設の利用方針の説明会を支えます。静かな利用と交流利用を望む意見があります。決定は所定の手続で行います。",
+      "question": "整理の軸は？",
+      "contextExplanation": "賛否だけで分けず、背景にある困り事と希望を拾います。",
+      "insight": "反対と賛成の理由を利用場面に戻す",
+      "perspective": "静かに過ごしたい人と交流したい人の希望も、時間帯や使う場所を分けると両立できる条件を探せます。",
+      "reflectionResponse": "「賛成か反対かを数える前に、いつ困るのか聞いてみたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の住民意見の把握を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "利用場面で分ける",
+          "explanation": "時間や目的を整理します。",
+          "benefit": "両立の条件を探せます。",
+          "caution": "意見を勝手にまとめすぎません。"
+        },
+        {
+          "id": "option-2",
+          "label": "心配する点を集める",
+          "explanation": "音や混雑の懸念を分けます。",
+          "benefit": "検討する課題が明確になります。",
+          "caution": "懸念が必ず起きるとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "求める状態を聞く",
+          "explanation": "実現したい姿を確かめます。",
+          "benefit": "代案を考えられます。",
+          "caution": "実現をその場で約束しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "会に来ない声も考える",
+      "situation": "説明会の記録を整理しました。参加者だけが利用者全体ではありません。",
+      "question": "補う方法は？",
+      "contextExplanation": "声の多さだけで代表性を判断せず、参加しにくい条件も検討します。",
+      "insight": "説明会に来られない人の声を考える",
+      "perspective": "説明会の発言は来場者から得た情報です。普段の利用時間や周知の届く範囲を見て、別の伝え方を用意できます。",
+      "reflectionResponse": "「その日に来られなかった人にも、理由や希望があるはず。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の意見収集の設計を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "別の提出方法",
+          "explanation": "書面などの窓口を用意します。",
+          "benefit": "参加の入口を増やせます。",
+          "caution": "利用しやすさを確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "周知の届き方",
+          "explanation": "案内した範囲を点検します。",
+          "benefit": "偏りを考えられます。",
+          "caution": "届いたことと読んだことは違います。"
+        },
+        {
+          "id": "option-3",
+          "label": "利用状況と照合",
+          "explanation": "普段の利用者像と比べます。",
+          "benefit": "不足する視点を探せます。",
+          "caution": "個人を追跡する調査にはしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "検討状況を返す",
+      "situation": "担当部署へ意見を渡し、検討状況を公表する資料を準備します。個人情報は所定の基準で保護します。",
+      "question": "何を示す？",
+      "contextExplanation": "意見を集めて終わりにせず、検討対象と回答できる範囲を示します。",
+      "insight": "集めた声の扱いを住民へ返す",
+      "perspective": "意見、検討中の案、自治体が決定した事項を分ければ、何が反映され、何にまだ参加できるかが伝わります。",
+      "reflectionResponse": "「出した意見が、そのあとどんな問いとして話し合われたか知りたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の住民への説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "主な論点",
+          "explanation": "内容別にまとめます。",
+          "benefit": "検討の全体が見えます。",
+          "caution": "少数意見を省きすぎません。"
+        },
+        {
+          "id": "option-2",
+          "label": "対応可能な範囲",
+          "explanation": "条件と理由を示します。",
+          "benefit": "判断を理解しやすいです。",
+          "caution": "未決定を確定扱いしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "今後の予定",
+          "explanation": "次の検討や案内を示します。",
+          "benefit": "関わり方を見通せます。",
+          "caution": "変更し得る日程はその旨を示します。"
+        }
+      ]
+    }
+  ]
+}

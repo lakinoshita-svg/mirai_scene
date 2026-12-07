@@ -1,0 +1,3838 @@
+{
+  "packageType": "contentReviewWorkspace",
+  "date": "2026-11-20",
+  "productionReady": false,
+  "counts": {
+    "experiences": 344,
+    "scenes": 1032,
+    "options": 3096,
+    "publicSource": 19,
+    "drafts": 325,
+    "occupations": 84,
+    "categories": 41
+  },
+  "scope": "全原稿の制作・確認用一式。直近20件と画像対象の既存12件はcontentScope.jsonで特定する。",
+  "files": [
+    {
+      "path": "source/src/components/actionArrow.astro",
+      "bytes": 234,
+      "sha256": "cab4bc6251e01d9d6f794cf3cfef0e7c10a66cdec0cec15b8abfebd98c10746b"
+    },
+    {
+      "path": "source/src/components/brandLogo.astro",
+      "bytes": 287,
+      "sha256": "7d0b2bceefe0233d5bb8b97d4fae67dca6cf234b5c92367ba1a8f69303b4ae8c"
+    },
+    {
+      "path": "source/src/components/breadcrumbs.astro",
+      "bytes": 411,
+      "sha256": "bdd1157c3cfbcfaf13e09a82816390034ca89b44d34a0f1d3275535a591bd2a7"
+    },
+    {
+      "path": "source/src/components/careerCard.astro",
+      "bytes": 1331,
+      "sha256": "0a00dfa75c703a138121e657d7a96d82dbcbc718ab010527ddbbcb0879c48f25"
+    },
+    {
+      "path": "source/src/components/careerCatalog.astro",
+      "bytes": 3914,
+      "sha256": "ec5a4511cf5fbe773d25a8af2a4f976690b984b4c14dd92f328a7d8f3c270e07"
+    },
+    {
+      "path": "source/src/components/categorySchoolAds.astro",
+      "bytes": 3843,
+      "sha256": "e1224db4ba2dccde3906632609ca427a654d34e69ffb6bae7d9fc96844d25c85"
+    },
+    {
+      "path": "source/src/components/choiceExplanation.astro",
+      "bytes": 378,
+      "sha256": "4e8f9d28ecc2b8d3892a2eb2c1fd6348f66f933686104d3aedf8b6adea2477ff"
+    },
+    {
+      "path": "source/src/components/experienceLearning.astro",
+      "bytes": 875,
+      "sha256": "7cb5b30972f3e0e4ebda6c139b511a53566de869049911d808725c7ffe958d79"
+    },
+    {
+      "path": "source/src/components/experienceReflection.astro",
+      "bytes": 1958,
+      "sha256": "8478eb4d9f10bbb09496df6c6d06292a2835731293ac5a4efe8da1bc72c1caab"
+    },
+    {
+      "path": "source/src/components/experienceSummary.astro",
+      "bytes": 1634,
+      "sha256": "c06e74402caaa544b48bdefa1ef87788caaf3c2b17e6b2491b6b900f43d6d959"
+    },
+    {
+      "path": "source/src/components/hero.astro",
+      "bytes": 7584,
+      "sha256": "d1bc6e7ddb77b550fed1ece71ab13823f854100c775df827aa3312a0263f8b3f"
+    },
+    {
+      "path": "source/src/components/learningLinks.astro",
+      "bytes": 1337,
+      "sha256": "d339f254f4948986f07520cd29ec930663101bbff99c57dfe9e138246c03572d"
+    },
+    {
+      "path": "source/src/components/lessonLinks.astro",
+      "bytes": 574,
+      "sha256": "f8d0d0b5108e9c1c77f316fc8fec11c3c826505cfedf1ef173e281a8979ec1f6"
+    },
+    {
+      "path": "source/src/components/sceneBackButton.astro",
+      "bytes": 755,
+      "sha256": "06615c913925eb3adbe6f4b20410d0091366e8470a03188630cfbd5dfcc769cd"
+    },
+    {
+      "path": "source/src/components/sceneCard.astro",
+      "bytes": 4960,
+      "sha256": "e4d07d149d5d97e8e2def99dfc37f06416644cb1d829d67a58943819e8056b20"
+    },
+    {
+      "path": "source/src/components/sceneProgress.astro",
+      "bytes": 1002,
+      "sha256": "c52ce483c109417f1b5dbf10f2a2724ebf17a1b4030d791076e6dd1ad4ec0f8b"
+    },
+    {
+      "path": "source/src/components/serviceIdentity.astro",
+      "bytes": 541,
+      "sha256": "7824f613889ee3b984f0a889440398859b4aacc5e18d193835a13a69d40f28fb"
+    },
+    {
+      "path": "source/src/content/careers/animal-keeper.json",
+      "bytes": 11081,
+      "sha256": "8ac9ebad1ee520aa947f56b001f29490cbb8272ea956b3023b976ddb03509d50"
+    },
+    {
+      "path": "source/src/content/careers/architect.json",
+      "bytes": 11651,
+      "sha256": "ad66c8bf2307e6adfc87fe4519823a830e11961f0ef3b6e9ca842928466f8208"
+    },
+    {
+      "path": "source/src/content/careers/beauty.json",
+      "bytes": 11733,
+      "sha256": "3ccabc523d35882f5055902417933abcb849a1b95ce3236829e60a3b00148110"
+    },
+    {
+      "path": "source/src/content/careers/chef.json",
+      "bytes": 11138,
+      "sha256": "bb061c48c90fc63fdc47689b7496158a8375677f44b2aaf79e0a139e51e95f09"
+    },
+    {
+      "path": "source/src/content/careers/childcare.json",
+      "bytes": 11598,
+      "sha256": "4b064784990d0b4437f8c8b1ddb0215c576fbf478020d1fcb4edae1ef1f52a5a"
+    },
+    {
+      "path": "source/src/content/careers/data-scientist.json",
+      "bytes": 10906,
+      "sha256": "716e10142e8f5ec81ae62df401734e03a95031f1e83d8a5a293b1133cda59d40"
+    },
+    {
+      "path": "source/src/content/careers/designer.json",
+      "bytes": 14259,
+      "sha256": "23531abed23fd76705c36c1d9ad527ac2c226f4ed0520078c6a238722f7befc5"
+    },
+    {
+      "path": "source/src/content/careers/editor.json",
+      "bytes": 11152,
+      "sha256": "8129ba87957dc817e0563ef776080505063829f214a334ee395570ff9252adc0"
+    },
+    {
+      "path": "source/src/content/careers/engineer.json",
+      "bytes": 11997,
+      "sha256": "dcbd61e491b468a1e82448257f8bdc43326803c80b076539b5c35720b4eecb4d"
+    },
+    {
+      "path": "source/src/content/careers/event-planner.json",
+      "bytes": 10929,
+      "sha256": "cdbe2ff3e639438d419f08dda9690159c0ba229f3c0e4eaa7f98b20926e26207"
+    },
+    {
+      "path": "source/src/content/careers/farmer.json",
+      "bytes": 10780,
+      "sha256": "7b0799b5a4bd3a0a0f9b1306d135630052053cee66e44bdab88c79e069477c30"
+    },
+    {
+      "path": "source/src/content/careers/game-planner.json",
+      "bytes": 10834,
+      "sha256": "f26c9c13d33ffc1aa6f70ffaf47d1c1bbde45b748652872b4fdcbe001806de4e"
+    },
+    {
+      "path": "source/src/content/careers/librarian.json",
+      "bytes": 10902,
+      "sha256": "607fed1a2121f2d8e8ebe123655a7e9fa849fc7093d32f6929fe921f9cd5ca9c"
+    },
+    {
+      "path": "source/src/content/careers/logistics.json",
+      "bytes": 11282,
+      "sha256": "89a16e8d6908bf46868fc65734d0a998ab191ebe0f29902dd1c4b1a90912d876"
+    },
+    {
+      "path": "source/src/content/careers/museum-curator.json",
+      "bytes": 11264,
+      "sha256": "1daa5d8bd06c9125f64a8f07298ab0ec12771e3fc3fcf59ccc10d0aa8f45ee10"
+    },
+    {
+      "path": "source/src/content/careers/pastry.json",
+      "bytes": 11344,
+      "sha256": "6e57b1c8407a9a62125713ee5377a9c49fa243ac85e00ae144fc3f5023f3229f"
+    },
+    {
+      "path": "source/src/content/careers/product-developer.json",
+      "bytes": 10895,
+      "sha256": "e1049c325868ba8d8272a56bfa3fe7c2686e8707342830af8a047b9ed1f79cfc"
+    },
+    {
+      "path": "source/src/content/careers/tourism.json",
+      "bytes": 11582,
+      "sha256": "686642a83814490eab3b9527ceefaeb7f673dbf682c90717c2035cde6629ed19"
+    },
+    {
+      "path": "source/src/content/careers/video-producer.json",
+      "bytes": 10802,
+      "sha256": "600f0bc1049e8e6bb413cfed707a0d54c6260806898ed5e1571cb97d640e3e41"
+    },
+    {
+      "path": "source/src/content.config.ts",
+      "bytes": 3090,
+      "sha256": "a409d4462ba46074b4c53883bcc8a907941feca8eabc4d874939b5e8cb3d41fa"
+    },
+    {
+      "path": "source/src/data/adRegions.json",
+      "bytes": 312,
+      "sha256": "06199268fc585344effc1d7629c34971703fcf560064fc37b48d4b1bd64db446"
+    },
+    {
+      "path": "source/src/data/interests.json",
+      "bytes": 666,
+      "sha256": "48bd3b732aabf35bf673a3064fcc16387b10dfd1bde26e2a9425cf06bdd56fc5"
+    },
+    {
+      "path": "source/src/data/learningLinks.json",
+      "bytes": 32366,
+      "sha256": "d0f17826249382a23a46e011d27ba842814abd7f903266f1542f4b3cba56ec49"
+    },
+    {
+      "path": "source/src/data/schoolAds.json",
+      "bytes": 926,
+      "sha256": "890acefec2c7d2071e7e2898e8a63e5a694e1e870a5ab07277443ea85cd28d4a"
+    },
+    {
+      "path": "source/src/layouts/siteLayout.astro",
+      "bytes": 2609,
+      "sha256": "b48ec2c860fb9292f6015576b7be4cdd1f251970fe68a39bddcbde33bad97f05"
+    },
+    {
+      "path": "source/src/lib/actionArrows.mjs",
+      "bytes": 1124,
+      "sha256": "af088c56f22fec7d397bf397ad945568deebd7a840d9c615b35e5405205ad814"
+    },
+    {
+      "path": "source/src/lib/adRegion.mjs",
+      "bytes": 3083,
+      "sha256": "2d2d8679792d1ebdd4433a2d942ed6955a13b01fc6af7e35ae13e56d96759420"
+    },
+    {
+      "path": "source/src/lib/asyncCache.mjs",
+      "bytes": 677,
+      "sha256": "01f8c649e3bff4b8cfeba2af077820d911e3be0a4a81208297cc44c74516794b"
+    },
+    {
+      "path": "source/src/lib/cardThemes.ts",
+      "bytes": 1098,
+      "sha256": "7bdde8d8cd943438d7488c5555c964e60961ad3da4f02b7e4be4b86c58066ec9"
+    },
+    {
+      "path": "source/src/lib/careers.ts",
+      "bytes": 699,
+      "sha256": "d00962c9bf0d76e7e27ba28569055a917f0daaf2c78b61e70995e86b9d03cf5a"
+    },
+    {
+      "path": "source/src/lib/careerSearch.mjs",
+      "bytes": 1676,
+      "sha256": "b43ea1aa7c40c03ca1d8027af844c45356a5998cb2ef073a932077fced687c84"
+    },
+    {
+      "path": "source/src/lib/catalogFilter.mjs",
+      "bytes": 713,
+      "sha256": "7b6142a0f5a7757368be2dd7a271e8e013e8ac836fe2f9502c950c29490e3277"
+    },
+    {
+      "path": "source/src/lib/catalogNavigation.mjs",
+      "bytes": 504,
+      "sha256": "acc8dbebd9de10a7ae6de9431327ac27e362d0e27103d9481c0098daf5a86d7f"
+    },
+    {
+      "path": "source/src/lib/integrationLinks.ts",
+      "bytes": 925,
+      "sha256": "eacc5f91251cb40e70f56f4277e75c134e63e4aa33287deb6e2bf356f30015c6"
+    },
+    {
+      "path": "source/src/lib/learningLinks.ts",
+      "bytes": 3061,
+      "sha256": "911c74493a93cdc20e5c4283cc9d1f5bc48ca34b3ee893053fd1124488553900"
+    },
+    {
+      "path": "source/src/lib/lessonConnections.mjs",
+      "bytes": 1567,
+      "sha256": "70d98773d468f0e6d3847f034644d27f36ab761ff96ecbcd650012d86044ab52"
+    },
+    {
+      "path": "source/src/lib/paths.ts",
+      "bytes": 318,
+      "sha256": "1a9eb8cf0c36fe761f68b6612c547adc7afedfe3bd25005be8c3ba695ce54d85"
+    },
+    {
+      "path": "source/src/lib/schoolAds.ts",
+      "bytes": 2284,
+      "sha256": "2bb5e5d48cc298f93bd21cc78f63627f7840f85557a6686deda5711a232239ec"
+    },
+    {
+      "path": "source/src/lib/selectSchoolAds.mjs",
+      "bytes": 1354,
+      "sha256": "212f2a002618feff71df4f0874377b2a49f346150599cab38b0a9252c4095911"
+    },
+    {
+      "path": "source/src/pages/404.astro",
+      "bytes": 589,
+      "sha256": "58b08a376eb2b60289c61439d0a45ce2e00e65652b29037136f5291ae4657306"
+    },
+    {
+      "path": "source/src/pages/about.astro",
+      "bytes": 9262,
+      "sha256": "d11eb13c0050e9cd7f67c97ee3b1e40e7aee60e158ca199881435a924593f354"
+    },
+    {
+      "path": "source/src/pages/careers/[slug].astro",
+      "bytes": 1914,
+      "sha256": "a3468db64e793f777e45659a93c86895408fb1b174f162c7eba4c21f94eb177f"
+    },
+    {
+      "path": "source/src/pages/catalog/cards/[slug].astro",
+      "bytes": 329,
+      "sha256": "dedb9f88491cd278ac5d12bc388e3577ef24358cb0969f0f0f1448b2fab7a0f5"
+    },
+    {
+      "path": "source/src/pages/catalog/index.json.ts",
+      "bytes": 477,
+      "sha256": "6ea6c3d606ceabc6eef093a3a81f755ca01aab32fcbb675d6b2d6cd01cff6fdf"
+    },
+    {
+      "path": "source/src/pages/explore/index.astro",
+      "bytes": 956,
+      "sha256": "18683bc14c7b57d0489006377c8893bffcca7937c0addb9f8b2e7aced51876b9"
+    },
+    {
+      "path": "source/src/pages/explore/[id].astro",
+      "bytes": 2405,
+      "sha256": "46840f251e5d58217d5810305d65d1f256a27397710d8a4e1eb62d4b4023c1b7"
+    },
+    {
+      "path": "source/src/pages/index.astro",
+      "bytes": 1615,
+      "sha256": "18d7fe1f4932f756b93f3fd56a8e7e775423510995bf48c0dd9b2f5c21dcd8b0"
+    },
+    {
+      "path": "source/src/pages/integration/explore-widget.js.ts",
+      "bytes": 1507,
+      "sha256": "e2acf6830858b44beae469a73ed6d42353a48be311b3523ad8f859d54eb9f8b2"
+    },
+    {
+      "path": "source/src/pages/integration/lesson-links.json.ts",
+      "bytes": 303,
+      "sha256": "89c0f8eebe31f491b5c03e93c52edbc45259aedfc08e76e54d75fbe88aa78139"
+    },
+    {
+      "path": "source/src/scripts/analytics.ts",
+      "bytes": 636,
+      "sha256": "9b0712a27b28f7daaabc9d7b93834b6f2d020697f58e75faed243302d726ecf8"
+    },
+    {
+      "path": "source/src/scripts/catalog.ts",
+      "bytes": 11501,
+      "sha256": "4a3a1ad8afb86119cefa320987f6206cbf7616b1eed52be3f76617be3c23e4fa"
+    },
+    {
+      "path": "source/src/scripts/experience.ts",
+      "bytes": 5196,
+      "sha256": "4fba340ba1f5b823e839378225808fae3756870a8bbc2c0c5f115edc3812ba90"
+    },
+    {
+      "path": "source/src/scripts/schoolAds.ts",
+      "bytes": 2225,
+      "sha256": "bd00ccdfca0158fbb5dcb39f4dff46c107c9194c16128f3c8cb8db5e837ed212"
+    },
+    {
+      "path": "source/src/scripts/webmcp.ts",
+      "bytes": 726,
+      "sha256": "213466ef919ccdadf022366b9c06bcacd6fde2c564c458a727a60ae0c0978bc5"
+    },
+    {
+      "path": "source/src/styles/baseStyles.css",
+      "bytes": 12650,
+      "sha256": "52ddbfaf4e2b9bebf1fd157a1ca53b01b3dcbbbaf86e3a4e6c148674d90aefb7"
+    },
+    {
+      "path": "source/src/styles/brandLogo.css",
+      "bytes": 293,
+      "sha256": "76084251e82500c22dc356dc559365b5e2b732462f515d7beda0d48a40cf447e"
+    },
+    {
+      "path": "source/src/styles/brandNavigation.css",
+      "bytes": 655,
+      "sha256": "e6af6094c1cb4cb88e8ce1674f38efa2c7bf686b08ee04aa4babe903b3bb10c3"
+    },
+    {
+      "path": "source/src/styles/brandStyles.css",
+      "bytes": 6628,
+      "sha256": "d04e59383451a67abd413b7f31de676266bbeab8c39b6f1329f1500df7c321a4"
+    },
+    {
+      "path": "source/src/styles/homeStyles.css",
+      "bytes": 5148,
+      "sha256": "0fce5d996350c917ce91bcc43c2440dbafae1e5faf8bad4cf8ad6f9595dfb85c"
+    },
+    {
+      "path": "source/src/styles/interactionStyles.css",
+      "bytes": 2959,
+      "sha256": "70244fa6e10b643b89aa6058003bb388849c800cdce7b69f5b09da2e8d9c6aaf"
+    },
+    {
+      "path": "source/src/styles/layoutStyles.css",
+      "bytes": 1993,
+      "sha256": "45fab3eb7f17967d8a044b1ddeb04ecbe6d8bf7e23a014b8462121a0a5dfcf30"
+    },
+    {
+      "path": "source/scripts/benchmarkCatalog.mjs",
+      "bytes": 2016,
+      "sha256": "990c614c183a1e869529196b1955e074206a0f115e63865d91ee04997ad76083"
+    },
+    {
+      "path": "source/scripts/buildContentDelivery.mjs",
+      "bytes": 2238,
+      "sha256": "6f121c258c2318e69af72df3190e9027758c00c59eecb281bc738c3ef58d2216"
+    },
+    {
+      "path": "source/scripts/buildManual.mjs",
+      "bytes": 222,
+      "sha256": "95f45d6bad97bd2e773e93eb48c7a0287edcd08e3eee69b0ad248889fc6b80cd"
+    },
+    {
+      "path": "source/scripts/buildPreview.mjs",
+      "bytes": 2836,
+      "sha256": "dd1747b8811bd3cb9120240afad3505a1f0598660978694ffb69ab47601b4f01"
+    },
+    {
+      "path": "source/scripts/buildShinronavi.mjs",
+      "bytes": 6660,
+      "sha256": "3c5c7fd5a8062441124da103747c6aaab0afcb5f8e262c56976d005f235e35ab"
+    },
+    {
+      "path": "source/scripts/checkImages.mjs",
+      "bytes": 1453,
+      "sha256": "ac76ec1c8ee002e3f7abba2be3b7aec37ad7024d424ca637955fa40d66008482"
+    },
+    {
+      "path": "source/scripts/contentAudit.mjs",
+      "bytes": 2177,
+      "sha256": "afd412226294f52397989c6cc26189c740a44f4c16334fe9f46aa10a6225c6f5"
+    },
+    {
+      "path": "source/scripts/contentInventory.mjs",
+      "bytes": 855,
+      "sha256": "085cc94cc4392f8af394b7d1459a3e32dd80f708f5a0f3d580273a3013a99982"
+    },
+    {
+      "path": "source/scripts/exportDraftManuscript.mjs",
+      "bytes": 519,
+      "sha256": "682f745b6ac2d8c780f3a1e93c9527b91b1ad3baa66619d3f00d09a5de3e2337"
+    },
+    {
+      "path": "source/scripts/exportReview.mjs",
+      "bytes": 2931,
+      "sha256": "c7e49bb26c7432162534520d5ddeafdfea3f0f4f9ab23c244d586bf1d988872f"
+    },
+    {
+      "path": "source/scripts/lib/contentInventory.mjs",
+      "bytes": 11665,
+      "sha256": "a5c746335c84a92733bdba5de03cdc439d5b70092194ab68f582c40a52ca5105"
+    },
+    {
+      "path": "source/scripts/lib/contentReviewArchive.ps1",
+      "bytes": 1521,
+      "sha256": "04c3d052fdd6b5084039533ca143faf7da4e426c3a5418d0ca5c12f34249279a"
+    },
+    {
+      "path": "source/scripts/lib/contentReviewPackage.mjs",
+      "bytes": 6234,
+      "sha256": "e8b1d6b25409e5d6ad2dc1460426367317a805c94a50124f984b553bc3612da7"
+    },
+    {
+      "path": "source/scripts/lib/draftAssets.mjs",
+      "bytes": 1321,
+      "sha256": "2256bf5e1dbcadd61bcc01673511460915a061abd9668013935ab0970c34c784"
+    },
+    {
+      "path": "source/scripts/lib/draftBatch.mjs",
+      "bytes": 1816,
+      "sha256": "da3e46af7bbfd2f2b0d174db66aa5361d6959813db3e5e26890c98bcc3d44914"
+    },
+    {
+      "path": "source/scripts/lib/draftReviewDocuments.mjs",
+      "bytes": 8123,
+      "sha256": "5c4de554f6d6f79278cdab249ef8ea7913d5d590d26ad7fabb268e715f47e278"
+    },
+    {
+      "path": "source/scripts/lib/editorialReview.mjs",
+      "bytes": 3847,
+      "sha256": "d0825e3b21ed59a12f0086cc93f98e414c0917aa6597bec7fc94d4a04abcba84"
+    },
+    {
+      "path": "source/scripts/lib/operationsManual.mjs",
+      "bytes": 1281,
+      "sha256": "0da3d6e44ca012c93956ee3d45cca799252c47cd99235f20b68fb192395613d0"
+    },
+    {
+      "path": "source/scripts/lib/reviewData.mjs",
+      "bytes": 3528,
+      "sha256": "33e52f91f5f6826ace7fd313f52ab802726e2e8801a04ebc97a7e5cb31059afe"
+    },
+    {
+      "path": "source/scripts/lib/reviewWorkbook.mjs",
+      "bytes": 3563,
+      "sha256": "3dae641a056359a6ad71d387c4942bca6f4cc7f4e9222acda32d68579eded19b"
+    },
+    {
+      "path": "source/scripts/lib/shinronaviExport.mjs",
+      "bytes": 2930,
+      "sha256": "c08cff6b6e4a282a45785c86eb9cf640e32cacf749111b9ca583b4e0dc71b07a"
+    },
+    {
+      "path": "source/scripts/lib/sourceSnapshot.mjs",
+      "bytes": 2780,
+      "sha256": "cfef27ebe73f1e7b84bf07f1f8ea950b2d1cbd3f624d38ee99d102f74dfc8592"
+    },
+    {
+      "path": "source/scripts/newCareer.mjs",
+      "bytes": 1507,
+      "sha256": "783a3cf47d586e43353f5d914fe9d51430575ed2e870ae8d30d08af7e9f73354"
+    },
+    {
+      "path": "source/scripts/packageContent.ps1",
+      "bytes": 2652,
+      "sha256": "794252c1a1ed0efc29490428f71f51800ea6674a733d4607f8a828c3867475c8"
+    },
+    {
+      "path": "source/scripts/packageDelivery.ps1",
+      "bytes": 4335,
+      "sha256": "cf92a6096ab78d49b5ae841d624c337d2c7aa9ab2f1f2fca8b9cbabd2055ba1e"
+    },
+    {
+      "path": "source/scripts/packageDrafts.mjs",
+      "bytes": 578,
+      "sha256": "408958c60122dbde69b54e639e1037a415e1c8f5873d341203044e250fe0fa1d"
+    },
+    {
+      "path": "source/scripts/syncInquiryLinks.mjs",
+      "bytes": 1512,
+      "sha256": "73c603b838ea92e808e4ef43b92dc26939fa491c31732e71d63d374bebcb0459"
+    },
+    {
+      "path": "source/scripts/templates/draftManuscript.css",
+      "bytes": 1241,
+      "sha256": "422eabc46ef9de04f73c2083a080d30bec7beecf815a3342d76af97ec90a7b7a"
+    },
+    {
+      "path": "source/scripts/verifyContent.mjs",
+      "bytes": 1050,
+      "sha256": "7ded0d8ec2707bc4dd6e43a804affc64ac391bf6714a59b597e554dafdddcdb1"
+    },
+    {
+      "path": "source/scripts/verifyDelivery.mjs",
+      "bytes": 1720,
+      "sha256": "1bcd2571b029ede666f103a2fdbd9e2211d9c945551c811dab28bfbbefaa77b2"
+    },
+    {
+      "path": "source/scripts/verifyDrafts.mjs",
+      "bytes": 2011,
+      "sha256": "8494d9a6cd32590e2e39fc8b8bcc98d7bd9e19280ca6ae8295205aa63480c0f4"
+    },
+    {
+      "path": "source/scripts/verifyEditorialReview.mjs",
+      "bytes": 747,
+      "sha256": "125024de7a30076682c58bf2ff3bda1068c980a5683c572a6a97472406ed4c09"
+    },
+    {
+      "path": "source/scripts/verifyInitialRelease.mjs",
+      "bytes": 917,
+      "sha256": "b44f99b0b960613971420a6773a89552780117e317be617f36aa5f6e1f979529"
+    },
+    {
+      "path": "source/tests/actionArrows.test.mjs",
+      "bytes": 3777,
+      "sha256": "e17c732962ee56f11b19bc295e53da6a8075ad58c5fa1251fd99200e5d96ed57"
+    },
+    {
+      "path": "source/tests/adRegion.test.mjs",
+      "bytes": 3252,
+      "sha256": "2346a184bee5106b096532734a5aa32da7dd02440bb5ba1d303145005b57d1f4"
+    },
+    {
+      "path": "source/tests/asyncCache.test.mjs",
+      "bytes": 1224,
+      "sha256": "9d5599b85bafe9851d9190a86a832e01b12285d6eebf1ef1894f8f5a29939670"
+    },
+    {
+      "path": "source/tests/build.test.mjs",
+      "bytes": 2530,
+      "sha256": "2d5a324216cefeb1e91bfdb380402ae331dbbddb2234ffb397ba868b9d1d1ad9"
+    },
+    {
+      "path": "source/tests/cardThemes.test.mjs",
+      "bytes": 1241,
+      "sha256": "9899ea446719e0edbd4fc70c45c938730f32cf7dd8132cf92cddb377e1df076b"
+    },
+    {
+      "path": "source/tests/catalog.test.mjs",
+      "bytes": 3945,
+      "sha256": "6b1eb10f05f1c52cafe35525b828e79da9bd1b57fe82e076e440393eda846ea9"
+    },
+    {
+      "path": "source/tests/contentDelivery.test.mjs",
+      "bytes": 4010,
+      "sha256": "cf6850610d2f6bb9f4194f07937c72814c889e3357c64c549511400014c57129"
+    },
+    {
+      "path": "source/tests/contentInventory.test.mjs",
+      "bytes": 4634,
+      "sha256": "23e9d868474e8a7d15e1cd38e55a5b7cff86b4c81b268b3212ce7228a0a18d27"
+    },
+    {
+      "path": "source/tests/contentReviewPackage.test.mjs",
+      "bytes": 3346,
+      "sha256": "00ebc7ddd08d95f55c3841989f560055370238c1d5fa06632d40eb263c2fec3a"
+    },
+    {
+      "path": "source/tests/draftReviewDocuments.test.mjs",
+      "bytes": 4593,
+      "sha256": "3c9cb359a756efc9f2f43a648c50d9335ddb035a72d6146ca20fb6fbd91fb73b"
+    },
+    {
+      "path": "source/tests/editorialReview.test.mjs",
+      "bytes": 2533,
+      "sha256": "3c7406bc2f29054bc969e786275d4cf8a4abb0698cb7fefccd9a479ba42bf18d"
+    },
+    {
+      "path": "source/tests/experienceNavigation.test.mjs",
+      "bytes": 3112,
+      "sha256": "f20f8692f505f4b2add54426c0de7604b2ad3a089e35775737cabca33bd5fa8f"
+    },
+    {
+      "path": "source/tests/helpers/reviewFixture.mjs",
+      "bytes": 3036,
+      "sha256": "29691535a3fd620710961497d1e0d0238a5428729580f416af3c3dc7d488fb90"
+    },
+    {
+      "path": "source/tests/learningLinks.test.mjs",
+      "bytes": 2868,
+      "sha256": "aedb45aae9bc39c6adfcf524b888b370e5eab1a161f67dedc72be53c563ddf5a"
+    },
+    {
+      "path": "source/tests/lessonConnections.test.mjs",
+      "bytes": 916,
+      "sha256": "2fd86e87565f3199c1d93a950958fd7926c8b647367e8e55363c8c55369b76ee"
+    },
+    {
+      "path": "source/tests/operationsManual.test.mjs",
+      "bytes": 1490,
+      "sha256": "2be843b0fb3e1f70f355c4095d201468fead24552e1f16bdf6971ee3831ca073"
+    },
+    {
+      "path": "source/tests/operationsSafety.test.mjs",
+      "bytes": 2523,
+      "sha256": "ff5373436a4ba0514c1582d858e6eeb1a4705ab80cc9288c681b59b4d28e72b2"
+    },
+    {
+      "path": "source/tests/previewPublication.test.mjs",
+      "bytes": 2847,
+      "sha256": "d65b02a98c7f0f87707d019f8ba12ddc2ef9072a72fd3eb050751fb929470a0b"
+    },
+    {
+      "path": "source/tests/references.test.mjs",
+      "bytes": 993,
+      "sha256": "25e30d43f54f70ced39ffd89cb55491942081d99d9ca0f4eb1b3e728a8c2ce74"
+    },
+    {
+      "path": "source/tests/reflectionContent.test.mjs",
+      "bytes": 3076,
+      "sha256": "a33f5ace59ca26bd895db6c97dbc1317f3c9b56e8494f51a924959047af7d40d"
+    },
+    {
+      "path": "source/tests/reviewData.test.mjs",
+      "bytes": 1783,
+      "sha256": "f2a134008fc50963c669a133375cd9b769541698fc07310914640c5b6cc5dfd9"
+    },
+    {
+      "path": "source/tests/schoolAds.test.mjs",
+      "bytes": 2492,
+      "sha256": "38a4c100333fe83ded29d54ce3ea18a8cb3c9f27b1513a1636a518c89a45fa1d"
+    },
+    {
+      "path": "source/tests/seoInstall.test.mjs",
+      "bytes": 3268,
+      "sha256": "e346b3b8d719e8206807983e1cddc71277af5cc19411aeba3ae5f773258cb476"
+    },
+    {
+      "path": "source/tests/shinronaviExport.test.mjs",
+      "bytes": 1438,
+      "sha256": "44a5b22aaf6cb73a7fc7af479906f4fb9523374f0f5285348f2e7c473d1fd6f6"
+    },
+    {
+      "path": "source/docs/BRAND-ASSETS.md",
+      "bytes": 3860,
+      "sha256": "e9f1f00968a777a11297f6bce3a0f4e83b54ad9ee3bb61b15dbe504c9963a829"
+    },
+    {
+      "path": "source/docs/CODE-MAINTENANCE.md",
+      "bytes": 9632,
+      "sha256": "a5bc5211f37d977438c211c709e80b54c4ef3817ee27fd15f764a1343b8397db"
+    },
+    {
+      "path": "source/docs/CONTENT-BATCHES.md",
+      "bytes": 61771,
+      "sha256": "7d89986ce7ac416189c87e40d3a2deed8340221fee9cc5dc302f9605fc97a62f"
+    },
+    {
+      "path": "source/docs/CONTENT-DELIVERY.md",
+      "bytes": 3666,
+      "sha256": "ee2d2df4a5ef6bcf56a69ddf7abda1e4cb11f9ab4a7345270bd8f626ddba34bb"
+    },
+    {
+      "path": "source/docs/CONTENT-SPEC-AI.md",
+      "bytes": 17194,
+      "sha256": "9eb4c18f275731a4f662baaa30c91ebe865690d2ae7a900fc3e6028319e71e73"
+    },
+    {
+      "path": "source/docs/CONTENT-SPEC.md",
+      "bytes": 12324,
+      "sha256": "5bd7cf38386432584d8e624ccad5896c55f59d22668b470c30ded2946cedcddc"
+    },
+    {
+      "path": "source/docs/DELIVERY-AND-CONTENT.md",
+      "bytes": 6829,
+      "sha256": "111ce94204ee78595ca0bc1acd40286a041a587a6fdc0b7cd28a37c8bb35d518"
+    },
+    {
+      "path": "source/docs/DESIGN-SYSTEM.md",
+      "bytes": 10172,
+      "sha256": "7df580087a5464b07359975a933cccddbeb0fe8dd3d79996913d6d63f2264251"
+    },
+    {
+      "path": "source/docs/editorial/company-career-material.txt",
+      "bytes": 31974,
+      "sha256": "e9e4e2b03694cf14b62f690597c8fd0d5476a69cea5b56bbb1c8c3992c62dbab"
+    },
+    {
+      "path": "source/docs/editorial/contentExpansion.md",
+      "bytes": 2150,
+      "sha256": "ff10256e16868d3e19b66569e61e1492a089be521a2bbd6839dff90ef8b1b832"
+    },
+    {
+      "path": "source/docs/editorial/HANDBOOK.md",
+      "bytes": 25434,
+      "sha256": "03ba87b21a4a41584162f5890326f57651d5837fb7c7b54eadc74df20aa393ba"
+    },
+    {
+      "path": "source/docs/editorial/occupationCoverage.md",
+      "bytes": 4398,
+      "sha256": "bce515d4f124a93607a16b2f59c58326aee4152a122f852b8f748e6fc7169321"
+    },
+    {
+      "path": "source/docs/editorial/reflectionReview.md",
+      "bytes": 2300,
+      "sha256": "be99894270f2f68e2623eea89868d74710720c6fe797e1020487a7784eb01ea9"
+    },
+    {
+      "path": "source/docs/editorial/REQUEST-TEMPLATE.md",
+      "bytes": 3384,
+      "sha256": "66bf5c4b5ba19ec0e227c0c7850bced94eb3d8f35a262b4d10c8610523e20811"
+    },
+    {
+      "path": "source/docs/editorial/REVIEW-TEMPLATE.md",
+      "bytes": 3876,
+      "sha256": "fdcf3d7b6a8cb97ee681f5f8a61118649d32ecf705fab086b72439dfcfb8376b"
+    },
+    {
+      "path": "source/docs/editorial/sceneVisualAudit.md",
+      "bytes": 4356,
+      "sha256": "44af469be797343ef7aa8130e56cdac4e810ba83b1df31259553cb9b36336160"
+    },
+    {
+      "path": "source/docs/editorial/source-mapping.md",
+      "bytes": 11123,
+      "sha256": "4b6b4a3c01764d50a1170d93bdda55967241c32df0903233b209db8d0c735ded"
+    },
+    {
+      "path": "source/docs/homeDesign.md",
+      "bytes": 4002,
+      "sha256": "a6fab308e81a2dc6e1f6e9ad390161893501daa577273334a93de567299e5bf6"
+    },
+    {
+      "path": "source/docs/IMAGE-DELIVERY.md",
+      "bytes": 3141,
+      "sha256": "e0683a453773a21c1e1a99cd20d5dea1920b60629b5a4bd2dbe71895958945e4"
+    },
+    {
+      "path": "source/docs/internalFileRenames.md",
+      "bytes": 1728,
+      "sha256": "8bd92b53490ab0a782bec691b741271b75f64e06c1c9fac6579360a0a739634d"
+    },
+    {
+      "path": "source/docs/OPERATIONS.md",
+      "bytes": 9777,
+      "sha256": "29b108b1a9dafbcc7ca7a0bf6f652f326bb5a80ad7c50880a7ec9e62876ab596"
+    },
+    {
+      "path": "source/docs/operationsManual.html",
+      "bytes": 24581,
+      "sha256": "439b1fe26abe4908da004c0d8f5a9b4e205bbbfe1118a4d34c97609b2ae5228f"
+    },
+    {
+      "path": "source/docs/SEO.md",
+      "bytes": 2612,
+      "sha256": "d6ed301850c322b0f5b1cdd1f79bfc16fa6f1a66a9681cb089f6253665278e57"
+    },
+    {
+      "path": "source/config/contentOperations.json",
+      "bytes": 34,
+      "sha256": "ce1215c4a3d3496b33c2289a1481d73a51b8056994f76e272750dd6f0aaa1146"
+    },
+    {
+      "path": "source/config/delivery.json",
+      "bytes": 107,
+      "sha256": "66f44854d3460e53cc9bf295487cb6bda14bc36468afbf387a566f5971ad222e"
+    },
+    {
+      "path": "source/config/preview.json",
+      "bytes": 109,
+      "sha256": "6b54ff0d44e2d3b06d9f1c2882bdb8fb44a1aebc7d09dbee5a7562c23e104b5b"
+    },
+    {
+      "path": "source/config/publicationApprovals.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "source/drafts/batch-001/engineer-reservation-capacity.json",
+      "bytes": 10848,
+      "sha256": "b900d3bff921eec3e3b5ead0458b2a5216f63a666368fd91e9ea6ea9d9ffd65c"
+    },
+    {
+      "path": "source/drafts/batch-001/librarian-local-research.json",
+      "bytes": 10224,
+      "sha256": "f5be99082d223bf6f9261161edf19ac6a0e4f115a5ec3416a1186eada8ee4a95"
+    },
+    {
+      "path": "source/drafts/batch-001/manuscript.html",
+      "bytes": 23913,
+      "sha256": "2a9979f0de3c808b0b02984f96cecbd2a84ab056d765a553ddfb1f44c75ba25c"
+    },
+    {
+      "path": "source/drafts/batch-001/README.md",
+      "bytes": 1754,
+      "sha256": "f63d55995c6bb208d52f512d7cfe2ef748936eadc4a7bf81f1ce3be507b046ec"
+    },
+    {
+      "path": "source/drafts/batch-001/review/answerChecks.md",
+      "bytes": 6115,
+      "sha256": "52339ea3c64f542b71c0be4167b8857568a73813ca6fedda96f1e91fe7e1acc6"
+    },
+    {
+      "path": "source/drafts/batch-001/review/occupationChecks.json",
+      "bytes": 10560,
+      "sha256": "94395c93ddec8cc7d6fbc303bc6aa06c79d6ada287c6aedcc5153dc5113069e6"
+    },
+    {
+      "path": "source/drafts/batch-001/review/occupationChecks.md",
+      "bytes": 3269,
+      "sha256": "c815e2af983bfa81f4815a597fcb1032573469ee5ba008cf78845e4758e23a5c"
+    },
+    {
+      "path": "source/drafts/batch-001/REVIEW.md",
+      "bytes": 3484,
+      "sha256": "7b8673fadaa9793bf8567d7f16fe7a05598280af2d2adbe0579e18e27ffe136e"
+    },
+    {
+      "path": "source/drafts/batch-002/beauty-event-preparation.json",
+      "bytes": 10031,
+      "sha256": "4a8ffc352e4b2be2e66710ed842da5762b2e8b631015b818135e12f0411caa62"
+    },
+    {
+      "path": "source/drafts/batch-002/childcare-getting-ready.json",
+      "bytes": 10335,
+      "sha256": "a9aaadd5f860c48ec052aca027f3972dbec6901ba3b07fb6ef90c93cd498b601"
+    },
+    {
+      "path": "source/drafts/batch-002/childcare-rain-sounds.json",
+      "bytes": 9805,
+      "sha256": "fc4420abc7d116be0b488744a41466b85db83c4b096a8f19713394d67f401bb0"
+    },
+    {
+      "path": "source/drafts/batch-002/engineer-event-notifications.json",
+      "bytes": 10599,
+      "sha256": "50edec4f74d2147dd27d8e0b024c46458e243d6cd6ffc1f1af71f0370f81f06c"
+    },
+    {
+      "path": "source/drafts/batch-002/engineer-save-progress.json",
+      "bytes": 10483,
+      "sha256": "726a30f030651f53ea007812a7446440e8b41b3c9aaa56f2e10929cf9a63aba7"
+    },
+    {
+      "path": "source/drafts/batch-002/engineer-search-language.json",
+      "bytes": 10853,
+      "sha256": "4ca97ebc58e03cba962b6c1b04b872087c5373ca52b4b087994bbfdb82bb5ef8"
+    },
+    {
+      "path": "source/drafts/batch-002/game-planner-cooperative-roles.json",
+      "bytes": 9864,
+      "sha256": "ed2fdf1a8c59449198eb3bc812f83d92df0ebb05a3951e309323e9068fea0861"
+    },
+    {
+      "path": "source/drafts/batch-002/game-planner-story-choices.json",
+      "bytes": 9880,
+      "sha256": "b8dcbf9318b8951f90d8fd5825823f9fcb8b2bb948262347e21d688773bb0fe7"
+    },
+    {
+      "path": "source/drafts/batch-002/manuscript.html",
+      "bytes": 107723,
+      "sha256": "a8c79774548e1eda57a935a4fbacf9903273c594963bc2c23ac7dd3877ea9da4"
+    },
+    {
+      "path": "source/drafts/batch-002/README.md",
+      "bytes": 4589,
+      "sha256": "3f8dd2232608d8df9276e29381c6a65f70eb879496ceb25d804e8f8dbfd35e0d"
+    },
+    {
+      "path": "source/drafts/batch-002/review/answerChecks.md",
+      "bytes": 28171,
+      "sha256": "e9c0a1e808a28bb0ae1ac977eac9ffab73d020bed0a03e1765f6358662da0e1d"
+    },
+    {
+      "path": "source/drafts/batch-002/review/occupationChecks.json",
+      "bytes": 58357,
+      "sha256": "ba4f918c31efe384c538603cef202c70ce430e5449df13d2783ca1f4c250257d"
+    },
+    {
+      "path": "source/drafts/batch-002/review/occupationChecks.md",
+      "bytes": 19790,
+      "sha256": "07cfaa978e4d08437a405effe2d8020dfc222d3cf0ff011ceb4d029a8f8be018"
+    },
+    {
+      "path": "source/drafts/batch-002/REVIEW.md",
+      "bytes": 26963,
+      "sha256": "b93918b98bceab952bd14a3fc940d039c043fbfe879b47cec93c6f7bc2bf8c94"
+    },
+    {
+      "path": "source/drafts/batch-002/video-producer-craft-process.json",
+      "bytes": 10249,
+      "sha256": "3757308512f4c879eea064e1ef85cd4689a321522d04703d62c4b00cbbc35e86"
+    },
+    {
+      "path": "source/drafts/batch-002/video-producer-interview.json",
+      "bytes": 10112,
+      "sha256": "89029bf9588f57b313eef25b8b1209aabe41ffdd194025c6951a521e723c23eb"
+    },
+    {
+      "path": "source/drafts/batch-003/architect-entry-storage.json",
+      "bytes": 12799,
+      "sha256": "8683ed86d8a17162e089abd9e82ec3aa59ab97fa3fda3ff0fae65268c5f2fcdc"
+    },
+    {
+      "path": "source/drafts/batch-003/beauty-color-consultation.json",
+      "bytes": 11665,
+      "sha256": "0b472acac327de819d22ca0445256fd7d29e33188da61351687441024727a41e"
+    },
+    {
+      "path": "source/drafts/batch-003/chef-consistent-service.json",
+      "bytes": 13084,
+      "sha256": "928a9294296623f3431c2078423854e25ee01ca0374b7548b92d5ae90897e2bf"
+    },
+    {
+      "path": "source/drafts/batch-003/data-scientist-survey-scope.json",
+      "bytes": 12928,
+      "sha256": "d462b520e4471b10f14108626297b9ecedc0e114202db41b51157244f467ffdd"
+    },
+    {
+      "path": "source/drafts/batch-003/designer-shop-card.json",
+      "bytes": 13390,
+      "sha256": "3aef0aa16828cc4ea1b2e9b0c49a9756ec17f45570238060e7f3581a0fac3c47"
+    },
+    {
+      "path": "source/drafts/batch-003/editor-source-numbers.json",
+      "bytes": 11422,
+      "sha256": "d10e7d8b22eb08d0da5827b6eeca7eca4dc3ad428200696535dfcf2cc5f264f2"
+    },
+    {
+      "path": "source/drafts/batch-003/event-planner-participation-guide.json",
+      "bytes": 11785,
+      "sha256": "bcf880bdbcd4b75d5cb074300d1957ff7a0f235981149178772ff54f634d4f06"
+    },
+    {
+      "path": "source/drafts/batch-003/manuscript.html",
+      "bytes": 131127,
+      "sha256": "4de75babf8c888f1e6f0da590a9182dca66194b8ec23dd6741f38b67317363d1"
+    },
+    {
+      "path": "source/drafts/batch-003/pastry-seasonal-fruit.json",
+      "bytes": 12287,
+      "sha256": "14a663bd40345a384e8e53b18328b4ab2a820f643b1fdf86255d675eaf3ca577"
+    },
+    {
+      "path": "source/drafts/batch-003/README.md",
+      "bytes": 2894,
+      "sha256": "6f7215308e2a373e5208ac12ff353532345473f9f23acbcd14a4756af5a6b66c"
+    },
+    {
+      "path": "source/drafts/batch-003/review/answerChecks.md",
+      "bytes": 32244,
+      "sha256": "104c23f90dd50793a183987c789c779e4c5e4ec9eafb2904618b1825506836f7"
+    },
+    {
+      "path": "source/drafts/batch-003/review/imageAssets.md",
+      "bytes": 2341,
+      "sha256": "94ab65ce618133abb4128827d59e2331d79fef4a4cde096e565302dac3c75dc7"
+    },
+    {
+      "path": "source/drafts/batch-003/review/occupationChecks.json",
+      "bytes": 59910,
+      "sha256": "fd3d14e2f13c1055d599deb233400bf2eddf89d2095853140ff2a0e161a5fc72"
+    },
+    {
+      "path": "source/drafts/batch-003/review/occupationChecks.md",
+      "bytes": 14604,
+      "sha256": "c94a44603c457d320d1630fec55ed71376e3dfb793d6d462c911a15de25810f9"
+    },
+    {
+      "path": "source/drafts/batch-003/review/sourceEvidence.md",
+      "bytes": 18625,
+      "sha256": "d77ab64ea306eee1bf7409d4373feacbe098e4aa882c60a9814dfb7c5c889425"
+    },
+    {
+      "path": "source/drafts/batch-003/REVIEW.md",
+      "bytes": 23696,
+      "sha256": "decce95fafce3430d9091a44882fa64e2da1fe803c9641a85e702eddc54ad8d1"
+    },
+    {
+      "path": "source/drafts/batch-003/tourism-budget-breakdown.json",
+      "bytes": 11757,
+      "sha256": "7bca2918aee76b35f8223c0b05c5ebeaf7977cf9b8041d522ffb86d4ab37f739"
+    },
+    {
+      "path": "source/drafts/batch-003/web-designer-mobile-guide.json",
+      "bytes": 12321,
+      "sha256": "ef8a1462e1546bdc432b9c9b3b46d7cd52e7e9e94c6c9bde86e224fc19200888"
+    },
+    {
+      "path": "source/drafts/batch-004/animal-keeper-feeding-enrichment.json",
+      "bytes": 11042,
+      "sha256": "97382dd5887fc1378a08985b3964c8317f1d0d9d15c368c100664404b3bd4eb0"
+    },
+    {
+      "path": "source/drafts/batch-004/childcare-block-town.json",
+      "bytes": 11589,
+      "sha256": "3b14b3d7d3423a4129c87d6362e32b5bc5d677ae36af60194a42091cd30fa571"
+    },
+    {
+      "path": "source/drafts/batch-004/engineer-duplicate-submission.json",
+      "bytes": 11925,
+      "sha256": "34f54662dff2553847658f9cb5a454f3cb8c2fef7b9b4b19a6f3fb587c4ae14b"
+    },
+    {
+      "path": "source/drafts/batch-004/farmer-planting-plan.json",
+      "bytes": 11115,
+      "sha256": "b73e1a9cff85ab10796cfe15c027af373b93d14c47d88ed9b15e85051ae1d406"
+    },
+    {
+      "path": "source/drafts/batch-004/game-planner-tool-choices.json",
+      "bytes": 11683,
+      "sha256": "ceb8369218bfb18020e12de3ca23c51b8a5d0fbc315c69a35847d56b6a7f86ed"
+    },
+    {
+      "path": "source/drafts/batch-004/librarian-storytime-preparation.json",
+      "bytes": 11210,
+      "sha256": "78a9e0504a88d6d581668f51a83dcf29b21bba2a04ea705a80fae39a479b75aa"
+    },
+    {
+      "path": "source/drafts/batch-004/logistics-picking-layout.json",
+      "bytes": 11631,
+      "sha256": "9cc277876a53257b6b3a0bbcb1f7fefdea490608e3132d49f9f961a2d258492c"
+    },
+    {
+      "path": "source/drafts/batch-004/manuscript.html",
+      "bytes": 118989,
+      "sha256": "803eab5d81344f44ded389a85f1321e210073bfa8aa2c83d059e24f2ae048583"
+    },
+    {
+      "path": "source/drafts/batch-004/museum-curator-collection-loan.json",
+      "bytes": 11388,
+      "sha256": "fa576e3d786910c4b71affb262e712f71154e995c1ecc6afdab9f98f8fca5f92"
+    },
+    {
+      "path": "source/drafts/batch-004/product-developer-customer-use.json",
+      "bytes": 11462,
+      "sha256": "7c800d7a81cbffde84a351bdfa49ca1073a0d264b65985200a56bab0c27035a5"
+    },
+    {
+      "path": "source/drafts/batch-004/README.md",
+      "bytes": 4210,
+      "sha256": "098fbd80810754a5df140b67a48b0701556766e9015196278d14f997e08b22de"
+    },
+    {
+      "path": "source/drafts/batch-004/review/answerChecks.md",
+      "bytes": 27830,
+      "sha256": "c5666fbac277d43a0285abe58b5c89c40ea83fe520c4774f54a6931ef75c711b"
+    },
+    {
+      "path": "source/drafts/batch-004/review/displayChecks.json",
+      "bytes": 9477,
+      "sha256": "ef75c13141e9d322a0b21fa2fd75f05ebb04a464a88cc1d4b58f962349eba52b"
+    },
+    {
+      "path": "source/drafts/batch-004/review/imageAssets.md",
+      "bytes": 621,
+      "sha256": "893fd736523bde2052644dc48d92d13a3028fc93b78a1172a0481b1e574dad75"
+    },
+    {
+      "path": "source/drafts/batch-004/review/occupationChecks.json",
+      "bytes": 51198,
+      "sha256": "57ba91974ec65d78e74423b2105138c442231e65169000ea0884606bbecf037d"
+    },
+    {
+      "path": "source/drafts/batch-004/review/occupationChecks.md",
+      "bytes": 12359,
+      "sha256": "e8e679574400193fd64b5c202ba49ab10135889e8d020e3572e016149dafdbfd"
+    },
+    {
+      "path": "source/drafts/batch-004/review/sourceEvidence.md",
+      "bytes": 11206,
+      "sha256": "276458745f94fe8a8ddc00dc65962d3c4c33ebdf41da7802a07050c9faba881c"
+    },
+    {
+      "path": "source/drafts/batch-004/REVIEW.md",
+      "bytes": 9353,
+      "sha256": "04e7dcc4435ef640df1f63f0cf269d4296d10169cff177fd43b3990d1a377b3b"
+    },
+    {
+      "path": "source/drafts/batch-004/video-producer-location-sound.json",
+      "bytes": 12127,
+      "sha256": "92d3ca831bfe0352a0884c464bc20602f5f4600fe21151c0d67f20f9e03bc4e1"
+    },
+    {
+      "path": "source/drafts/batch-005/architect-site-verification.json",
+      "bytes": 12020,
+      "sha256": "50e22f85ee82d485d70e513d48d01e72081b8c72086aa422c0db4a4e73083306"
+    },
+    {
+      "path": "source/drafts/batch-005/beauty-growing-hair-consultation.json",
+      "bytes": 11969,
+      "sha256": "351cf45c14942ed6b5c9571698e0a81f22b40a2eb687f35f3932e364224046bf"
+    },
+    {
+      "path": "source/drafts/batch-005/chef-ingredient-yield.json",
+      "bytes": 11674,
+      "sha256": "e62cc234658e28d6b8ac1fec9036ee350c22516901aa78a2216d61b33ed37e5e"
+    },
+    {
+      "path": "source/drafts/batch-005/childcare-picture-book-voices.json",
+      "bytes": 12182,
+      "sha256": "65e742adfb91c7bc6cd66b8ee65851b99cfb5f35c46ff80728ef174da1801b80"
+    },
+    {
+      "path": "source/drafts/batch-005/editor-interview-structure.json",
+      "bytes": 11844,
+      "sha256": "1c3a1a3fc0065d1b3d95b7feba50da3adf6fd994ea7fd7419260412cfdf98417"
+    },
+    {
+      "path": "source/drafts/batch-005/engineer-image-delivery.json",
+      "bytes": 11817,
+      "sha256": "ed81b32912a3b45b98bd7eb94decdf0e4f1aa031862de30811433f7cedbfdb16"
+    },
+    {
+      "path": "source/drafts/batch-005/event-planner-stage-schedule.json",
+      "bytes": 12004,
+      "sha256": "9b132c2dcf0038629cb28f5cede7c3eb572e4365587074533530b99a2f7e23d9"
+    },
+    {
+      "path": "source/drafts/batch-005/game-planner-action-feedback.json",
+      "bytes": 11773,
+      "sha256": "19c8fc6ed9e3d3d677e7fa7dc79bac1540d55caa3ff6debe64f7e80ead4a577f"
+    },
+    {
+      "path": "source/drafts/batch-005/manuscript.html",
+      "bytes": 123761,
+      "sha256": "6c44b6f708ee7177f2eb28fc373cf3e1405d3ca33c263fa7be318ac10264ad26"
+    },
+    {
+      "path": "source/drafts/batch-005/pastry-gift-production.json",
+      "bytes": 11785,
+      "sha256": "aafde5f6c088719580071d5ed8b8f6faa3d58801239e237d0d61411c942dc7d6"
+    },
+    {
+      "path": "source/drafts/batch-005/README.md",
+      "bytes": 2415,
+      "sha256": "f5a87b7e5782145dc8a46ff5f2a9e88e37f4262bc3207e5820ab5c4e7d1c0c46"
+    },
+    {
+      "path": "source/drafts/batch-005/review/answerChecks.md",
+      "bytes": 31989,
+      "sha256": "1fd888435eeb5b600bcb4b66ed43f8bf26f2fd57703b1d60b693bf44a77dfcbc"
+    },
+    {
+      "path": "source/drafts/batch-005/review/architectureSources.md",
+      "bytes": 2229,
+      "sha256": "8f1dfb4c4f508f4787a3c07f804b13e041482e071b61f86ae981158f6468768a"
+    },
+    {
+      "path": "source/drafts/batch-005/review/authorArchitecture.json",
+      "bytes": 5703,
+      "sha256": "50886824e164a491b595e200bf28d90d040fd35aff6b7c781b2733e2b6801d9b"
+    },
+    {
+      "path": "source/drafts/batch-005/review/authorCareTravel.json",
+      "bytes": 18435,
+      "sha256": "a711bf80f6ae3dda7260aa88da45ea7e5e2513c198099aeb17c54f310ff33dc3"
+    },
+    {
+      "path": "source/drafts/batch-005/review/authorFoodEvent.json",
+      "bytes": 16367,
+      "sha256": "88f4cc8eab0678243ffa1531dfb439836db7562add4a25d9e30439f8eed67bf2"
+    },
+    {
+      "path": "source/drafts/batch-005/review/authorItGameEditor.json",
+      "bytes": 17346,
+      "sha256": "9a44b20d35ca2c7b411751661935849bc885674c6723dbd7a3521fe4b9850d96"
+    },
+    {
+      "path": "source/drafts/batch-005/review/careTravelSources.md",
+      "bytes": 6856,
+      "sha256": "6c91c73eb811c0928342e6982c712bd0ef952f46a5dd1e4fca9171a7ff8323e6"
+    },
+    {
+      "path": "source/drafts/batch-005/review/foodEventSources.md",
+      "bytes": 5289,
+      "sha256": "716c1bcae1e02d70b12644a06c4f4ca45c48a343e9c98a827fadf50cbadfd19b"
+    },
+    {
+      "path": "source/drafts/batch-005/review/imageAssets.md",
+      "bytes": 652,
+      "sha256": "9579e7e2961297081ec698677c546d312132d7d07600f534342ae4aa9626c018"
+    },
+    {
+      "path": "source/drafts/batch-005/review/itGameEditorSources.md",
+      "bytes": 6826,
+      "sha256": "439c33dd773a8bb1e5648918cf76bb97b8fa1d717bc79e2f8c6aaeeb38c71d02"
+    },
+    {
+      "path": "source/drafts/batch-005/review/occupationChecks.json",
+      "bytes": 61268,
+      "sha256": "a39aceff0fcb71facc34b2878cac614df32c05899806bb27217867833142cbe5"
+    },
+    {
+      "path": "source/drafts/batch-005/review/occupationChecks.md",
+      "bytes": 15070,
+      "sha256": "883698852ba16032d7182b3ef37110f722b70196223bf27af253147295cbb6bb"
+    },
+    {
+      "path": "source/drafts/batch-005/review/sourceEvidence.md",
+      "bytes": 1255,
+      "sha256": "5bf03f302db1a8954458f3a99238986892846080a6ef649de61e4a0ee80ef2e6"
+    },
+    {
+      "path": "source/drafts/batch-005/REVIEW.md",
+      "bytes": 6127,
+      "sha256": "261b5b1e6ca279ba3d74b741c1eca43b868d4a8eb3f098cee35dc544132033fd"
+    },
+    {
+      "path": "source/drafts/batch-005/tourism-transit-connections.json",
+      "bytes": 12590,
+      "sha256": "d1c39c8dc81a14bcad8faf133018a4eac0fd809e245a7b17875af1730863dd17"
+    },
+    {
+      "path": "source/drafts/batch-006/animal-keeper-cleaning-record.json",
+      "bytes": 7921,
+      "sha256": "6aae974ca46e64fcfcfd0146f35fcdb07e82e1652d9f6fd7b3a0f86412559038"
+    },
+    {
+      "path": "source/drafts/batch-006/animal-keeper-observation-log.json",
+      "bytes": 7890,
+      "sha256": "ee3ea66e97e43dc3347b653ab7138e343fc8c41f3e7860bfda343244aab4f8a8"
+    },
+    {
+      "path": "source/drafts/batch-006/animal-keeper-visitor-talk.json",
+      "bytes": 7813,
+      "sha256": "f529aeb2af8b7d84afaa63449f8718248bed6ac8f12f714b34d923546dcaefb7"
+    },
+    {
+      "path": "source/drafts/batch-006/architect-building-survey.json",
+      "bytes": 7591,
+      "sha256": "34c85dd6cf5a4be809c382241733a3645161aa39252809f3a7d7772aadba7057"
+    },
+    {
+      "path": "source/drafts/batch-006/architect-shop-delivery-route.json",
+      "bytes": 8138,
+      "sha256": "b62522f6a59f9d3dd9444272c72ccfc17cb7cdca194508a3f36acf2ebd2048f1"
+    },
+    {
+      "path": "source/drafts/batch-006/chef-kitchen-workstation.json",
+      "bytes": 7254,
+      "sha256": "19a3da5bb29253aa8319b2a551987848c6fbfd2ab6602a114ed0bab458de4359"
+    },
+    {
+      "path": "source/drafts/batch-006/chef-recipe-reproducibility.json",
+      "bytes": 7470,
+      "sha256": "c105f36f661eb9343ca41ec45a5ff776a764d422baff414391a077e48f363edf"
+    },
+    {
+      "path": "source/drafts/batch-006/data-scientist-demand-validation.json",
+      "bytes": 7517,
+      "sha256": "3f276fa86e179e58a287e632dd9c1aaf13dd4a9b960a36d5a2e5a2082fe6cddb"
+    },
+    {
+      "path": "source/drafts/batch-006/data-scientist-missing-counts.json",
+      "bytes": 7583,
+      "sha256": "cd10c03907bb7ddba2bcf1259e499b0244de0d69443407851bdab6480d3e4fb8"
+    },
+    {
+      "path": "source/drafts/batch-006/designer-folded-leaflet.json",
+      "bytes": 7986,
+      "sha256": "7b57c470cb6f117fa97dc7789b654a846f16b101d37e490ed1ff4545debefc5c"
+    },
+    {
+      "path": "source/drafts/batch-006/designer-print-file-handover.json",
+      "bytes": 7530,
+      "sha256": "2f8336552162422e9ad365f4065aa1e33b3d3fe41dd1ba178566305b29e7a696"
+    },
+    {
+      "path": "source/drafts/batch-006/editor-terminology-guide.json",
+      "bytes": 7282,
+      "sha256": "a9fca5b1f12f1bd99706fa6d58761aeb4b9d45254ec94e8dd02e985ae92eb80a"
+    },
+    {
+      "path": "source/drafts/batch-006/event-planner-equipment-handover.json",
+      "bytes": 7666,
+      "sha256": "ea7af171644af7680ed0e6c137090ae17c23a9f6a2e81786a8e7fac0e8fb1ef7"
+    },
+    {
+      "path": "source/drafts/batch-006/event-planner-outcome-report.json",
+      "bytes": 7431,
+      "sha256": "e8fdaa38660f804c69a050b8e3fd006075d577f3425b2bf34bc600f445aaee4d"
+    },
+    {
+      "path": "source/drafts/batch-006/farmer-harvest-sorting.json",
+      "bytes": 7605,
+      "sha256": "410aca6fc4a3bf84577410f497f96c76938e820abb8fb7e5c89d425bc6704b4d"
+    },
+    {
+      "path": "source/drafts/batch-006/farmer-shipping-forecast.json",
+      "bytes": 7778,
+      "sha256": "84763003475f9da68cbe7b435b4ac78b3ff4241d548dfa671c727ede1be9206b"
+    },
+    {
+      "path": "source/drafts/batch-006/farmer-tool-workflow.json",
+      "bytes": 7681,
+      "sha256": "c219275a6cb2bef00fcd18546fc26c8d0346d8273c372056d3ec02c2b2ca6e96"
+    },
+    {
+      "path": "source/drafts/batch-006/librarian-book-display.json",
+      "bytes": 7396,
+      "sha256": "8a501d467c24f116451e6ba209266d8493fe7eadfbd06103a4bcbbbe1bb49e6f"
+    },
+    {
+      "path": "source/drafts/batch-006/librarian-catalog-description.json",
+      "bytes": 7385,
+      "sha256": "ba044d217fb945c276a685b322e96a5b05003295dce86a6fcc7fa3f8040e9d73"
+    },
+    {
+      "path": "source/drafts/batch-006/logistics-inventory-count.json",
+      "bytes": 7598,
+      "sha256": "79b8fe1ddc2158893609285a5fd6eca5c029bd69622433bb2ac84991e1aef327"
+    },
+    {
+      "path": "source/drafts/batch-006/logistics-receiving-units.json",
+      "bytes": 7705,
+      "sha256": "dc91652ae2b82470d0d30d43b978257ebdcc111c06ceeafad9c758e58756e9bc"
+    },
+    {
+      "path": "source/drafts/batch-006/logistics-returns-routing.json",
+      "bytes": 7577,
+      "sha256": "992ea319918a6945db94ad39a2515ae6b881ef6a3590c52fe750b93209c530b9"
+    },
+    {
+      "path": "source/drafts/batch-006/manuscript.html",
+      "bytes": 240006,
+      "sha256": "ceb6fd2fabd41f82812bda8520ad4dd6287091ad7033be56a591f567450f9f51"
+    },
+    {
+      "path": "source/drafts/batch-006/museum-curator-digital-record.json",
+      "bytes": 7733,
+      "sha256": "62df78874c4e76a75e2f6e76825a34d88100275ff75da8d039b55c9b1c883ce8"
+    },
+    {
+      "path": "source/drafts/batch-006/museum-curator-handling-program.json",
+      "bytes": 7943,
+      "sha256": "167904041ed6b41a7053298bfd300385ac3320ce7399d78c91fcc6b29f682313"
+    },
+    {
+      "path": "source/drafts/batch-006/museum-curator-object-history.json",
+      "bytes": 7529,
+      "sha256": "70f9cef2cf872896ff60bd200dff645b1c7b0f264518ea44204926ec1f46aa0b"
+    },
+    {
+      "path": "source/drafts/batch-006/pastry-baking-variation.json",
+      "bytes": 7634,
+      "sha256": "ba5632c26006dc6a48cb88b6b1ec9ec3d9d1969b914dfce404f5b1df35dd0325"
+    },
+    {
+      "path": "source/drafts/batch-006/product-developer-size-lineup.json",
+      "bytes": 7601,
+      "sha256": "7776d8d18016ca9aa7221c04d7810d6ab11704c7f2346090ba9fda19bf038c63"
+    },
+    {
+      "path": "source/drafts/batch-006/product-developer-trial-comparison.json",
+      "bytes": 7465,
+      "sha256": "a1156a2013c3ba2a5aa6b5551d2819ec40fe3fc4f704c86f3ec77059e44dcc14"
+    },
+    {
+      "path": "source/drafts/batch-006/README.md",
+      "bytes": 7362,
+      "sha256": "2ce90b8cb3c195f0e8b5e029c1d58d0bf777d5eba736bc6147b4dac5ad4d740a"
+    },
+    {
+      "path": "source/drafts/batch-006/review/answerChecks.md",
+      "bytes": 43850,
+      "sha256": "215d7dd3875d2a38bdca7a41cf1c1b299f1a05795a156e84bafe6128cfb883e7"
+    },
+    {
+      "path": "source/drafts/batch-006/review/coverage.md",
+      "bytes": 6410,
+      "sha256": "7ef8370df11619c8919c8080e1807e9ea17498231218f42a01b0349ca192c31c"
+    },
+    {
+      "path": "source/drafts/batch-006/review/imageAssets.md",
+      "bytes": 1312,
+      "sha256": "56695f1fc7c6f276492234315e0481c219168ab2201a79d745f89513000d267d"
+    },
+    {
+      "path": "source/drafts/batch-006/review/occupationChecks.json",
+      "bytes": 105683,
+      "sha256": "9f8de80307b2ba0ea227356d1bfc5ca160dd6eb8441c2e34cca48a21e40584d7"
+    },
+    {
+      "path": "source/drafts/batch-006/review/occupationChecks.md",
+      "bytes": 16744,
+      "sha256": "4ebc63249acc5d5177697c9b1e9bb0fca92a8969bceb1392f3d27d06021f9d52"
+    },
+    {
+      "path": "source/drafts/batch-006/review/sourceEvidence.md",
+      "bytes": 17413,
+      "sha256": "7b15e190d57cf6140d590c6d3d71b1bd25662093872893bf6b60e46e3f229d32"
+    },
+    {
+      "path": "source/drafts/batch-006/review/validationChecks.json",
+      "bytes": 1858,
+      "sha256": "3ce4b2b516643ead237ab1fd21c194d3e504a70014ddc11a9aae6263414edabe"
+    },
+    {
+      "path": "source/drafts/batch-006/REVIEW.md",
+      "bytes": 6972,
+      "sha256": "92bc939214d10c4a664555708339911cab4396792d6a68791d4f0aee2a745c2f"
+    },
+    {
+      "path": "source/drafts/batch-006/tourism-accommodation-needs.json",
+      "bytes": 7763,
+      "sha256": "22ef1b76e8e5119556e4792515a24e0090e99ed42ee7523686a9cd7d2e5cf984"
+    },
+    {
+      "path": "source/drafts/batch-006/web-designer-error-guidance.json",
+      "bytes": 7745,
+      "sha256": "75a069559c35d018f5850129fa3c7e11c2a2715b4c217a770687b0ab48bd886b"
+    },
+    {
+      "path": "source/drafts/batch-007/accountant-payment-reconciliation.json",
+      "bytes": 8636,
+      "sha256": "ba323b29a46eba0ebd7295105c359a4dda3f3686ec88d53edb86a4bc4c0cd99b"
+    },
+    {
+      "path": "source/drafts/batch-007/aircraft-mechanic-maintenance-handover.json",
+      "bytes": 8645,
+      "sha256": "b08b51c20b2c35a98f3a206cb8ff091bd0328ecd854b6408f0c6c7e03e09549c"
+    },
+    {
+      "path": "source/drafts/batch-007/auto-mechanic-sound-inspection.json",
+      "bytes": 8563,
+      "sha256": "69d5747ee7b4af14fb54fb52eac8e2aad45bc64cb8db4bdb5d823bbd506c8cc1"
+    },
+    {
+      "path": "source/drafts/batch-007/bank-teller-procedure-guidance.json",
+      "bytes": 8777,
+      "sha256": "c1efe9f828f8ee8af3a649a480a5760ab6b0c345f9ee35b946dcf9754220baf6"
+    },
+    {
+      "path": "source/drafts/batch-007/care-worker-daily-choice.json",
+      "bytes": 8574,
+      "sha256": "84793030f8b640026fad2d6747271b1f1786db4b9ee519054cb966a7f479ffdf"
+    },
+    {
+      "path": "source/drafts/batch-007/fashion-designer-apron-pockets.json",
+      "bytes": 9218,
+      "sha256": "96abce8d957f77a062da5d1a32e66df352f2db1a925b50147ea7301654d629f8"
+    },
+    {
+      "path": "source/drafts/batch-007/food-sales-store-proposal.json",
+      "bytes": 8649,
+      "sha256": "fefa6519af1e816b7b96b708c1111014fe6bba9e562cb86ba9fd850fc508c58f"
+    },
+    {
+      "path": "source/drafts/batch-007/hr-new-employee-orientation.json",
+      "bytes": 8646,
+      "sha256": "fb9324aa8040062aa1a6f039f29912455b9633131b6542cb75d6411fb3b87794"
+    },
+    {
+      "path": "source/drafts/batch-007/it-sales-workflow-proposal.json",
+      "bytes": 8653,
+      "sha256": "65fd09928bc40cac17746914bc94a2f99cf58b75d4a68753600024031bd790de"
+    },
+    {
+      "path": "source/drafts/batch-007/lawyer-consultation-facts.json",
+      "bytes": 8660,
+      "sha256": "1c8a9c703151da5980eea78ed51ecba223cbf9fb3e1332dd5bebe4f0816869d8"
+    },
+    {
+      "path": "source/drafts/batch-007/manuscript.html",
+      "bytes": 183799,
+      "sha256": "bd4871c26a3e6754eee7b38855c64df2c1f3ed112f371a05d81dadb551a362a6"
+    },
+    {
+      "path": "source/drafts/batch-007/materials-research-test-conditions.json",
+      "bytes": 9031,
+      "sha256": "3b3116467524549eb8ed9d89ae2d0eabf18b121d4a4d9a141b000c46aa5382c5"
+    },
+    {
+      "path": "source/drafts/batch-007/mechanical-designer-cart-handle.json",
+      "bytes": 8892,
+      "sha256": "faa6a0b7258c69de73e544d9ee0d01b82148b25934be070285d8267b46bb14c0"
+    },
+    {
+      "path": "source/drafts/batch-007/medical-clerk-visit-guidance.json",
+      "bytes": 8543,
+      "sha256": "9ae17c5131620a73269c3943050964269076384a21ad0a668fa50ea2213968ba"
+    },
+    {
+      "path": "source/drafts/batch-007/municipal-officer-waste-guidance.json",
+      "bytes": 8887,
+      "sha256": "41ff8d002a3110957fff1af8f723296a44650d7f02a3cad1dc77296057f24318"
+    },
+    {
+      "path": "source/drafts/batch-007/nurse-rest-environment.json",
+      "bytes": 8475,
+      "sha256": "f1a80d6f83463575dfc2f01fd6af0caa9840f28d869574595a3b6696b71d57cb"
+    },
+    {
+      "path": "source/drafts/batch-007/pharmacist-medication-conversation.json",
+      "bytes": 8719,
+      "sha256": "3b059d6fdde83fb154d0d988d03cd74c464a5f26ab057460d9e19d4d41b3de1c"
+    },
+    {
+      "path": "source/drafts/batch-007/physician-consultation-story.json",
+      "bytes": 8704,
+      "sha256": "34e99e26ecc4ed4c8b4748308813fdcba76058e8225c56fc04280674fd32dad1"
+    },
+    {
+      "path": "source/drafts/batch-007/primary-teacher-fraction-explanation.json",
+      "bytes": 9044,
+      "sha256": "cef3dbe012984f68c145c1a685f2347cb205368d0cc967e811da09f10cd86da0"
+    },
+    {
+      "path": "source/drafts/batch-007/README.md",
+      "bytes": 5033,
+      "sha256": "65371177dc4ad6de0f01e9264341b0fa7e4ae64e6c584bbf3a4f7567b832972a"
+    },
+    {
+      "path": "source/drafts/batch-007/real-estate-sales-home-priorities.json",
+      "bytes": 8743,
+      "sha256": "3dc3024b833fcbb81dadd943b7b0e860d4679d9855a96bdb14f5a10a1e438fab"
+    },
+    {
+      "path": "source/drafts/batch-007/review/answerChecks.md",
+      "bytes": 33287,
+      "sha256": "35c49a67a4b3eccb9238cb728c56e9c175676d607fb0a518d1d57613a20028b1"
+    },
+    {
+      "path": "source/drafts/batch-007/review/coverage.md",
+      "bytes": 3398,
+      "sha256": "fc44f711b1d5ab39f59d41c0e1e1274d9c00e59bc2a1cd41879eeb080c099c55"
+    },
+    {
+      "path": "source/drafts/batch-007/review/imageAssets.md",
+      "bytes": 3291,
+      "sha256": "d77c1c8397dc6a2fd5133ede3866cfd2bda1e025e70a6a6307267c5702285854"
+    },
+    {
+      "path": "source/drafts/batch-007/review/occupationChecks.json",
+      "bytes": 76261,
+      "sha256": "2713dceaf7d3b17c7fbaad211cbfad9ed23feaf285d5147d3010b4aec6a520bf"
+    },
+    {
+      "path": "source/drafts/batch-007/review/occupationChecks.md",
+      "bytes": 15568,
+      "sha256": "7aeda80a322047ebbeab2fbadb56afa3f1af4f6dbd342a0e070717db57eb2cfb"
+    },
+    {
+      "path": "source/drafts/batch-007/review/schoolFieldEvidence.json",
+      "bytes": 11163,
+      "sha256": "01f3dfab02fcc3e6f035f06b07f1ebd3821044d4a6bef3ea2ad72d7220ee6737"
+    },
+    {
+      "path": "source/drafts/batch-007/review/sourceEvidence.md",
+      "bytes": 19079,
+      "sha256": "d67214d14f05f7dde5147f15bfc4401601aa2130c874ef2c0fae1886898a1554"
+    },
+    {
+      "path": "source/drafts/batch-007/review/validationChecks.json",
+      "bytes": 2674,
+      "sha256": "b35c5230d5a8ece4d3bac605833419bc696882e362fb647748509309a025dbb0"
+    },
+    {
+      "path": "source/drafts/batch-007/REVIEW.md",
+      "bytes": 2967,
+      "sha256": "5a86ebb8ec9be5c1bcf58ceb3feb94d1c5d54e6378d47377c90f50dde0dde9c0"
+    },
+    {
+      "path": "source/drafts/batch-007/sports-instructor-beginner-session.json",
+      "bytes": 8758,
+      "sha256": "e3b0f3f8f1158b21902edd0b8db04ac9e21ca6ea6cf2ef8063bb7253e80eaa69"
+    },
+    {
+      "path": "source/drafts/batch-008/accountant-monthly-expense-analysis.json",
+      "bytes": 8995,
+      "sha256": "77401e302a1d7cc5ae757203f297efc3f08937001339d6b9e5ba8216c4f2eeae"
+    },
+    {
+      "path": "source/drafts/batch-008/aircraft-mechanic-recurring-defect.json",
+      "bytes": 9311,
+      "sha256": "ff11337f1a059c47f8e5195de7495f8f336dc7fe35dc9a7bafed536353d3856a"
+    },
+    {
+      "path": "source/drafts/batch-008/auto-mechanic-tire-wear.json",
+      "bytes": 8974,
+      "sha256": "405f1b276e6dfe30d98bbdcdf75105dd5939949cf468902061e5e9fbcde16a3c"
+    },
+    {
+      "path": "source/drafts/batch-008/bank-teller-day-end-balance.json",
+      "bytes": 8960,
+      "sha256": "cca3b194d4482108f699f7853b21be3d0d3106b2bf624ee926bd4a91720f8cae"
+    },
+    {
+      "path": "source/drafts/batch-008/beauty-shampoo-comfort.json",
+      "bytes": 9272,
+      "sha256": "8877cffbcfc9308c7332efa86790909e8aaf50c49bc5ed0491d055f180548283"
+    },
+    {
+      "path": "source/drafts/batch-008/care-worker-mealtime-environment.json",
+      "bytes": 9136,
+      "sha256": "bc16904d14c90cce5693ad046e2a17e460007bbf7e537fa0285db19829dcd44e"
+    },
+    {
+      "path": "source/drafts/batch-008/childcare-morning-separation.json",
+      "bytes": 9470,
+      "sha256": "3d78a9641e2b864f7acb35c3efad47fea1e442004e7b3c7c004335ea16870c8d"
+    },
+    {
+      "path": "source/drafts/batch-008/data-scientist-click-counts.json",
+      "bytes": 9492,
+      "sha256": "2103d1f37010788c6a5222f12da7d95fe550256df988761d147ce13c777b67e3"
+    },
+    {
+      "path": "source/drafts/batch-008/designer-exhibition-map.json",
+      "bytes": 10029,
+      "sha256": "85dbbb410a72b46a7304c1e1aca38ce26807998533234a173fc11d99cd8ba4a5"
+    },
+    {
+      "path": "source/drafts/batch-008/editor-book-project-scope.json",
+      "bytes": 9274,
+      "sha256": "6ce32c38ce1c65ed114b0d5298efdbe46b3696bb8f919af3d95dcb82c3119899"
+    },
+    {
+      "path": "source/drafts/batch-008/fashion-designer-uniform-material.json",
+      "bytes": 9323,
+      "sha256": "ba45035784695b99b11c333805630783130a5d46f777fec9a110799f4aa5d7fd"
+    },
+    {
+      "path": "source/drafts/batch-008/food-sales-restaurant-pack-size.json",
+      "bytes": 9294,
+      "sha256": "d9ad12b7b3bca85f64ec456b46895284231c4d4d9afacb0078850b52c63528d7"
+    },
+    {
+      "path": "source/drafts/batch-008/hr-recruitment-job-description.json",
+      "bytes": 9210,
+      "sha256": "0d3645f554152255d4e02d6cd87df4c05515c68c787b28be2c73630938056ed3"
+    },
+    {
+      "path": "source/drafts/batch-008/it-sales-service-renewal.json",
+      "bytes": 9124,
+      "sha256": "4e9d7a39382bbda0bd7ed409754c3ed5d19a8c69936b5ef32e885f92351fca92"
+    },
+    {
+      "path": "source/drafts/batch-008/lawyer-contract-delivery-terms.json",
+      "bytes": 9274,
+      "sha256": "932c0e2e9cbb63b8327f68af4c3bc59ac14e27a3db48b07325b13c8a11c26cd2"
+    },
+    {
+      "path": "source/drafts/batch-008/manuscript.html",
+      "bytes": 291102,
+      "sha256": "4e6e8285a496c0af0f8a88ea8464cb975acee35c0eb2453a209d3ec91f903992"
+    },
+    {
+      "path": "source/drafts/batch-008/materials-research-film-requirements.json",
+      "bytes": 9238,
+      "sha256": "4d7054fbd74064afc112521583e3f4ec249c1570ac7b63ce63e219fa5fd6d91a"
+    },
+    {
+      "path": "source/drafts/batch-008/mechanical-designer-maintenance-cover.json",
+      "bytes": 9350,
+      "sha256": "ef5092c20d2939aca938946b98246c88c29be89b7208c995d27df3cc274c61d2"
+    },
+    {
+      "path": "source/drafts/batch-008/medical-clerk-claim-review.json",
+      "bytes": 9194,
+      "sha256": "ad776adb401395a445086cc1d0224fc5477f6d06386d03849e03c4df17d983e2"
+    },
+    {
+      "path": "source/drafts/batch-008/municipal-officer-facility-use.json",
+      "bytes": 9365,
+      "sha256": "fec01a76cd328869d8f1fcc3d19dea7c1dc2e88f643ad4cc1eaedf07a84f8732"
+    },
+    {
+      "path": "source/drafts/batch-008/nurse-personal-care-support.json",
+      "bytes": 9135,
+      "sha256": "bc4188d721938c5b34bf079f85026749c335335b7a881644137ed0e21ecf9708"
+    },
+    {
+      "path": "source/drafts/batch-008/pastry-restaurant-dessert-service.json",
+      "bytes": 9420,
+      "sha256": "75dea30bdffbd7f226e2034b3fba5e60ffcf5b8e88738bcbf081ace3e530d8e0"
+    },
+    {
+      "path": "source/drafts/batch-008/pharmacist-medicine-stock.json",
+      "bytes": 9126,
+      "sha256": "e5036e4ffa1d86124f75f074a69deb9e6244962029099ec6015af7e682c81f2e"
+    },
+    {
+      "path": "source/drafts/batch-008/physician-specialist-referral.json",
+      "bytes": 9351,
+      "sha256": "4bdb696eab808205eca56e4b0eaa47df07ea73f794347dd8f9e3fff041ac61e8"
+    },
+    {
+      "path": "source/drafts/batch-008/primary-teacher-plant-observation.json",
+      "bytes": 9106,
+      "sha256": "39c2eb695bd63742c57b925f3526a5606492d0ddbca6fe872de2db3bfaac3e30"
+    },
+    {
+      "path": "source/drafts/batch-008/product-developer-refill-notebook.json",
+      "bytes": 9357,
+      "sha256": "7c310ec245ac0dd7fe40bd4852b3a6c083b0eb0c311a290c860d4a00b2c29b2a"
+    },
+    {
+      "path": "source/drafts/batch-008/README.md",
+      "bytes": 6660,
+      "sha256": "708290892dbf3685163d2af9ff5075a0a7ec3420b40a8b36d228fee997859116"
+    },
+    {
+      "path": "source/drafts/batch-008/real-estate-sales-viewing-details.json",
+      "bytes": 9284,
+      "sha256": "25b2223cadc4b6359ebe87c7af7b8710a328da8781770e3f8a15f6eb21165efb"
+    },
+    {
+      "path": "source/drafts/batch-008/review/answerChecks.md",
+      "bytes": 69861,
+      "sha256": "cd0ff6a6e0c221d773495fcebe9da055402c0c38d659f06ba77785af6fdc4fc8"
+    },
+    {
+      "path": "source/drafts/batch-008/review/coverage.md",
+      "bytes": 8746,
+      "sha256": "9e671360c9d40ff06f2004bb20f49b63623e02c1d4703234406604285adbfc1a"
+    },
+    {
+      "path": "source/drafts/batch-008/review/displayChecks.md",
+      "bytes": 1492,
+      "sha256": "5e4e918d15cb0e5b4c983b5561d120a6be139316f65ec3e027de1ce3915b903b"
+    },
+    {
+      "path": "source/drafts/batch-008/review/imageAssets.md",
+      "bytes": 1893,
+      "sha256": "c4b45b60f4a8cc87476b7696d02d51032675f74c8c288fbcaf71c73cc29a8c7b"
+    },
+    {
+      "path": "source/drafts/batch-008/review/occupationChecks.json",
+      "bytes": 137495,
+      "sha256": "4c0b6378be2246edc379453dd76d7e4228fd0f4f9eac1e54fcbff49e7591af43"
+    },
+    {
+      "path": "source/drafts/batch-008/review/occupationChecks.md",
+      "bytes": 27074,
+      "sha256": "033de471ad2a1d9a682c6a3c4a6d245a29f77cf87c53f3dd5649e18ff32983e1"
+    },
+    {
+      "path": "source/drafts/batch-008/review/sourceEvidence.md",
+      "bytes": 16646,
+      "sha256": "dfc8c2c928ae48bf18d4801dd9286c8039236446cf7531c99059c21f00449a0c"
+    },
+    {
+      "path": "source/drafts/batch-008/review/validationChecks.json",
+      "bytes": 894,
+      "sha256": "a8cfd35b32f59613a6f57ee382854ea2a15a7823ac8e3a6828ae3fe93c4936d6"
+    },
+    {
+      "path": "source/drafts/batch-008/REVIEW.md",
+      "bytes": 4140,
+      "sha256": "39e3580538b9206d850262dc88bae8bffa3d885dba1f717f41f171cbe8030fa4"
+    },
+    {
+      "path": "source/drafts/batch-008/sports-instructor-tennis-rally.json",
+      "bytes": 9252,
+      "sha256": "6cae4c94c7f7539441482165e92a1d69b02affc6eff7a5cb34307c5c54085b4d"
+    },
+    {
+      "path": "source/drafts/batch-008/tourism-workshop-visit.json",
+      "bytes": 9265,
+      "sha256": "f77715ce9aea5cffbcf356f7a483bf4c6a8006fe892ed8ed192933c990657456"
+    },
+    {
+      "path": "source/drafts/batch-008/video-director-scene-continuity.json",
+      "bytes": 9683,
+      "sha256": "e3296d160fc124dd0bfb34cd0f3aaa009497925dcf6858faae461f43b579c105"
+    },
+    {
+      "path": "source/drafts/batch-008/web-designer-empty-results.json",
+      "bytes": 10150,
+      "sha256": "fdf3740bfc6ed6707adbc4b59a1f78537bd5b5d1fe7ddafd6a9e23ce377d7f1c"
+    },
+    {
+      "path": "source/drafts/batch-009/accountant-equipment-register.json",
+      "bytes": 6844,
+      "sha256": "c3712099f9575f42d9cb327f38d8c770a951272d10af4c2cf8bccdd815387991"
+    },
+    {
+      "path": "source/drafts/batch-009/accountant-expense-claims.json",
+      "bytes": 6786,
+      "sha256": "a62365bdd0b50ae82ce3620b52b110eaed4dcf3ec2b684f8c58d5c6a076b650d"
+    },
+    {
+      "path": "source/drafts/batch-009/aircraft-mechanic-manual-applicability.json",
+      "bytes": 7016,
+      "sha256": "bd5975f2c7a0fb73184ceb7e1d4252753621e050f1da0558200abb103e170f6b"
+    },
+    {
+      "path": "source/drafts/batch-009/aircraft-mechanic-tool-preparation.json",
+      "bytes": 7096,
+      "sha256": "09cd73b58f8747f13b7299a91ae1f5ffab641bd8bd9519057359acfd43935be7"
+    },
+    {
+      "path": "source/drafts/batch-009/animal-keeper-resting-space.json",
+      "bytes": 7589,
+      "sha256": "43e69ba4518fd4042e5d3dffd428f9eb611392c1a745d615002ece1caae8dd4d"
+    },
+    {
+      "path": "source/drafts/batch-009/architect-library-sound.json",
+      "bytes": 7459,
+      "sha256": "811f3e022d8f9417489a83f0ed075d48c012edf9ae0e0509879e5e73eee219c6"
+    },
+    {
+      "path": "source/drafts/batch-009/auto-mechanic-repair-handover.json",
+      "bytes": 7006,
+      "sha256": "f03ba0a84ef79c537a4c8974419d7a62326c4c87feab682f210865fe092c69bf"
+    },
+    {
+      "path": "source/drafts/batch-009/auto-mechanic-use-plan.json",
+      "bytes": 6942,
+      "sha256": "b5b78d814bac2ab5f9c985f3fb6e6053792f3ce2ed0a50c9c0ce42fd7e744446"
+    },
+    {
+      "path": "source/drafts/batch-009/bank-teller-address-update.json",
+      "bytes": 6853,
+      "sha256": "c037558d2385352871334f8c1322cbf458abc93cdc2c657e757911e9e6ed68c6"
+    },
+    {
+      "path": "source/drafts/batch-009/bank-teller-transfer-confirmation.json",
+      "bytes": 6890,
+      "sha256": "942aefe3d704bfc83001f1bbedfe82877b302fce2956607e1ca98a4ef2dacf5e"
+    },
+    {
+      "path": "source/drafts/batch-009/beauty-home-styling.json",
+      "bytes": 7034,
+      "sha256": "e999d461f57e6913e6d2b42b7c4416ba613f577deb0025d556c13cbc60a61171"
+    },
+    {
+      "path": "source/drafts/batch-009/care-worker-clothing-choice.json",
+      "bytes": 6878,
+      "sha256": "8a69a08b9d3e21f326fec6c07f314b66f545dfd1cc4dd4c54deed25b262eb1e2"
+    },
+    {
+      "path": "source/drafts/batch-009/care-worker-familiar-activity.json",
+      "bytes": 6862,
+      "sha256": "cb0d7f084e936bbfcdc5c5e92b4bb5ebdbc82cef0d3a1b4ba991c8d3744abeb9"
+    },
+    {
+      "path": "source/drafts/batch-009/chef-set-menu-balance.json",
+      "bytes": 7156,
+      "sha256": "5b6cf8344ae12a01bcfac3ad2a70e74449bebb97b8cd11edc773bc8472da7dcc"
+    },
+    {
+      "path": "source/drafts/batch-009/childcare-shared-crayons.json",
+      "bytes": 7380,
+      "sha256": "dc4dcae9dd61000e1fc85822d8544163d41b4cd1e856fa6defacd320ecae0d2f"
+    },
+    {
+      "path": "source/drafts/batch-009/data-scientist-campaign-comparison.json",
+      "bytes": 7455,
+      "sha256": "665eae59b5d6c690d9524af2b29ebabfa66efffdf473d7064bb9a345d2bcbb7a"
+    },
+    {
+      "path": "source/drafts/batch-009/designer-multilingual-guide.json",
+      "bytes": 7623,
+      "sha256": "a2b2ae4730419dca6b632e412ee668f857c702a8e3c399363c07c05650d9ef5c"
+    },
+    {
+      "path": "source/drafts/batch-009/editor-photo-captions.json",
+      "bytes": 7248,
+      "sha256": "1e413bbe4c48190b6747305e1ec1bc7e9c620cfb4ebc70885008f8d9dcfbb1ba"
+    },
+    {
+      "path": "source/drafts/batch-009/engineer-feature-release.json",
+      "bytes": 7855,
+      "sha256": "ea7860e2f0b4318553a6a370b5f0a4b450e326e312a233e69021bf1d95a706ee"
+    },
+    {
+      "path": "source/drafts/batch-009/event-planner-staff-briefing.json",
+      "bytes": 7278,
+      "sha256": "1db9c3c985106908ad823ad6f04b45053e81f0c7abe6cc727f7f24488d709db8"
+    },
+    {
+      "path": "source/drafts/batch-009/farmer-variety-trial.json",
+      "bytes": 7286,
+      "sha256": "1162326748b7a9b71199bf503ad5b51a189121730a4d77053d85a93cb1b9550e"
+    },
+    {
+      "path": "source/drafts/batch-009/fashion-designer-fitting-movement.json",
+      "bytes": 6827,
+      "sha256": "b7b619460697dd75a13e66a77dd5fe67bb48da1b8691cd57720005081f6fbf76"
+    },
+    {
+      "path": "source/drafts/batch-009/fashion-designer-season-lineup.json",
+      "bytes": 6674,
+      "sha256": "3183348e8ebfe90b6561ac7116197b7ad3bb0c50806834b43800dc75327c6482"
+    },
+    {
+      "path": "source/drafts/batch-009/food-sales-customer-feedback.json",
+      "bytes": 6882,
+      "sha256": "575c515849400afc7edb870a053ecc8cfe85d594f01fde9ed4a91caffacdcf2d"
+    },
+    {
+      "path": "source/drafts/batch-009/food-sales-seasonal-orders.json",
+      "bytes": 6823,
+      "sha256": "c8819854a4da66ba1103051f11523673e9a34ec9f96c31c987420a1bba5b0c46"
+    },
+    {
+      "path": "source/drafts/batch-009/game-planner-puzzle-hints.json",
+      "bytes": 7191,
+      "sha256": "129714bc71116ac113a8afe48ff4a995372b599a9945ce23e4e9fd2f39c4fa05"
+    },
+    {
+      "path": "source/drafts/batch-009/hr-interview-questions.json",
+      "bytes": 6853,
+      "sha256": "280e8ab11dcdf337cd1fc887c8ee2dde884dc02fcdbbc6c7f3c194742ad641a0"
+    },
+    {
+      "path": "source/drafts/batch-009/hr-training-practice.json",
+      "bytes": 6773,
+      "sha256": "b05ccb1f355258cf17dc4720b14d95b30cf09237b523da1a6bb47ce55b0e30f9"
+    },
+    {
+      "path": "source/drafts/batch-009/it-sales-pilot-introduction.json",
+      "bytes": 6925,
+      "sha256": "785a6a8b38ed717d09ec7ea758507871bee0dc8736efb4a85040aad6776aeda9"
+    },
+    {
+      "path": "source/drafts/batch-009/it-sales-proposal-comparison.json",
+      "bytes": 6819,
+      "sha256": "3c29127f0954bb0d47acee9da6d907f3664bee903c9479b86f8f21c620846ed4"
+    },
+    {
+      "path": "source/drafts/batch-009/lawyer-legal-consultation-brief.json",
+      "bytes": 6845,
+      "sha256": "1bffd792e296a1bdf1d4c7b705215bdc702c50de6cb15d9b79d36658b684607e"
+    },
+    {
+      "path": "source/drafts/batch-009/lawyer-negotiation-priorities.json",
+      "bytes": 6957,
+      "sha256": "7319c9cb653d46ac44ba2b5cd7234ec36bd02c44ec78061f1847ee8f21c164cc"
+    },
+    {
+      "path": "source/drafts/batch-009/librarian-book-selection.json",
+      "bytes": 7217,
+      "sha256": "047f3f6717d1732d8866958dfe4ee9d25f3d44f952d849518a4a90877d3f85da"
+    },
+    {
+      "path": "source/drafts/batch-009/logistics-packaging-damage.json",
+      "bytes": 7157,
+      "sha256": "e5eb190dd905e853d4272deedf31266da863209ede76ce96eb34282cbfaa3704"
+    },
+    {
+      "path": "source/drafts/batch-009/manuscript.html",
+      "bytes": 444414,
+      "sha256": "9c610744b66407cf4ff81e84e2462e5853aa796aaefea3a7fd3e3cc4ff9bdd42"
+    },
+    {
+      "path": "source/drafts/batch-009/materials-research-adhesive-aging.json",
+      "bytes": 7108,
+      "sha256": "a3faf75b660db3a69dba11624f8adc4c317b00dd020ff5f094f72cec5058edfb"
+    },
+    {
+      "path": "source/drafts/batch-009/materials-research-recycled-resin.json",
+      "bytes": 7240,
+      "sha256": "6d28eab51ba1ee5a1c93a0354d7e6bcf429c297b0129854bf2fdd6e12db48aed"
+    },
+    {
+      "path": "source/drafts/batch-009/mechanical-designer-assembly.json",
+      "bytes": 6939,
+      "sha256": "60ad7ccce13394fb35835dbef4c74f52a185dae5e3860fba07a59a431f4a038c"
+    },
+    {
+      "path": "source/drafts/batch-009/mechanical-designer-part-cost.json",
+      "bytes": 6904,
+      "sha256": "000ec83f40a19da9d41d579e020f7e7b2292c211acdd2e4b651af41f908aa556"
+    },
+    {
+      "path": "source/drafts/batch-009/medical-clerk-appointment-coordination.json",
+      "bytes": 6889,
+      "sha256": "1233d60e0b135fd7300a0e195ac60364094b55973a6d0c268ac813632ed3ba71"
+    },
+    {
+      "path": "source/drafts/batch-009/medical-clerk-supply-order.json",
+      "bytes": 6790,
+      "sha256": "5cff2143316f23575d205c521e27a02c5de6090c205638f7c74be3d792f0fa9f"
+    },
+    {
+      "path": "source/drafts/batch-009/municipal-officer-resident-survey.json",
+      "bytes": 6869,
+      "sha256": "9982acd3b7349b534be0780b4979654f58baf420ffa6bafec8e20cc835aed105"
+    },
+    {
+      "path": "source/drafts/batch-009/municipal-officer-road-request.json",
+      "bytes": 7016,
+      "sha256": "47bea40e86ea9390d925d3f9e4a431ce8ac0d9e4f968d52ac0fbc94e8e465889"
+    },
+    {
+      "path": "source/drafts/batch-009/museum-curator-uncertain-label.json",
+      "bytes": 6977,
+      "sha256": "bb9fece60fde7c57bc05c055bad4e27f5205572c2dc0de54a323e5b9e068ec9c"
+    },
+    {
+      "path": "source/drafts/batch-009/nurse-examination-anxiety.json",
+      "bytes": 6907,
+      "sha256": "d3ee27f6cff1cfed23044d44b660e355ddcf0441abd50dc78840a0f52ba57030"
+    },
+    {
+      "path": "source/drafts/batch-009/nurse-home-life-preparation.json",
+      "bytes": 7167,
+      "sha256": "cdac9315526d699fa708c4c0e59beea4363131a5cef42cfead66bc1b7c20150a"
+    },
+    {
+      "path": "source/drafts/batch-009/pastry-cookie-carrying.json",
+      "bytes": 7098,
+      "sha256": "3c23fc6a6c634be495817b00becd13b90cb9efd79fd7f4aa01dfccda6c7ee4a0"
+    },
+    {
+      "path": "source/drafts/batch-009/pharmacist-prescription-query.json",
+      "bytes": 7170,
+      "sha256": "2102254fbd7eb89b6281f141295750f78cb587b1500b1ec480ef91978d04f044"
+    },
+    {
+      "path": "source/drafts/batch-009/pharmacist-safety-information.json",
+      "bytes": 6987,
+      "sha256": "ceedb95f663afe2e3361a343b417b665a12b1eddc2a15e825b559d9ae0ef6b9a"
+    },
+    {
+      "path": "source/drafts/batch-009/physician-followup-life.json",
+      "bytes": 7065,
+      "sha256": "3c68d2613cc66facdbc1450f9af0e334f801f56585318f3ca8c716b3a24dd0a3"
+    },
+    {
+      "path": "source/drafts/batch-009/physician-test-explanation.json",
+      "bytes": 7212,
+      "sha256": "e152b0ff02eb2b4014c161828363d0d846bd11c16ee23a61dafc7b82d5a907a3"
+    },
+    {
+      "path": "source/drafts/batch-009/primary-teacher-discussion-turns.json",
+      "bytes": 6825,
+      "sha256": "a2abc7434316fd04c89630e59888fbbdf67d761bc9479aa04b271a3e0837d50d"
+    },
+    {
+      "path": "source/drafts/batch-009/primary-teacher-story-reading.json",
+      "bytes": 6759,
+      "sha256": "fd95173ec6f160d1d0715195d113a436edf0cefe567a39f47e719ea3b86e6caa"
+    },
+    {
+      "path": "source/drafts/batch-009/product-developer-umbrella-case.json",
+      "bytes": 7096,
+      "sha256": "339eb6abb510803f49123e56c22a98784e4189ed1f6308dde338d1d39c391820"
+    },
+    {
+      "path": "source/drafts/batch-009/README.md",
+      "bytes": 9590,
+      "sha256": "619e40b2c8346ed93c5f046e573de4f93ccdd90464badac2cd933d56083eb5c8"
+    },
+    {
+      "path": "source/drafts/batch-009/real-estate-sales-listing.json",
+      "bytes": 6909,
+      "sha256": "9f609b3b7daabcdee181e2cd9ea130142e91c64fe482da6f45530d9bd455382d"
+    },
+    {
+      "path": "source/drafts/batch-009/real-estate-sales-moving-schedule.json",
+      "bytes": 6887,
+      "sha256": "259d23059d6d34bf29b82319b4306ccbbb3d7d89bfb8922a41bdbb809d8c177d"
+    },
+    {
+      "path": "source/drafts/batch-009/review/answerChecks.md",
+      "bytes": 226295,
+      "sha256": "4552f135d909f39eb124eb53c57fb63dc5e4169ca80934ee28239759c6854cbd"
+    },
+    {
+      "path": "source/drafts/batch-009/review/coverage.md",
+      "bytes": 16023,
+      "sha256": "bd398a7b3fd50b7ab2b98f085b3c39e0542a179d75c5e2ff6a88694c9a058d88"
+    },
+    {
+      "path": "source/drafts/batch-009/review/displayChecks.md",
+      "bytes": 1512,
+      "sha256": "82028372c2c1a86b110d669fdc36d1ff516fa5302e7fc59bc10533faceb644d2"
+    },
+    {
+      "path": "source/drafts/batch-009/review/imageAssets.md",
+      "bytes": 644,
+      "sha256": "503607a9d697daf6a86d7c5a90b813bc096a359c55b6c4716a9d14bc14baeb1b"
+    },
+    {
+      "path": "source/drafts/batch-009/review/occupationChecks.json",
+      "bytes": 365969,
+      "sha256": "c45c51e8595d98774fc8b9221246c655efc49e11ed4718423c7d2504bc27ba56"
+    },
+    {
+      "path": "source/drafts/batch-009/review/occupationChecks.md",
+      "bytes": 57460,
+      "sha256": "a52fa3b09555b2b5f991c503e398c9995470ad1991f1997a1228a0ece87e9267"
+    },
+    {
+      "path": "source/drafts/batch-009/review/sourceEvidence.md",
+      "bytes": 20595,
+      "sha256": "9472f359570801b7eeb640e7729d8dada20a816f46cbda8b144b0dce1452063a"
+    },
+    {
+      "path": "source/drafts/batch-009/review/validationChecks.json",
+      "bytes": 1881,
+      "sha256": "884dd5a69b4d815b6acbe195fb801353e055acff8e3a5b7842f2f67e673db4d9"
+    },
+    {
+      "path": "source/drafts/batch-009/REVIEW.md",
+      "bytes": 3202,
+      "sha256": "9a8e05f726b3ecc75fece32e6fcc43fd03120f5b3b0c7e9c0d579394cbfde7a9"
+    },
+    {
+      "path": "source/drafts/batch-009/sports-instructor-mixed-levels.json",
+      "bytes": 7035,
+      "sha256": "7ee2d0311efab1dd23ab5cbd4e2dbf9820462813e05ed3e2e7fe8ab6c1e99bca"
+    },
+    {
+      "path": "source/drafts/batch-009/sports-instructor-practice-reflection.json",
+      "bytes": 7015,
+      "sha256": "b4ab0f5913d58e6528ee1ae89ba7b67df89f753027bb9717ec36c8fc6c626496"
+    },
+    {
+      "path": "source/drafts/batch-009/tourism-rain-alternative.json",
+      "bytes": 7090,
+      "sha256": "accaf8e4cd347dcd2e8c785307b788ed6d2e3423118117c5da81054c35b87b0c"
+    },
+    {
+      "path": "source/drafts/batch-009/video-director-subtitle-timing.json",
+      "bytes": 7236,
+      "sha256": "8df8b47482eeec3291c3f1d8bbc8aba8edd0e2c690fca69f057187225c643914"
+    },
+    {
+      "path": "source/drafts/batch-009/web-designer-faq-structure.json",
+      "bytes": 7360,
+      "sha256": "2bebf0ccdc3cb2804e58e8b5f1d9a16cff2ffe739158fe8be7aca1a8938295ac"
+    },
+    {
+      "path": "source/drafts/batch-010/accountant-cashflow-calendar.json",
+      "bytes": 6465,
+      "sha256": "595c83c24232a0e47a2cab934c06a593dfced6faf456b61f9e809f5e9588d70d"
+    },
+    {
+      "path": "source/drafts/batch-010/aircraft-mechanic-cabin-report.json",
+      "bytes": 6084,
+      "sha256": "9bde2d1793d705b79500935cbf0719221a3c3c8b1fbee43ab05edf22f435f600"
+    },
+    {
+      "path": "source/drafts/batch-010/aircraft-mechanic-design-feedback.json",
+      "bytes": 6246,
+      "sha256": "9493cc17e514490dff43e205d5bff8711d5058b10cb409b72cfea6c73402be85"
+    },
+    {
+      "path": "source/drafts/batch-010/aircraft-mechanic-measurement.json",
+      "bytes": 5984,
+      "sha256": "e129dd0577df61445217f6fd7a5954c777048c539044aec0abeb6c3b214d13da"
+    },
+    {
+      "path": "source/drafts/batch-010/aircraft-mechanic-parts-identity.json",
+      "bytes": 6134,
+      "sha256": "1bb93c50b871ef2365a82633816cc31a2d3af1d3e3126fd999007dc3678c6c1b"
+    },
+    {
+      "path": "source/drafts/batch-010/aircraft-mechanic-work-area.json",
+      "bytes": 6174,
+      "sha256": "46eeca6fa4530302aef4838e8c7a0c8078dcced8df510137ae54c4b246f9f15c"
+    },
+    {
+      "path": "source/drafts/batch-010/animal-keeper-food-preparation.json",
+      "bytes": 6086,
+      "sha256": "4ab10e10c87c7b9f2c8874cb2285f58d5674625479b634a4fd2338e5f874516d"
+    },
+    {
+      "path": "source/drafts/batch-010/animal-keeper-new-enrichment.json",
+      "bytes": 6219,
+      "sha256": "f8a6de62c2041dcddc4b75d443e8dfe094e40b685faddb79a76bb1102798e862"
+    },
+    {
+      "path": "source/drafts/batch-010/animal-keeper-season-observation.json",
+      "bytes": 6298,
+      "sha256": "0cb6fdc908be84b581c51e9243620821cd02c180c0b4b82695034cb91f522bf7"
+    },
+    {
+      "path": "source/drafts/batch-010/animal-keeper-training-record.json",
+      "bytes": 6223,
+      "sha256": "8c145987cd3b5e4b9c3ac1ee526eccae82431908616c1f7491cd54f28092c866"
+    },
+    {
+      "path": "source/drafts/batch-010/architect-daylight-study.json",
+      "bytes": 6137,
+      "sha256": "954c36c4cb4d8009e33d8d74a2112bf142c83275d9110d6e545df8ddb663fb25"
+    },
+    {
+      "path": "source/drafts/batch-010/architect-material-maintenance.json",
+      "bytes": 6263,
+      "sha256": "8446920731dd0e6aa40e963278a81c69bc65343cdb4523212ac773ef3df0ae01"
+    },
+    {
+      "path": "source/drafts/batch-010/architect-room-adaptation.json",
+      "bytes": 6174,
+      "sha256": "198a2e117d4b38922ebea1c9b6d49f237e57d2e627cf5a64eaadefa8e24996d1"
+    },
+    {
+      "path": "source/drafts/batch-010/architect-waiting-area.json",
+      "bytes": 6180,
+      "sha256": "a4bba47338525f00d9f565edcd9dfc06a50c67021a16b0de2e064e154e2cd40f"
+    },
+    {
+      "path": "source/drafts/batch-010/auto-mechanic-air-conditioning.json",
+      "bytes": 6146,
+      "sha256": "bd031d3b254e0d473ffd87decbbd0357646fc983d2f1f670ce96fb3f3f765ee6"
+    },
+    {
+      "path": "source/drafts/batch-010/auto-mechanic-dashboard-report.json",
+      "bytes": 6164,
+      "sha256": "4f3895ca83ff5da8feaa2430cd200a5dece87c1e0d8f1af4db4d1a8516b6e940"
+    },
+    {
+      "path": "source/drafts/batch-010/auto-mechanic-inspection-record.json",
+      "bytes": 6120,
+      "sha256": "3f13f90421d4a2119d2c7f34b2904f4c50f522fcd986ee7615ebc9c7eebf9a06"
+    },
+    {
+      "path": "source/drafts/batch-010/auto-mechanic-parts-schedule.json",
+      "bytes": 6123,
+      "sha256": "6751fd3e0be9bc4810cf499bf5d7ee9a6c396b9185a2e332f615c18747a5fd51"
+    },
+    {
+      "path": "source/drafts/batch-010/auto-mechanic-repair-estimate.json",
+      "bytes": 6145,
+      "sha256": "ff34e3f3297dd897dc453009611c9a79b95cabf4637982c1d750c99fcd22389c"
+    },
+    {
+      "path": "source/drafts/batch-010/bank-teller-account-closure.json",
+      "bytes": 6389,
+      "sha256": "2f07d003369a8080c7a5ba0b38e96c60a512dae123f765aba7b78fb7401523c6"
+    },
+    {
+      "path": "source/drafts/batch-010/bank-teller-account-opening.json",
+      "bytes": 6287,
+      "sha256": "01d8feeb138e8105e2b8512639415024245faae5477460dade2f4c01b7bdfadf"
+    },
+    {
+      "path": "source/drafts/batch-010/bank-teller-certificate.json",
+      "bytes": 6166,
+      "sha256": "e76ba190b556b9fd112f37daad12a58c30dd867419ca37167a6d96fb7ccc3f9d"
+    },
+    {
+      "path": "source/drafts/batch-010/bank-teller-inheritance-desk.json",
+      "bytes": 6144,
+      "sha256": "221bd5fe216b05cc5083c1199370c73f40fd70420f91672ea180c1aa9777b729"
+    },
+    {
+      "path": "source/drafts/batch-010/bank-teller-payment-slip.json",
+      "bytes": 6191,
+      "sha256": "82001ab565953683441804e6c60b3a4bce5175eeb204b96fe5d4f64e1f85a88b"
+    },
+    {
+      "path": "source/drafts/batch-010/beauty-fringe-consultation.json",
+      "bytes": 6111,
+      "sha256": "a05babcee7b9efdab9b64c59f6390610fd0c212da2ca68ed2d1b53956e5de977"
+    },
+    {
+      "path": "source/drafts/batch-010/beauty-glasses-style.json",
+      "bytes": 6201,
+      "sha256": "0f3c478d8869561b5aabd9a3577a391e13ea0f6ffb10432244b37d226ab54df9"
+    },
+    {
+      "path": "source/drafts/batch-010/beauty-style-reference.json",
+      "bytes": 6134,
+      "sha256": "57672f11b9db829ccbccfa0e99ffdf64ff85ec4f87de09d56051d984231d7aee"
+    },
+    {
+      "path": "source/drafts/batch-010/beauty-team-handover.json",
+      "bytes": 6246,
+      "sha256": "dfad918ae7b929e9cc222ea9b264cf9616f25daf886102dfd2826f1e5db0ba3e"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-daily-record.json",
+      "bytes": 6183,
+      "sha256": "23a198af716ee582c301cdea0e056c12099ae3fb1540c4cf9fc91ea8071faa50"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-garden-time.json",
+      "bytes": 6179,
+      "sha256": "23115378bba2b54315b1b5480f8fb4533b64877e2f2e3d587c96a71302fa10d6"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-group-choice.json",
+      "bytes": 6105,
+      "sha256": "75e349893d45500538da53aef2fc3db9b6251e63582dbbbabc95ed1831a44275"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-letter.json",
+      "bytes": 6198,
+      "sha256": "4bd7ddc38bf21345453264745d3f3f268e5f46f3ee88425d19991dda65e656ab"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-room-arrangement.json",
+      "bytes": 6136,
+      "sha256": "f7cf3a5707abb919f6ac2330216f7d206300a9e5f2b962479fb7861eaac01d7e"
+    },
+    {
+      "path": "source/drafts/batch-010/care-worker-video-call.json",
+      "bytes": 6124,
+      "sha256": "e52bb5d61d595aa182343f5c2e7e61ca65a205af02e5275022e444e886ab0e83"
+    },
+    {
+      "path": "source/drafts/batch-010/childcare-family-notebook.json",
+      "bytes": 6409,
+      "sha256": "1414ef5975ff62163073fa694e8bd7a96a5f970ea52c180fdea453a3206e20d1"
+    },
+    {
+      "path": "source/drafts/batch-010/childcare-role-play.json",
+      "bytes": 6337,
+      "sha256": "6504922d6f457d75fda3ed69d339e5ba63c99cbf971240a556693252892011c0"
+    },
+    {
+      "path": "source/drafts/batch-010/childcare-walk-discovery.json",
+      "bytes": 6261,
+      "sha256": "873784650a3d68b688f6267010e84d2db6a440eb73d06b40bdfe0011cd13d64a"
+    },
+    {
+      "path": "source/drafts/batch-010/farmer-direct-sales-display.json",
+      "bytes": 6279,
+      "sha256": "f9b8f436e099917d45b4046ba64663b943d3a82b68fda8aa6e8b68c5c5bb245e"
+    },
+    {
+      "path": "source/drafts/batch-010/farmer-harvest-team.json",
+      "bytes": 6196,
+      "sha256": "b347058c8028755227b1ce315f5194e461022539b1472ad153908671949eb318"
+    },
+    {
+      "path": "source/drafts/batch-010/farmer-irrigation-observation.json",
+      "bytes": 6182,
+      "sha256": "361d13223889c3fb3d3e95e2ce7ad02de3db90712e2f4593af6015c69682b0f1"
+    },
+    {
+      "path": "source/drafts/batch-010/farmer-seedling-labels.json",
+      "bytes": 6085,
+      "sha256": "55ad54d083699f23b7c8d94648709d626a5d43ab89dab87e1b1dd9f4737f2ad1"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-fabric-waste.json",
+      "bytes": 6367,
+      "sha256": "d0ae0bb0087d0cbf9b7c1d13e78c180e1bf1451e8a12cd626323bc69fee88605"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-fastening.json",
+      "bytes": 6154,
+      "sha256": "a428fd5b8451c8d8643e7698affa8db1a93356ce34f9f0a648107d92b8d064eb"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-layering.json",
+      "bytes": 6162,
+      "sha256": "5fc3aa98f0dc0cc892bb6bab05e91adcfed73d0fabf0c758117243a260eb0aaa"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-print-placement.json",
+      "bytes": 6517,
+      "sha256": "9b165eb189d10cb77317a22fcb739e2732899b900a1a55180928556d4a47b4a1"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-size-range.json",
+      "bytes": 6185,
+      "sha256": "8ea672fd7a2160215dcaf74b43f0fa71c06a07946ed8f0a3ec1fd1fd66436c0a"
+    },
+    {
+      "path": "source/drafts/batch-010/fashion-designer-washing.json",
+      "bytes": 6242,
+      "sha256": "f6c5f28d638eeefee0b9e7576929ff0da27b1629fbc9473b37cd71b61d9985ce"
+    },
+    {
+      "path": "source/drafts/batch-010/game-planner-checkpoint.json",
+      "bytes": 6397,
+      "sha256": "f02ccfd1aabd9be164b2655bd7ff8efbd393e9bc568ba80c4f74f15ef9f84de8"
+    },
+    {
+      "path": "source/drafts/batch-010/game-planner-reward-choice.json",
+      "bytes": 6268,
+      "sha256": "6a9bf7ce3145bb1fea753b7470f4ab4bd55555efb7cf5f4ec866999ebf6fbfdb"
+    },
+    {
+      "path": "source/drafts/batch-010/game-planner-short-session.json",
+      "bytes": 6328,
+      "sha256": "b4e327f9feda7016ba59deac71ec3ccae32072c71bc2ff0e8c9681dce9758072"
+    },
+    {
+      "path": "source/drafts/batch-010/game-planner-sound-clues.json",
+      "bytes": 6266,
+      "sha256": "034a25526a1b126dfab69b0f44e5f2d319f25041b3ced7e58ac1f97a63e1d226"
+    },
+    {
+      "path": "source/drafts/batch-010/hr-internal-transfer.json",
+      "bytes": 6395,
+      "sha256": "ee2976d519b238ccb2f09952f4bab6dacdfacac0ed1311534be6bb6d25b75e50"
+    },
+    {
+      "path": "source/drafts/batch-010/lawyer-document-evidence.json",
+      "bytes": 6130,
+      "sha256": "c4163fc8d64cadd4e677e7308650500e5e7101da278a37d39994de4e9d0bd5f9"
+    },
+    {
+      "path": "source/drafts/batch-010/lawyer-hearing-preparation.json",
+      "bytes": 6171,
+      "sha256": "56904f2db26587a666d82dbbd4b8c6fe0700cb4317946d87f9d31e507d70432d"
+    },
+    {
+      "path": "source/drafts/batch-010/lawyer-neighbor-consultation.json",
+      "bytes": 6194,
+      "sha256": "7adf164acb9902a060d89653c1bbe809fcffab42c54fa632f4e2167109713f8a"
+    },
+    {
+      "path": "source/drafts/batch-010/lawyer-prevention-seminar.json",
+      "bytes": 6101,
+      "sha256": "17964b4aa7797becdf937b9bc5a33d47d6b0f9c8bb0b6b41deddaabf87de47c9"
+    },
+    {
+      "path": "source/drafts/batch-010/lawyer-settlement-wording.json",
+      "bytes": 6056,
+      "sha256": "cd1144053cc859683e05bf9c79875bbab6539e08ff17923b4e683e0e603dc42e"
+    },
+    {
+      "path": "source/drafts/batch-010/logistics-delivery-time.json",
+      "bytes": 6179,
+      "sha256": "0c189abb5f9f8f21b8ab55597bcb605c0147854e7b8d8b74e2cc23385cd64523"
+    },
+    {
+      "path": "source/drafts/batch-010/logistics-shipping-documents.json",
+      "bytes": 6103,
+      "sha256": "ef1a89989f2d29366ffd8773d0a6d8ae2b0fcc24fd20d40b59e4a2ee9b8c29e3"
+    },
+    {
+      "path": "source/drafts/batch-010/logistics-similar-products.json",
+      "bytes": 6230,
+      "sha256": "b3d2c3f23802ccbec5b6d3f29a72a3437515ce1bb6f348666406babc676bfc09"
+    },
+    {
+      "path": "source/drafts/batch-010/logistics-storage-capacity.json",
+      "bytes": 6185,
+      "sha256": "fd565bbcb71b0af7d08c79337c1b3a8768c4d638f0d50c98c5b42c609b53fcc2"
+    },
+    {
+      "path": "source/drafts/batch-010/manuscript.html",
+      "bytes": 621141,
+      "sha256": "a3f6443e56f42f09588f6a61130a1bfac3e61e718bdd6e6a7a3a7211249b9d13"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-color.json",
+      "bytes": 6175,
+      "sha256": "df9d3d75700d345b1cb3870b34e9d031176874922ca230711c9aaa5049181b51"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-flexing.json",
+      "bytes": 6216,
+      "sha256": "6184fe6fe4f5f5c8c3fe4694d690b4dc619f19c9767ff72bb5900af6a3b98435"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-lab-record.json",
+      "bytes": 6207,
+      "sha256": "629e62f45c3c52e78e359081a5c0e1ae581cb262ce8cb976e0f40a71d6fcac5f"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-scale.json",
+      "bytes": 6175,
+      "sha256": "c2d1ecc7bce295efc04a69c5fe883b26bf5fdb6d66cf05bdb89b4a27bdcf695c"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-scratch.json",
+      "bytes": 6195,
+      "sha256": "9d0308806fbd3702915164386d2aa00773c41ff0846913a1bd0ba03e8dcf2923"
+    },
+    {
+      "path": "source/drafts/batch-010/materials-research-transparency.json",
+      "bytes": 6275,
+      "sha256": "db1c21da5ff6484684b23667a94052da0ccc9322098c513552b2fc13c5c0fc56"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-adjustment.json",
+      "bytes": 6062,
+      "sha256": "96cddbb73c5285cde950791f51559ea7af6a3e931a87996ebcb70be0ed9563cd"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-cable-route.json",
+      "bytes": 6159,
+      "sha256": "fb1546a7c9acfcef400d01ee3b31db03c76c5b9a349f9ba8d24f6671c40f60d8"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-drawing.json",
+      "bytes": 6194,
+      "sha256": "2d526bbeb38b08a6480400d961989adc086086d9c5e2dc4f261a144d1d72c634"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-replacement.json",
+      "bytes": 6105,
+      "sha256": "ec34d1c60f18f93869ce8fd0d7a0fbfa0836792f47dbc542e3bb59ce6bdba9d5"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-transport.json",
+      "bytes": 6079,
+      "sha256": "2ef25d1f01ea5443e12c119335cc53a4ac77478cfce52f817fe07b17f26fc85d"
+    },
+    {
+      "path": "source/drafts/batch-010/mechanical-designer-vibration.json",
+      "bytes": 6073,
+      "sha256": "1c2c3d2e77e25c15a5c914e10eacc0e558b447436e4ec1835ba71dbb5368a50e"
+    },
+    {
+      "path": "source/drafts/batch-010/medical-clerk-account-question.json",
+      "bytes": 6140,
+      "sha256": "63d480b982b181e391e31870f9dc93eaaad2a5f910204beb0fd90cb86232aefd"
+    },
+    {
+      "path": "source/drafts/batch-010/medical-clerk-admission-guide.json",
+      "bytes": 6271,
+      "sha256": "19ffcb8810242d5953ffe611c6f6b85ddf70e8f8c469bc8927249dc6e67767c8"
+    },
+    {
+      "path": "source/drafts/batch-010/medical-clerk-document-receipt.json",
+      "bytes": 6218,
+      "sha256": "7726d06c9b0d62f4db9eaac4113185f64d26e15cd77e3bec5a1f1a1befdf5660"
+    },
+    {
+      "path": "source/drafts/batch-010/medical-clerk-reception-handover.json",
+      "bytes": 6169,
+      "sha256": "654baf033361f0e809f37f75e7302ff911b73a466fc5aae1f1fe29d16243df84"
+    },
+    {
+      "path": "source/drafts/batch-010/medical-clerk-waiting-information.json",
+      "bytes": 6122,
+      "sha256": "49cf9abf210bc80b1b8964d3eac541b10fb0e3e0c226bd4ee04769465cc96a26"
+    },
+    {
+      "path": "source/drafts/batch-010/municipal-officer-application-guide.json",
+      "bytes": 6532,
+      "sha256": "a9c28a4839417ec4b149a293d4852853b081acf1d8ebcce41e363d81bacc91ad"
+    },
+    {
+      "path": "source/drafts/batch-010/municipal-officer-counter-route.json",
+      "bytes": 6210,
+      "sha256": "d80995915705dbd4fb058328ecace6e35dba1e31f7e103692162b6405443ece3"
+    },
+    {
+      "path": "source/drafts/batch-010/municipal-officer-project-budget.json",
+      "bytes": 6256,
+      "sha256": "4a0aa520bdcf41154dbc710d033152cd91992ada473f46f92c873336609ed9a9"
+    },
+    {
+      "path": "source/drafts/batch-010/municipal-officer-public-meeting.json",
+      "bytes": 6370,
+      "sha256": "ff523c57eaddb9891972cb0888f1ae97b3deba9b3a813f67065b90719635afed"
+    },
+    {
+      "path": "source/drafts/batch-010/municipal-officer-statistics.json",
+      "bytes": 6276,
+      "sha256": "b635b224abb78e28dfb95ff30382b02042dbf549c0c33f82dfe0cda99b33416f"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-art-material.json",
+      "bytes": 6113,
+      "sha256": "1f4f5565957e087d78a289b1b6b124157c3399098e9f382397bf4047255febfa"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-ensemble.json",
+      "bytes": 6163,
+      "sha256": "4a26a436784c28f41d8e1f6fdefff32830301a8bfae6b03f56939ff3879cc946"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-length.json",
+      "bytes": 5990,
+      "sha256": "3d8b21430597615d745f6381ad7f0630e9ef8b39200159c32afae7ffaf92d061"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-question-note.json",
+      "bytes": 6162,
+      "sha256": "fb5df3f80c7228a433024cec7ca648da2d3d63f0d8bd6583b8bfb7c6bcac9935"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-town-map.json",
+      "bytes": 6121,
+      "sha256": "3406d5275b33e03506682e31fff15c2ff9ead00f9cb5d41aef29812ad0857c2b"
+    },
+    {
+      "path": "source/drafts/batch-010/primary-teacher-visit-questions.json",
+      "bytes": 6095,
+      "sha256": "0d18a91c60040a99b3060f871cf3d42861dcdb89b1a638bde2ddd505de33884c"
+    },
+    {
+      "path": "source/drafts/batch-010/README.md",
+      "bytes": 14620,
+      "sha256": "c4361d920470939a8c8cd5c6ef0f589f4e6ed835f22016fbe5f489af80512106"
+    },
+    {
+      "path": "source/drafts/batch-010/review/allocation.json",
+      "bytes": 518,
+      "sha256": "c36bac1ed246a354b69a55ca899eee67dd4d9cafe765a68facb6c6db068e1e90"
+    },
+    {
+      "path": "source/drafts/batch-010/review/answerChecks.md",
+      "bytes": 382714,
+      "sha256": "a37ee7bf18d5b9682f8f1ac49bb30b5bf04ab60b1f71613fe41305cd2437ee79"
+    },
+    {
+      "path": "source/drafts/batch-010/review/coverage.md",
+      "bytes": 16061,
+      "sha256": "2ed4911625577c4ba175f5a81959b9e61584f3394ce225337afd71ce76aa7e7b"
+    },
+    {
+      "path": "source/drafts/batch-010/review/displayChecks.md",
+      "bytes": 1166,
+      "sha256": "c9ab016f9e23ac022a2d34bd2e37099e922946f7690b15aff03872b9e1658412"
+    },
+    {
+      "path": "source/drafts/batch-010/review/imageAssets.md",
+      "bytes": 857,
+      "sha256": "8fd1292b9d6d655f25a3b1c57b181fb4029ea1785870179069ec5c3b8a768ab4"
+    },
+    {
+      "path": "source/drafts/batch-010/review/occupationChecks.json",
+      "bytes": 772881,
+      "sha256": "911e2f285721ca3a1d5febf8da3a7bc704c75ccf6b1270bc539da2805985feec"
+    },
+    {
+      "path": "source/drafts/batch-010/review/occupationChecks.md",
+      "bytes": 233302,
+      "sha256": "0ac9038191e98893224f5e36192ad100909e6e4575d78bc93188bcb3b255a0c9"
+    },
+    {
+      "path": "source/drafts/batch-010/review/sourceEvidence.md",
+      "bytes": 12138,
+      "sha256": "7b7509896b98cc569f326cce107d459d6035b9e35f414d111b1f6f471e993dca"
+    },
+    {
+      "path": "source/drafts/batch-010/review/validationChecks.json",
+      "bytes": 2197,
+      "sha256": "d04ea7788a3fa2c41fdafcc8d458d92d0fc6643a059dc661dc869e121f4f8616"
+    },
+    {
+      "path": "source/drafts/batch-010/REVIEW.md",
+      "bytes": 2855,
+      "sha256": "465c2bf42b6534137e41e13a354cfce7870ee6c4c63578fafa5da65c18312824"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-equipment-rotation.json",
+      "bytes": 6186,
+      "sha256": "848f982f481ebe3085d6eb9901f0f517d477366f6938021ac6f8776bb24ac258"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-explanation.json",
+      "bytes": 6215,
+      "sha256": "3cea4070d0882533d9f3ab31a4bed37363e4fc7dc54daf77850443555f713ad2"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-feedback.json",
+      "bytes": 6389,
+      "sha256": "6f7cdda55ec9fafa863d9bff1e933f4ad5ee27c4bcee8bb65bb16905a4c09019"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-pair-practice.json",
+      "bytes": 6358,
+      "sha256": "ca78ce39fd59e5616a31a89d199215c0643eed3e97d801647acbfe7235925cfc"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-personal-goal.json",
+      "bytes": 6220,
+      "sha256": "e799dd0a80fdaec5ec9f475cb5a910d0f8783f84f77e0a8b83f5ad276ea80025"
+    },
+    {
+      "path": "source/drafts/batch-010/sports-instructor-rhythm.json",
+      "bytes": 6363,
+      "sha256": "60b863c4df1ff072a03bb90d90ce08bc6bc4cfdbf2935f1461136bf397ac9cc5"
+    },
+    {
+      "path": "source/drafts/batch-010/tourism-booking-wait.json",
+      "bytes": 6177,
+      "sha256": "e97f4f469338f2cac7e25885bd0fbad2ce3745d1b3492e522d9afeb11d53eb1d"
+    },
+    {
+      "path": "source/drafts/batch-010/tourism-group-interests.json",
+      "bytes": 6264,
+      "sha256": "e642b3bd9483c75222ab2ac6cadfd69839adc222f18e2ab7c4ec076638e75580"
+    },
+    {
+      "path": "source/drafts/batch-010/tourism-local-guide.json",
+      "bytes": 6251,
+      "sha256": "f3b5e7b71e22244f481c098e1be56bacf88e453da6619bafa755a4d402caf1da"
+    },
+    {
+      "path": "source/drafts/batch-010/tourism-luggage-plan.json",
+      "bytes": 6261,
+      "sha256": "9a0872dda42efa78cd237cf516828f71d26d3291aee606868e2cd78406017399"
+    },
+    {
+      "path": "source/drafts/batch-011/airport-staff-gate-information.json",
+      "bytes": 8448,
+      "sha256": "fdc8a365e219ac32ac8e18cf1f76f623cfb12f6f12241fac448c72c7397abda8"
+    },
+    {
+      "path": "source/drafts/batch-011/apparel-sales-jacket-choice.json",
+      "bytes": 8642,
+      "sha256": "a84660d01b6201ccd87120c6c6c9c68665eb4fe07f86b6ab3010f3be4a83077d"
+    },
+    {
+      "path": "source/drafts/batch-011/biotechnology-research-comparison.json",
+      "bytes": 8223,
+      "sha256": "bc7ed9148dec49bd73e2b51347ee198bc6946e4dc77b44285fa34980b0e22825"
+    },
+    {
+      "path": "source/drafts/batch-011/bus-driver-passenger-guidance.json",
+      "bytes": 8413,
+      "sha256": "6c79f7b3c40cf5356052e7e9baa5b3130367f454edf7dd15033cad3da47c9ed9"
+    },
+    {
+      "path": "source/drafts/batch-011/civil-engineer-pedestrian-route.json",
+      "bytes": 8145,
+      "sha256": "8e282b64f475953bcc98d478a9e993243fa3c3a120895b0d4c0a8d691a5ae044"
+    },
+    {
+      "path": "source/drafts/batch-011/clinical-technologist-sample-record.json",
+      "bytes": 8330,
+      "sha256": "e698b44dd4c65de1154e89fa1647de973370ca074489110bea1cc0e5ded279f7"
+    },
+    {
+      "path": "source/drafts/batch-011/dental-hygienist-daily-care.json",
+      "bytes": 8245,
+      "sha256": "a8c840eada757a0abad6f11ea0953144895f1f536cd7ae5c0edd8d3f726fc9db"
+    },
+    {
+      "path": "source/drafts/batch-011/dietitian-lunch-routine.json",
+      "bytes": 8032,
+      "sha256": "2d54b7ec06d0947532728e513ea0db9b7192352f6361be49f408f42fc1690821"
+    },
+    {
+      "path": "source/drafts/batch-011/electrician-shop-installation.json",
+      "bytes": 8377,
+      "sha256": "289d105498ffc801f43da2af5e2349f6e414db82e2e8919ff091472510cc65a9"
+    },
+    {
+      "path": "source/drafts/batch-011/fire-officer-prevention-inspection.json",
+      "bytes": 8266,
+      "sha256": "bdfe9678817bd8d1ce2175b957a734e12350a8a6e0220ddb8fd626a614faf647"
+    },
+    {
+      "path": "source/drafts/batch-011/food-developer-soup-texture.json",
+      "bytes": 8435,
+      "sha256": "6e27c61444b14486ca625244c0135dfe41ec40e32fc9220c6d46810c438d3e4c"
+    },
+    {
+      "path": "source/drafts/batch-011/hotel-front-stay-request.json",
+      "bytes": 8143,
+      "sha256": "85316312eb8fbaf0acd4bb74538a0f82574f1e35fc478ec0085a9a64202ee691"
+    },
+    {
+      "path": "source/drafts/batch-011/interpreter-meeting-preparation.json",
+      "bytes": 8234,
+      "sha256": "44fced15eae19e057ad478566a017afb5475288fadc38f47113f7f9bcd96b44c"
+    },
+    {
+      "path": "source/drafts/batch-011/manuscript.html",
+      "bytes": 208855,
+      "sha256": "359415ee0a7a664d67f64562bd47463edc1f8f414a64005fb379675a23fb9952"
+    },
+    {
+      "path": "source/drafts/batch-011/occupational-therapist-morning-task.json",
+      "bytes": 8390,
+      "sha256": "73a69704a49af97a5b8337eaaa61cdf60fd9abcc0e573aa05f98cf23d86c637e"
+    },
+    {
+      "path": "source/drafts/batch-011/physical-therapist-home-route.json",
+      "bytes": 8974,
+      "sha256": "a7aa670b8ee796604698d403ae3c158e4683e84cf911ab04319e909b48c81bf8"
+    },
+    {
+      "path": "source/drafts/batch-011/police-officer-school-route.json",
+      "bytes": 8355,
+      "sha256": "8ef4c5fd3a0ee71ffa5cd2c6bbd1957ce76b64b47000120455880723632387db"
+    },
+    {
+      "path": "source/drafts/batch-011/psychologist-consultation-words.json",
+      "bytes": 8452,
+      "sha256": "aee2b24f0ee1a8ddf7af3640ee9927421bd51b91bf7ce4098bd04d92ed9fa35f"
+    },
+    {
+      "path": "source/drafts/batch-011/radiographer-examination-guidance.json",
+      "bytes": 8258,
+      "sha256": "53fbb806df72490bd22ecba4c063d0406c35ce7104fd763324a52ec0cfc76309"
+    },
+    {
+      "path": "source/drafts/batch-011/README.md",
+      "bytes": 4894,
+      "sha256": "1e4fea4a5a13db395968946f2b80777d4749a20654cd1417a19be99fd1cf751d"
+    },
+    {
+      "path": "source/drafts/batch-011/review/answerChecks.md",
+      "bytes": 133845,
+      "sha256": "b89d021cf3718bc3a3c1bddf972bdc1c7a4e1aa7174007add80c5fa5c189ddc4"
+    },
+    {
+      "path": "source/drafts/batch-011/review/coverage.md",
+      "bytes": 2656,
+      "sha256": "449de98309b3768c6a7f073fd796f4108d9df5b0b19b4431d94c49c5304b54ed"
+    },
+    {
+      "path": "source/drafts/batch-011/review/displayChecks.md",
+      "bytes": 2034,
+      "sha256": "99c5c5f01f96d45c0dcb66b303b02f5c3ec0afb703551af220ae13b07e52d96a"
+    },
+    {
+      "path": "source/drafts/batch-011/review/imageAssets.md",
+      "bytes": 1071,
+      "sha256": "b0575b133e81749020772295a05364f9e023cd1d4728130efbe6b316e5beccc4"
+    },
+    {
+      "path": "source/drafts/batch-011/review/occupationChecks.json",
+      "bytes": 238074,
+      "sha256": "e0aba276450219878442081c99a5b46eaa23ab1e032814730729d57d4d66a5cc"
+    },
+    {
+      "path": "source/drafts/batch-011/review/occupationChecks.md",
+      "bytes": 73922,
+      "sha256": "14c95e1af4b166d2c90ee2401d4ad7cb1a9461085719e34d65126ce532307026"
+    },
+    {
+      "path": "source/drafts/batch-011/review/sourceEvidence.md",
+      "bytes": 9764,
+      "sha256": "d0c061d4c02f17c785cf29daf7b0fcf253e8a26676c68e12c437e724eedfb377"
+    },
+    {
+      "path": "source/drafts/batch-011/review/validationChecks.json",
+      "bytes": 1962,
+      "sha256": "427464bd712c5e773f60456c93a281c0c7a3e1ecf1e40307974347cfd4d47d03"
+    },
+    {
+      "path": "source/drafts/batch-011/REVIEW.md",
+      "bytes": 2342,
+      "sha256": "9b5cbfcab62286fca6cc0fcb0f288e90d6874b0db10a94190e6ffda95d4b8184"
+    },
+    {
+      "path": "source/drafts/batch-011/social-worker-discharge-life.json",
+      "bytes": 8510,
+      "sha256": "1d4d7468e6ebfd01ca06f7364ac4e07c90059239fcf88b8a19246e0572f3cc4f"
+    },
+    {
+      "path": "source/drafts/batch-011/surveyor-observation-points.json",
+      "bytes": 8450,
+      "sha256": "06d86bb1d5edf418c912a076a055c123c0c5d1dba7891946c041ee588134bd17"
+    },
+    {
+      "path": "source/drafts/batch-011/train-driver-duty-record.json",
+      "bytes": 8342,
+      "sha256": "e1bd12162b797e60e78f27b12447777994416ee5dd1ee47ae0b6a7b1ec8be8e5"
+    },
+    {
+      "path": "source/drafts/batch-011/translator-guide-meaning.json",
+      "bytes": 8380,
+      "sha256": "3f84b58d1149e38dea6ae139f23aacbfdaf6cf578f1e0c900750419983cb2b99"
+    },
+    {
+      "path": "source/drafts/batch-011/veterinarian-pet-history.json",
+      "bytes": 8364,
+      "sha256": "60a08e84e14ea39a15f44f63bca8fc16c609ecad6621fb79d32a433d0a5ba16a"
+    },
+    {
+      "path": "source/drafts/batch-011/veterinary-nurse-hospital-care.json",
+      "bytes": 8324,
+      "sha256": "957a9d90a8dabe56d3e9ff7b9085425d7d93a596ea8f59a1b83cccbe3effb758"
+    },
+    {
+      "path": "source/drafts/batch-012/bookstore-find-edition.json",
+      "bytes": 7603,
+      "sha256": "44b30ff5b24895592613868c26226ff04b9ca45ca1c0986ca5c95388e2969d65"
+    },
+    {
+      "path": "source/drafts/batch-012/cafe-order-handover.json",
+      "bytes": 7625,
+      "sha256": "5447e4938d2a73f0ff49cee319c5777eeb9f97bc163f797f4b89f25f270ea982"
+    },
+    {
+      "path": "source/drafts/batch-012/convenience-store-local-demand.json",
+      "bytes": 7974,
+      "sha256": "6de5f865c77ee356549d6ea23b1b0b409a0a97f6d9007b01d077ce27d92d4490"
+    },
+    {
+      "path": "source/drafts/batch-012/manuscript.html",
+      "bytes": 43215,
+      "sha256": "8e5a94c658bdd3f9d878268c93026cfbfd2187e0d4ad5a58c2856ad3cd24ad61"
+    },
+    {
+      "path": "source/drafts/batch-012/README.md",
+      "bytes": 1603,
+      "sha256": "1adb98be4e963a1dc273f565933bbf4c7b136283b9043fe592d4d160f6b8200e"
+    },
+    {
+      "path": "source/drafts/batch-012/review/answerChecks.md",
+      "bytes": 25838,
+      "sha256": "ed0231b518825a58586de36d603f2447e4338323b089f4a0db7fba5a9d45a88c"
+    },
+    {
+      "path": "source/drafts/batch-012/review/coverage.md",
+      "bytes": 957,
+      "sha256": "7a1a9b86feb71bb0004d4c2993ab0b7fe4e119565ff6f759ab5b3a1dcde34997"
+    },
+    {
+      "path": "source/drafts/batch-012/review/imageAssets.md",
+      "bytes": 606,
+      "sha256": "2a32242e1962b97e239475f29866d1a7eaa5df66d8ac05f6354ae3ce40299eed"
+    },
+    {
+      "path": "source/drafts/batch-012/review/occupationChecks.json",
+      "bytes": 44154,
+      "sha256": "f9c6ddd80798f4dfa6dbed708989f9c2f55e040227489111a10bd5784bb7d7b5"
+    },
+    {
+      "path": "source/drafts/batch-012/review/occupationChecks.md",
+      "bytes": 12964,
+      "sha256": "998e1cc297d1d5951b79a29a584866a7fbff95d81627c3ab579fb090f0a34a74"
+    },
+    {
+      "path": "source/drafts/batch-012/review/sourceEvidence.md",
+      "bytes": 2506,
+      "sha256": "1b71e1bcf004f788fec27c6d605a57c13be1562a9807270b091bf4433406cba7"
+    },
+    {
+      "path": "source/drafts/batch-012/review/validationChecks.json",
+      "bytes": 293,
+      "sha256": "5d587a3fd0f35ae68b67f52aa9b555881a4b04735164a384381fbb9181e30449"
+    },
+    {
+      "path": "source/drafts/batch-012/REVIEW.md",
+      "bytes": 1286,
+      "sha256": "558327ffad8c716f2ea4469dc33028ef8d0f23dbbc2dc96e4c9511ace3cde988"
+    },
+    {
+      "path": "source/drafts/batch-012/supermarket-cashier-support.json",
+      "bytes": 8052,
+      "sha256": "6ab18f675d2dd2a2ecc77366df168ccddef7db2b0194ad1b73fc4513ec0814d9"
+    },
+    {
+      "path": "source/drafts/batch-012/supermarket-shelf-guide.json",
+      "bytes": 8359,
+      "sha256": "44e5a30b244f02bb404912485b384158bbf325d8ed24a614ad803b6bac4937eb"
+    },
+    {
+      "path": "source/drafts/batch-013/aquaculture-tank-observation.json",
+      "bytes": 7382,
+      "sha256": "9e3f804f4cd1af9268ddd1baed2cb018187b40daf349af868724b808fff17434"
+    },
+    {
+      "path": "source/drafts/batch-013/coastal-fisher-catch-record.json",
+      "bytes": 7525,
+      "sha256": "239e048ccb81519c2b26f15bab294ee94d0b58b5e53e71e21c34e760945b3c52"
+    },
+    {
+      "path": "source/drafts/batch-013/environmental-analyst-water-samples.json",
+      "bytes": 7730,
+      "sha256": "32d7ec07aec5a7e28d288b88c26ade66f7782a5a58a311dd5bc97a383ba5feb2"
+    },
+    {
+      "path": "source/drafts/batch-013/forest-technician-plan.json",
+      "bytes": 7564,
+      "sha256": "364330ee5c46e2a2fb6c5110b2f847560547f20bca9f1d7a19f04fe694924b82"
+    },
+    {
+      "path": "source/drafts/batch-013/forestry-young-trees.json",
+      "bytes": 7604,
+      "sha256": "9a1091b3bd4865fee8b8e3eb54e463ee0fb7ff054c27e0e9aae6a6e78c259d76"
+    },
+    {
+      "path": "source/drafts/batch-013/manuscript.html",
+      "bytes": 41383,
+      "sha256": "bb974327be7fde11cfb8e70d2ee3f5e18d589ae8a811d50140265054a1192715"
+    },
+    {
+      "path": "source/drafts/batch-013/README.md",
+      "bytes": 1635,
+      "sha256": "2dd2d641c3f533b3abb1abb0b0810e3175f165c28896661fb13627a7dac10c6e"
+    },
+    {
+      "path": "source/drafts/batch-013/review/answerChecks.md",
+      "bytes": 24896,
+      "sha256": "f674d54de9020304a44c98b1d5b6f48737d69c7c3ec3abb9fc353898d0813d8d"
+    },
+    {
+      "path": "source/drafts/batch-013/review/coverage.md",
+      "bytes": 909,
+      "sha256": "06810161955452918de81174a02b621ed4a26dd99dd93aa14867d4f47c74394f"
+    },
+    {
+      "path": "source/drafts/batch-013/review/imageAssets.md",
+      "bytes": 397,
+      "sha256": "17659aca6ad83eaaa32b6d04b0ea86b27073c283638ca55cbbce9250bbc3618c"
+    },
+    {
+      "path": "source/drafts/batch-013/review/occupationChecks.json",
+      "bytes": 43554,
+      "sha256": "76ff0aee3a2521153a42734442e3895ddbd838cb42088e6653d6fce5ebfaa4d7"
+    },
+    {
+      "path": "source/drafts/batch-013/review/occupationChecks.md",
+      "bytes": 13141,
+      "sha256": "e7fa47d99f32fe31411c733e71777430c576bf498c3d13edbd873194a465758b"
+    },
+    {
+      "path": "source/drafts/batch-013/review/sourceEvidence.md",
+      "bytes": 2633,
+      "sha256": "72f5db77d04449c35aed13940bc8cb411bdc384e48cd68e1f6dc7ee8e778465f"
+    },
+    {
+      "path": "source/drafts/batch-013/review/validationChecks.json",
+      "bytes": 293,
+      "sha256": "5d587a3fd0f35ae68b67f52aa9b555881a4b04735164a384381fbb9181e30449"
+    },
+    {
+      "path": "source/drafts/batch-013/REVIEW.md",
+      "bytes": 1292,
+      "sha256": "edfd0082ef9d033de6431fbc34b9dae9462be306096c9ea3f4a4af1a7f59daf7"
+    },
+    {
+      "path": "source/drafts/batch-014/manuscript.html",
+      "bytes": 42450,
+      "sha256": "1426ec14258613a22ab36813e61585c44c3bf7630ba3884f4b27addebcd2d0da"
+    },
+    {
+      "path": "source/drafts/batch-014/network-engineer-office-connection.json",
+      "bytes": 8053,
+      "sha256": "ef33f05952f5f62120bb52534321e1d25742534a447c6df06d3044791fb85183"
+    },
+    {
+      "path": "source/drafts/batch-014/README.md",
+      "bytes": 1728,
+      "sha256": "cc6d1fcea661fc33135ac7077efaa101d7991143c1ef79da616ee4da58864c0d"
+    },
+    {
+      "path": "source/drafts/batch-014/review/answerChecks.md",
+      "bytes": 24803,
+      "sha256": "c87d2ecd0c271f02ff05b0314fff403d747b1efd10435d02673d62821f07b25f"
+    },
+    {
+      "path": "source/drafts/batch-014/review/coverage.md",
+      "bytes": 1013,
+      "sha256": "1fd714c72503e439600528cdd6b3ebc247225c19ef77461fed340fba24287562"
+    },
+    {
+      "path": "source/drafts/batch-014/review/imageAssets.md",
+      "bytes": 875,
+      "sha256": "32ebfda631cd66d50c9ca932c8f9684387af5786ebddeef2a8c14bdfe480b217"
+    },
+    {
+      "path": "source/drafts/batch-014/review/occupationChecks.json",
+      "bytes": 43721,
+      "sha256": "e1903a2b95b36f0e597a904456e0e238bfd8a81fa0e8aa04fa63183de8bea05e"
+    },
+    {
+      "path": "source/drafts/batch-014/review/occupationChecks.md",
+      "bytes": 13447,
+      "sha256": "097dc1af46a4da496fc0c81e86b5d84566aa0b94aafc2ccef906146865a879e5"
+    },
+    {
+      "path": "source/drafts/batch-014/review/sourceEvidence.md",
+      "bytes": 2949,
+      "sha256": "fb507d6c8701e2d6752c1bcf4b31d6641ee92034de4d304f0f49d521698afb52"
+    },
+    {
+      "path": "source/drafts/batch-014/review/validationChecks.json",
+      "bytes": 293,
+      "sha256": "5d587a3fd0f35ae68b67f52aa9b555881a4b04735164a384381fbb9181e30449"
+    },
+    {
+      "path": "source/drafts/batch-014/REVIEW.md",
+      "bytes": 1288,
+      "sha256": "960ab9ca2e3c86302ae7066835a47894feddcb2b38cee614262bc7aa23deb585"
+    },
+    {
+      "path": "source/drafts/batch-014/security-engineer-alert-triage.json",
+      "bytes": 7561,
+      "sha256": "d3b795790226e824b203c76bd5ded3a782d2e6c3d23df409fda3ffc3be599953"
+    },
+    {
+      "path": "source/drafts/batch-014/solar-maintenance-generation.json",
+      "bytes": 7638,
+      "sha256": "e7e4dfcb2814c8783ff7ebf2db4aa77b3a4b512366e4b7e1b9dccfeb702b1b74"
+    },
+    {
+      "path": "source/drafts/batch-014/system-operations-service-monitoring.json",
+      "bytes": 7505,
+      "sha256": "d41dd3e674f61f87199fb5dd3b152f2ec663221aa9411e82137229e5f52cda3d"
+    },
+    {
+      "path": "source/drafts/batch-014/wind-maintenance-inspection.json",
+      "bytes": 7847,
+      "sha256": "b844f712f5a5a57e14b31336a71f02e48a147bc2bee88503bd67195e340986f6"
+    },
+    {
+      "path": "source/drafts/batch-015/building-cleaner-floor-plan.json",
+      "bytes": 7715,
+      "sha256": "8ba792cc5b6e5057e26322fdaa7322c1c301103e5932acbf0edd217a897a390d"
+    },
+    {
+      "path": "source/drafts/batch-015/manuscript.html",
+      "bytes": 41560,
+      "sha256": "7e94d1a0e7d49c75695db77d36a97fc23aaf78996d5a0c1a34a071f65dbf95e8"
+    },
+    {
+      "path": "source/drafts/batch-015/parcel-driver-delivery-record.json",
+      "bytes": 7544,
+      "sha256": "aae52bd6a68abc5b07d59f54139b3c8191ba3f90e5d90b689435cbf0a421041d"
+    },
+    {
+      "path": "source/drafts/batch-015/README.md",
+      "bytes": 1617,
+      "sha256": "d46e49c86c581f4903198dc40149946622ffb21502ace861dcffd1d18927420f"
+    },
+    {
+      "path": "source/drafts/batch-015/review/answerChecks.md",
+      "bytes": 24677,
+      "sha256": "b9ae82c72a7ca68547c9342c696b2a5e67b86f8d5ac2b0fc19706b24951d532c"
+    },
+    {
+      "path": "source/drafts/batch-015/review/coverage.md",
+      "bytes": 922,
+      "sha256": "f531bed2a74a1e59004228c0dd03b43125cdaee5fb92d7770a5bc12083454990"
+    },
+    {
+      "path": "source/drafts/batch-015/review/imageAssets.md",
+      "bytes": 614,
+      "sha256": "fd4f23a4ef000c4fd7e3f261cf1f65fff36a4064984917457771a8ed9ade619a"
+    },
+    {
+      "path": "source/drafts/batch-015/review/occupationChecks.json",
+      "bytes": 43249,
+      "sha256": "892770476aeacb333f8038a7fbbd0b912074b29eca142afa26015e5eaf130fba"
+    },
+    {
+      "path": "source/drafts/batch-015/review/occupationChecks.md",
+      "bytes": 13096,
+      "sha256": "5c02caa1e4b3b9205d86be6cb0cf5d0bfddf16a3ab488885572f101be4b4f429"
+    },
+    {
+      "path": "source/drafts/batch-015/review/sourceEvidence.md",
+      "bytes": 2632,
+      "sha256": "ac7de9d85b122f30d5b26883c0899e3d2ddd67d4c5d38a42d11a815872211e8d"
+    },
+    {
+      "path": "source/drafts/batch-015/review/validationChecks.json",
+      "bytes": 293,
+      "sha256": "5d587a3fd0f35ae68b67f52aa9b555881a4b04735164a384381fbb9181e30449"
+    },
+    {
+      "path": "source/drafts/batch-015/REVIEW.md",
+      "bytes": 1289,
+      "sha256": "6a98cf9c942fe471839a3aeb2f842e21e97860fa3a177901be55164e7e757463"
+    },
+    {
+      "path": "source/drafts/batch-015/taxi-driver-destination.json",
+      "bytes": 7511,
+      "sha256": "3607d1202e48fe14fdf70a765c3ea1469fcfe6ccb67b34129f5a37823ab9c7c3"
+    },
+    {
+      "path": "source/drafts/batch-015/truck-driver-delivery-check.json",
+      "bytes": 7524,
+      "sha256": "334544276490b7cb95ae34be55581e00845fc7ef146d1f2e214ad93c73d9534f"
+    },
+    {
+      "path": "source/drafts/batch-015/waste-collector-route-record.json",
+      "bytes": 7609,
+      "sha256": "1a2b11cc8fead540f2d9054bda15cc4c2c3cf277dee320fec10d60ea9585d398"
+    },
+    {
+      "path": "source/public/assets/brand/miraiSceneFavicon.png",
+      "bytes": 14987,
+      "sha256": "7f5e4090ffff7d46ab86286f11d25bc97f65641d7836703153de9d046afbd09d"
+    },
+    {
+      "path": "source/public/assets/brand/miraiSceneLogo.svg",
+      "bytes": 11582,
+      "sha256": "db7c919497662ba8119885b9ce021e41529f6c786db3ac1f5e55c40f271a9085"
+    },
+    {
+      "path": "source/public/assets/brand/miraiSceneLogo.webp",
+      "bytes": 128876,
+      "sha256": "3ccade1c63a6dae1fcfa82670e505586295b61dd2f2d4f0c604498750bb1272e"
+    },
+    {
+      "path": "source/public/assets/brand/miraiSceneWordmark.svg",
+      "bytes": 7574,
+      "sha256": "e5c3f4bd1c881efbf4a3a56c512e9f906956e28145c69819e692f289ce32181e"
+    },
+    {
+      "path": "source/public/assets/brand/shinronaviLogo.png",
+      "bytes": 23020,
+      "sha256": "129eff6704214f567ac8c67d43bccd27065973c6908c3c1efa676814b7c8ec4a"
+    },
+    {
+      "path": "source/public/assets/cleaningSharedCorridor.svg",
+      "bytes": 1238,
+      "sha256": "949e03097b0db7a1fe8e4da2bb587adf58556a3862b924051a46f97281605c1a"
+    },
+    {
+      "path": "source/public/assets/cookieBakingVariation.webp",
+      "bytes": 199878,
+      "sha256": "b7bb95db3598a4d9fd561d9430ba50e3bd05c0e2770408e46d9990afb33b28fb"
+    },
+    {
+      "path": "source/public/assets/designWorkspace.webp",
+      "bytes": 135014,
+      "sha256": "dce5c00611142ffa3c5e188a3cce96de287b9e8d60ab1e508fee7a7a029abba0"
+    },
+    {
+      "path": "source/public/assets/entryStorageDoor.svg",
+      "bytes": 1453,
+      "sha256": "017e7fecd1433d24d92b0a37e200de381876551da5146499851cec5402f05cc5"
+    },
+    {
+      "path": "source/public/assets/gameRestartDistance.svg",
+      "bytes": 1298,
+      "sha256": "bc78a3436bbf340415d1bf86e999a8192ecc5bf9b2b5c7078a26ce426b3dc661"
+    },
+    {
+      "path": "source/public/assets/garmentSeamPattern.webp",
+      "bytes": 255550,
+      "sha256": "55729bac7f03ec76db1a8f925c4d3c6de46c42e6c0d75d0a131dfe00db9ab760"
+    },
+    {
+      "path": "source/public/assets/hero/arrow.svg",
+      "bytes": 318,
+      "sha256": "f9ca6aaed0426cbc9c0d5502d4faf1aae1ca41de615f1dcff0f2e54b871520b8"
+    },
+    {
+      "path": "source/public/assets/hero/backgroundPc.webp",
+      "bytes": 12190,
+      "sha256": "ae9990e4007414f582699d63b1ddfa06cc265f892c9274ff161a550eac6cd097"
+    },
+    {
+      "path": "source/public/assets/hero/backgroundSp.webp",
+      "bytes": 11260,
+      "sha256": "def7522a86914ccc4aa9dc5bc41d9affeb559aabf086c0c396aa74d30ea030f3"
+    },
+    {
+      "path": "source/public/assets/hero/button.svg",
+      "bytes": 611,
+      "sha256": "1f120e362a9c05afb6315b00692ee0d57e63dc7f3b5f6894335c4cd084549aa4"
+    },
+    {
+      "path": "source/public/assets/hero/check-background.svg",
+      "bytes": 321,
+      "sha256": "6d95466c269f219c9e430500ccc4c04ac9292e4221fb1d8bb170522c876523a5"
+    },
+    {
+      "path": "source/public/assets/hero/check.svg",
+      "bytes": 319,
+      "sha256": "5be3ef965dff7f6de1e1e129969925fd2beaa233efbb82226f2decd5d0118eb9"
+    },
+    {
+      "path": "source/public/assets/hero/circle.svg",
+      "bytes": 326,
+      "sha256": "6c74b2f4e5168452bb2a964cfe8327942c8911eed6d022164c2353e44c1886f2"
+    },
+    {
+      "path": "source/public/assets/hero/convey.webp",
+      "bytes": 59988,
+      "sha256": "7021b2bae268860d4bd01b0fce38252640b266daef353a1f81f5d11bf8084a31"
+    },
+    {
+      "path": "source/public/assets/hero/make.webp",
+      "bytes": 82354,
+      "sha256": "879107eb96c586e44a4ab81c8138b9af8f305601dd4f64cb84bd69c12336f3a5"
+    },
+    {
+      "path": "source/public/assets/hero/note.png",
+      "bytes": 6400,
+      "sha256": "75c37314415a81018d382c1be429b45e86afafd9750ac7608ed73a6d01a3273d"
+    },
+    {
+      "path": "source/public/assets/hero/support.webp",
+      "bytes": 79586,
+      "sha256": "a2752d5f869024ee9c4707e17185739124e54f585ba4d925f4604237dea2232c"
+    },
+    {
+      "path": "source/public/assets/interests/discover.svg",
+      "bytes": 23011,
+      "sha256": "9fb817a3ac5b6c3f3c1f6011983f821eba11c89b344242b651b4d4ecfbbcfc4c"
+    },
+    {
+      "path": "source/public/assets/interests/make.svg",
+      "bytes": 17588,
+      "sha256": "450a1286755312973a4063606cecbce58fbca8a00cad9a1f2bda2a9ec71cffef"
+    },
+    {
+      "path": "source/public/assets/interests/solve.svg",
+      "bytes": 19241,
+      "sha256": "0ac9722ddaa4ac6d80dd0507a3741036a99d8936e32e590c7f687caa6d230fb2"
+    },
+    {
+      "path": "source/public/assets/interests/support.svg",
+      "bytes": 12665,
+      "sha256": "1d74e86a45fb1cad514845fb523dad7c4954152cac25120f74d77946d74764ac"
+    },
+    {
+      "path": "source/public/assets/maintenanceCoverSpace.svg",
+      "bytes": 1307,
+      "sha256": "6d73a0f1f7cfc60c7c98f25dc7c5e5f9e155073355334b2fbb1763ae6d2a1060"
+    },
+    {
+      "path": "source/public/assets/materialResultSpread.svg",
+      "bytes": 1586,
+      "sha256": "da0bfcfb141f0eaa3b9a91a7e7a93894c8f4db03751f909070895bb63d49aa88"
+    },
+    {
+      "path": "source/public/assets/networkAccessGroups.svg",
+      "bytes": 1521,
+      "sha256": "14444daada726e5c3f1720e56672f2418d2c84fa90eba71796d55880446d96b9"
+    },
+    {
+      "path": "source/public/assets/peachCakeShape.webp",
+      "bytes": 99356,
+      "sha256": "42c091ba1fbee79b7d1dafb36783113a601a9bec07a2825e9340c6554dc6a2a5"
+    },
+    {
+      "path": "source/public/assets/posterA.webp",
+      "bytes": 150792,
+      "sha256": "917c38b8b9633cd602d02238a8faa3dc3f8a7a00195dd23fc5f6d20ff3f7d7d8"
+    },
+    {
+      "path": "source/public/assets/posterB.webp",
+      "bytes": 375918,
+      "sha256": "f8c299043732e52d6a51ee34a6e95a267a6b2ec4b0ffab6ab83bcdd22ba4d287"
+    },
+    {
+      "path": "source/public/assets/scenes/apparelJacketLength.webp",
+      "bytes": 36626,
+      "sha256": "6264509290def42465e769c89f64955ff854e3f3bff1d5578f2d83a2b8fcbab3"
+    },
+    {
+      "path": "source/public/assets/scenes/apronPocketCenter.svg",
+      "bytes": 899,
+      "sha256": "b8372160e9d6b6a9fb44af2f3d3bf62711007dcfea505bf57e86fb0da8f340b1"
+    },
+    {
+      "path": "source/public/assets/scenes/apronPocketSides.svg",
+      "bytes": 931,
+      "sha256": "8fe837860088d977544ea32d6e248506100f2c91c2b5e19a490e3edc7bdc239a"
+    },
+    {
+      "path": "source/public/assets/scenes/architectEntrance.webp",
+      "bytes": 215456,
+      "sha256": "690780ccb3d659f84092b1865b6ce53d4e0f88a1edae50d8ed892c95a1209904"
+    },
+    {
+      "path": "source/public/assets/scenes/beautyReference.webp",
+      "bytes": 85810,
+      "sha256": "e0e84aa2df7430b09095bf9a7fa2daba5b959813ef0ab900c26178ecfe4950bf"
+    },
+    {
+      "path": "source/public/assets/scenes/cartHandleConcepts.svg",
+      "bytes": 1653,
+      "sha256": "45c50d10bfd529eadd8e2b28effb6ffcad1e482294124bd405da2f6a0f820664"
+    },
+    {
+      "path": "source/public/assets/scenes/emptyResultsAllCourses.svg",
+      "bytes": 1222,
+      "sha256": "ded45887d7492378c1b6d9bc16ac41f1ef8bb7916ce1641b09058cca87b91fcd"
+    },
+    {
+      "path": "source/public/assets/scenes/emptyResultsConditions.svg",
+      "bytes": 1340,
+      "sha256": "7dda74a8c01d2d2e81fdc96e0cc9bc660059f266e9e88542ca38c7286dcbf1c3"
+    },
+    {
+      "path": "source/public/assets/scenes/exhibitionLocationMap.svg",
+      "bytes": 1476,
+      "sha256": "9b9763bbf5df3faabe84ab8ae0690f0c94166d9bc95898e390c194b7de07639b"
+    },
+    {
+      "path": "source/public/assets/scenes/exhibitionSuggestedRoute.svg",
+      "bytes": 1770,
+      "sha256": "83f1a78dcc39099e48443171b9a48e2cbd4327143312b096cb07b7a90c1dd014"
+    },
+    {
+      "path": "source/public/assets/scenes/fractionPaperStrips.svg",
+      "bytes": 1157,
+      "sha256": "9aae6465af1ae18257101b0c38186138a92dfd1f51e30917c4a3b159d33f7310"
+    },
+    {
+      "path": "source/public/assets/scenes/leafletFoldLayout.svg",
+      "bytes": 1208,
+      "sha256": "c48d520543ef863f87d8078ce7e84c3b0944b6d6086b1d1c2cfbecae6f82967a"
+    },
+    {
+      "path": "source/public/assets/scenes/logisticsBox.webp",
+      "bytes": 152858,
+      "sha256": "57f35265fcf16c497881e116cb95bdf15678b8f9a846cd81ba806bfbeb1e460b"
+    },
+    {
+      "path": "source/public/assets/scenes/materialsTestConditions.svg",
+      "bytes": 1342,
+      "sha256": "e94d45c78ffc6c697013773d700eafe81d0ba0a431f9d20948fe3d58db6db05b"
+    },
+    {
+      "path": "source/public/assets/scenes/mobileGuideAtmosphere.svg",
+      "bytes": 2564,
+      "sha256": "c1b2ff89da61229d4617323931b864b30049ec02eb56669d303654b026bdbe5e"
+    },
+    {
+      "path": "source/public/assets/scenes/mobileGuideDetails.svg",
+      "bytes": 2567,
+      "sha256": "e92311f4853e807f490a96f6ef198ecdce63c1d95adb8d1f78ea7120f8d83686"
+    },
+    {
+      "path": "source/public/assets/scenes/museumReplicaWashboard.webp",
+      "bytes": 103986,
+      "sha256": "63b78aa15cfbd03bee41c1f963b1206b21dc062225afa39a8892711536bfd69b"
+    },
+    {
+      "path": "source/public/assets/scenes/pastrySpread.webp",
+      "bytes": 206202,
+      "sha256": "29543c02ca9edb7c8004d356e7d3ce8f1bd6747b031f648c9f8a692623b381e5"
+    },
+    {
+      "path": "source/public/assets/scenes/physicalTherapyHomeRoute.svg",
+      "bytes": 1587,
+      "sha256": "d5cca6f82ca6aed18d4f9675d5e937afef61d81c28e30980e4c2f2163e24f793"
+    },
+    {
+      "path": "source/public/assets/scenes/shopCardIllustrationFocus.svg",
+      "bytes": 1256,
+      "sha256": "1331a5908f21528e1dcd995b65aeebae30f10f9b9a191e9550a992e592e9280c"
+    },
+    {
+      "path": "source/public/assets/scenes/shopCardNameFocus.svg",
+      "bytes": 1198,
+      "sha256": "fe35fe2e04a93a4b77e6ae61f18ace7d1134181a5517e4efcdd5992881612b4a"
+    },
+    {
+      "path": "source/public/assets/scenes/surveyorObservationPoints.svg",
+      "bytes": 1399,
+      "sha256": "727353ebfdc4346fc212e694ef9646340eacbfebdace033da2687cb22d426702"
+    },
+    {
+      "path": "source/public/assets/soupServingComparison.webp",
+      "bytes": 74106,
+      "sha256": "ca4d91ddb3bc9ba2760acf245ff85c9d986b3960b338c81b8ad1b810b96c4e0b"
+    },
+    {
+      "path": "source/public/assets/supermarketShelfLabels.svg",
+      "bytes": 1406,
+      "sha256": "734c34392703764d71d6ff8e71cbae9af5086bd25310f6c39ee5a6f8caa033e9"
+    },
+    {
+      "path": "source/public/assets/transitConnectionTime.svg",
+      "bytes": 1613,
+      "sha256": "a982bb7ec1b4526125e1206170543de1e26096f06b2976375809b3b09afd3736"
+    },
+    {
+      "path": "source/public/assets/videoCupContinuity.svg",
+      "bytes": 1572,
+      "sha256": "267f5f6b0927abd04c533623a33b7b0f1b9baad10513e542d908c853da625d1c"
+    },
+    {
+      "path": "source/public/assets/waitingTimeRecords.svg",
+      "bytes": 1796,
+      "sha256": "c1fab61033fab40d0a597e76c1c190cd0272c1bda5495e6eac1c7bb7572c2954"
+    },
+    {
+      "path": "source/public/assets/warehouseSimilarCases.svg",
+      "bytes": 1419,
+      "sha256": "3216f2d21e6a9cf7c7276187a4c21dc4ac4d6f9c444b8f88f96ce6785de9982b"
+    },
+    {
+      "path": "source/public/assets/windTurbineParts.svg",
+      "bytes": 1368,
+      "sha256": "6fc893e67961aa05560accd1147db848b927530332911768e05ee9f3cbd3437a"
+    },
+    {
+      "path": "source/public/favicon.svg",
+      "bytes": 161,
+      "sha256": "8417f121322dd373edc21dcb843a957bc700ab07bef649e5c21aa531023534d4"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/banner.css",
+      "bytes": 7106,
+      "sha256": "d50c9cc0506e33db13b76c833c211df764475d5a745e377388f9fa8ebd1a17fc"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/banner.tpl",
+      "bytes": 2221,
+      "sha256": "8331ddd0e905f69620f2f87666f991fa3a1a9c52ddfd763e81e445199abe47e1"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/contentDelivery.mjs",
+      "bytes": 5894,
+      "sha256": "88ac882ef59a133803779f19ec8c4adff43ebca94043d5c9682c602df43d836e"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/head.tpl",
+      "bytes": 467,
+      "sha256": "68930e70ae81e8d3ba84222c61d972de19cded4f16418356a520907bc6746512"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/index.tpl",
+      "bytes": 345,
+      "sha256": "155752c128733a4a0d7814dc63066667d7966da55663f550b04b2fed3d0e5075"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/install.mjs",
+      "bytes": 7370,
+      "sha256": "16521fa626e6e5ae295ad2999b88df41209f25a53a8b942ff754749941454c50"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/installContent.mjs",
+      "bytes": 452,
+      "sha256": "5c0b50ab45aaa31b55bb116d6e8936021d840fddf1ada05e4fd7290559f12efe"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/MiraiPageService.php",
+      "bytes": 1401,
+      "sha256": "1a4e298841a9b314bae7f8e7c936837c4c8f424d7f19dbe34586913b980bd88f"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/MiraisceneController.php",
+      "bytes": 2557,
+      "sha256": "29f4f85c5ccbb23b87febbc7b30a5c50001820545adb5907d33b62dcfbc2940a"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/rewrite.conf",
+      "bytes": 547,
+      "sha256": "0a7094a4f7ec7b227d59bca81367ded61882e15af4c5ae9a51443ee148bd73eb"
+    },
+    {
+      "path": "source/integrations/shinronavi/templates/sitemapUrls.php",
+      "bytes": 1007,
+      "sha256": "5cc37c22e2c54c80060c23f2c1a4814869a6109ff37e26d75ccfb60cafc93380"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/components/MiraiConnections.astro",
+      "bytes": 2567,
+      "sha256": "f7ea2c4cd84a581d91811443cd8da52793852adc2194e9a36d7a3e5a2e6d3ca5"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/articles.json",
+      "bytes": 267,
+      "sha256": "ab847369ba23f36883d32f5516f4472720cccefd4107a6dcedbc70c43809a0a8"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/industry.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/mirai-links.json",
+      "bytes": 19270,
+      "sha256": "9c75623378d5969e18d30815fd6bb1a2512c29e0f5572519e163d2c2da266530"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/university.json",
+      "bytes": 143825,
+      "sha256": "51d086eb413c9a66f6771f0ed1caba17f11d334ff3975298cefeed96ea4ab2bd"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/university_list.json",
+      "bytes": 23986,
+      "sha256": "7aaca0da1c80a845f0ae20e84ee7e2990a15ffb4de039f98452cc639a2cfad7d"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/vocational.json",
+      "bytes": 184005,
+      "sha256": "79a0ef3bbbd592333cd5cd29b1288c6633d79c5573dc3617e4e3ce13dc856a2e"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/data/vocational_list.json",
+      "bytes": 28152,
+      "sha256": "122eaebca35e2f0dc690222e32645efe6e8d50df8236326d352486628e168665"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/lib/paths.ts",
+      "bytes": 724,
+      "sha256": "d3c2599790ff9aff7175dc90b8a92bb3420415a20bfbd6f4781b9316520d6bb0"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/views/ForteacherArticle.astro",
+      "bytes": 9217,
+      "sha256": "aeb77a7b59892c1ae3c9985e23bed2e1e749a0da810599e01b227185fe5d3af0"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/views/Forteacher_uni_Articlelist.astro",
+      "bytes": 4912,
+      "sha256": "2c3d15fb606e4d9c2dfc5d576e15abdb6c829109fe4b0cab8004ca39c9780c0a"
+    },
+    {
+      "path": "source/integrations/inquiry/src/forteacher/views/Forteacher_voc_Articlelist.astro",
+      "bytes": 5927,
+      "sha256": "6e6c4274adea0b10aa89761ce14217e2c904161050eca7558fd42ed23f615651"
+    },
+    {
+      "path": "source/integrations/inquiry/src/pages/forteacher/uni_lesson_list.astro",
+      "bytes": 137,
+      "sha256": "ca3d007ba814a9e96bfc2578086738cc737a5f65b21c7c0852003126bbf87877"
+    },
+    {
+      "path": "source/integrations/inquiry/src/pages/forteacher/voc_lesson_list.astro",
+      "bytes": 137,
+      "sha256": "a9de56b5d3cb4af306742744822bc0d058386276366db68438c391cbe062e7ca"
+    },
+    {
+      "path": "source/integrations/inquiry/src/pages/forteacher/[slug].astro",
+      "bytes": 1302,
+      "sha256": "3402cd2505956149539de45c4ef60af6efdcea83dc0db4e38b89be492880a37b"
+    },
+    {
+      "path": "source/integrations/inquiry/src/pages/index.astro",
+      "bytes": 351,
+      "sha256": "669c338e83db1836cefb32382b8bd19c8ec7c13fb0005135911a497cb525a2f0"
+    },
+    {
+      "path": "source/AGENTS.md",
+      "bytes": 3827,
+      "sha256": "224d62b2b822a38695d4542658a7cfeeb7bdea44c1a70aec5beb0346cbf46a58"
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 15373,
+      "sha256": "b64569d6d7284ebaca2fb75e0f1d342c4f8856ef80e791e2c35366891889b12f"
+    },
+    {
+      "path": "source/PRODUCT.md",
+      "bytes": 7069,
+      "sha256": "3c660673b73178431d54e6343302dcd8a47b06b30cda7895ab4587e7ea8e4549"
+    },
+    {
+      "path": "source/ASSET-PROMPTS.md",
+      "bytes": 2642,
+      "sha256": "4b02155280b4558216a2275d7512c2d71bbf2cce31353b55f57d26cd2a38de0c"
+    },
+    {
+      "path": "source/CARD-THEMES.md",
+      "bytes": 2337,
+      "sha256": "5af1450daad3851ae577a5f9fc0f528d60a4bc0b1640f51b8a0a3cbf679d695b"
+    },
+    {
+      "path": "source/CONTENT-OPERATIONS.md",
+      "bytes": 7674,
+      "sha256": "42ae1008a85a26312902cbf60642ee5b1bb08adb844f3e2b0f4371de778f8d32"
+    },
+    {
+      "path": "source/CONTENT-REVIEW.md",
+      "bytes": 2630,
+      "sha256": "41454e5be3e268bdd653104815f6dec6f6728899f5e30ad25d2dec828d33eecf"
+    },
+    {
+      "path": "source/LEARNING-LINKS.md",
+      "bytes": 6856,
+      "sha256": "080f3dd3a9fc64ed396e8e30a95a78df0c60b9db269bd9ddf3510629a951ca9a"
+    },
+    {
+      "path": "source/REGION-ADS-PLAN.md",
+      "bytes": 2761,
+      "sha256": "fee3965924d4a63449b9f549c6cf1f9b9e81d6dd51a130c5650eeaf0df5e7789"
+    },
+    {
+      "path": "source/SCHOOL-ADS.md",
+      "bytes": 4513,
+      "sha256": "1b3a5a73731abec116b44505b6001c70ec3d2bb70c24788930018f8000a5994d"
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 1951,
+      "sha256": "5ea181f33d3e31d90af519bd0e0be4a0e5688b72d9becd381113d602d99d056a"
+    },
+    {
+      "path": "source/pnpm-lock.yaml",
+      "bytes": 108966,
+      "sha256": "c8149cc8c815a5072d94da4437c19260032d33c46fd047b5dde1aed7b43c7075"
+    },
+    {
+      "path": "source/astro.config.mjs",
+      "bytes": 581,
+      "sha256": "903ed2a123ce5235f2ebb363ba777aa3a6ba572e4ff221711bffbf6255239de8"
+    },
+    {
+      "path": "source/tsconfig.json",
+      "bytes": 167,
+      "sha256": "0fb103de5c301a21f5e5934c85a2f12223235c13660a59f67ff661fadcd6b316"
+    },
+    {
+      "path": "source/.env.example",
+      "bytes": 227,
+      "sha256": "39db1adc5a418d2f1be529be1ee7247df376ce2d46076064999770d57827ca03"
+    },
+    {
+      "path": "source/.gitignore",
+      "bytes": 158,
+      "sha256": "fc967803b46d924e9660c09afd57d31b7cb733222ddb25161780435c4dc93db6"
+    },
+    {
+      "path": "source/publish.ps1",
+      "bytes": 2789,
+      "sha256": "ae161a441ac9dfd441aa46b61fac545ba3414bf64c66233514a24f3f94bbd772"
+    },
+    {
+      "path": "source/integrations/shinronavi/README.md",
+      "bytes": 10917,
+      "sha256": "526fd15aabde05658c277c0e2163f0cf538231df77c9a2fe926621c9d06c4d8c"
+    },
+    {
+      "path": "source/integrations/inquiry/README.md",
+      "bytes": 1604,
+      "sha256": "9d5901b9a7c76174e6372535975a00056ecfb6a057c5101c64199e894e56aad3"
+    },
+    {
+      "path": "source/integrations/inquiry/INTEGRATION.md",
+      "bytes": 1917,
+      "sha256": "2473ae236f1b977713ca2c2b34a421c764c6c6dfc913348df7990c2cbb26782c"
+    },
+    {
+      "path": "source/integrations/inquiry/package.json",
+      "bytes": 288,
+      "sha256": "e619746c954f87dfcd55be38df79b4b2f2702cfd3d320d313cb7508c876b05a8"
+    },
+    {
+      "path": "source/integrations/inquiry/package-lock.json",
+      "bytes": 169362,
+      "sha256": "71a6aeb6b741050c1cab9764f57bd5d24be4e08b3a5e5ab7a2ac65a4fa44a041"
+    },
+    {
+      "path": "source/integrations/inquiry/astro.config.mjs",
+      "bytes": 122,
+      "sha256": "30a47326419698ffe6e21bd253471e2306cc56129f90c5b6303c7f2122ad974e"
+    },
+    {
+      "path": "source/integrations/inquiry/tsconfig.json",
+      "bytes": 109,
+      "sha256": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9"
+    },
+    {
+      "path": "source/outputs/operations/contentInventory.html",
+      "bytes": 136442,
+      "sha256": "21ef0f163cebd83a4cf4f9d84dddcd4f1f45ffcce9727ca130673c6611a0853f"
+    },
+    {
+      "path": "source/outputs/operations/contentInventory.json",
+      "bytes": 262042,
+      "sha256": "7056e9166be7c0c92cde25f8774748e8edc80a873db0f5a21f6614eade248f0e"
+    },
+    {
+      "path": "source/outputs/operations/sceneVisualAudit.html",
+      "bytes": 9201,
+      "sha256": "10a5e185990f1dd0e7e8b27f18c8cf58c4c406bfc7fa7224930395649f60decf"
+    },
+    {
+      "path": "source/outputs/operations/sceneVisualAudit.json",
+      "bytes": 540897,
+      "sha256": "2abb42928de320d0335226cba4cc8e671c67bb3c0b6fb5ee75eb9b95f0dfb32b"
+    },
+    {
+      "path": "source/outputs/operations/contentDisplayChecks.json",
+      "bytes": 755,
+      "sha256": "d17cfaaad99f3d0eaa5701da95f3084ff362e57da10e6ed102ae74c59691057b"
+    },
+    {
+      "path": "source/outputs/operations/imageDelivery.json",
+      "bytes": 9108,
+      "sha256": "91de2623effba72f5a0a889b2ddb30a3cab02c33a8bbd354cb3488539f5bab5d"
+    },
+    {
+      "path": "source/outputs/operations/imagePageChecks.json",
+      "bytes": 1538,
+      "sha256": "1b9dcc3c8b1a6a185ecbd3cbd92d4ff4c28648716f61a7ca9915e3b4bbac5d19"
+    },
+    {
+      "path": "source/outputs/operations/運用マニュアル.html",
+      "bytes": 24604,
+      "sha256": "5b67be1af24b827c7146283e67222a2bc633daf18ade89034f5fb0bac8aa50b7"
+    },
+    {
+      "path": "contentScope.json",
+      "bytes": 15055,
+      "sha256": "4ad1dcee10b624085d5ca4dd21d4a44e3759f309691ee3cb8ce6b2832060ad6b"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 4932,
+      "sha256": "eeb0ebd4c2d9b48950639abd5a7321e4284635627fbd237913c4758aa1fa52fe"
+    },
+    {
+      "path": "startHere.html",
+      "bytes": 120823,
+      "sha256": "0125506948245e95f0d15a7f62cbcabe14e8641e30bf15b5e6e3f9ca628e67e6"
+    },
+    {
+      "path": "contentManifest.json",
+      "bytes": 139916,
+      "sha256": "ad6bbeb53ed38a61db43d560a28b854cdeaddf1679373c20ec05023cf98cc8c6"
+    }
+  ],
+  "manifestExclusion": "このcontentManifest.json自身はfilesへ含まない。隣のmanifest.jsonがZIP内全ファイルを照合する。",
+  "zip": "miraiSceneContents344.zip",
+  "sha256": "23f5113ee217b5d580b863963205c6326639410eed38bdc02b9f2b6f3e905cd4",
+  "bytes": 5763986,
+  "fileCount": 763,
+  "archiveVerification": "全エントリーの件数とSHA-256を照合済み"
+}

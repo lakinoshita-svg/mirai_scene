@@ -1,0 +1,136 @@
+{
+  "slug": "beauty-style-reference",
+  "order": 229,
+  "name": "美容師",
+  "category": "美容",
+  "entryTitle": "写真のどこが、好きなのだろう。",
+  "description": "参考写真から本人の希望を読み解く。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "美容",
+    "接客・コミュニケーション"
+  ],
+  "learningIds": [
+    "beauty"
+  ],
+  "learning": "美容の学びでは技術に加え、髪の状態と希望に合った説明も大切です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "美容師",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+    "checkedAt": "2026-11-19",
+    "background": "美容師の仕事を参考にした架空の職場設定です。美容師として希望と仕上がりを確かめる。写真の完全な再現や次回も同じ希望とは断定しない。眼鏡の修理・疾病の判断とは区別する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "好きな部分を聞く",
+      "situation": "客が髪形の参考写真を持参しました。美容師として髪の状態を確認します。写真の人とは長さや髪質が異なります。",
+      "question": "写真の何を聞く？",
+      "contextExplanation": "写真全体をそのまま再現する約束ではなく、好みの要素を見つけます。",
+      "insight": "写真の中の「好き」を聞く",
+      "perspective": "同じ写真でも丸い形、顔まわり、軽やかな雰囲気のどれに注目したかは人によって違います。",
+      "reflectionResponse": "「写真を見せるとき、自分はどこが好きなのか考えてみたい。」",
+      "workConnection": "美容師のカウンセリングを扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "全体の形",
+          "explanation": "頭全体の輪郭を指し、どこに丸みがほしいかを聞きます。",
+          "benefit": "大きな方向を共有できます。",
+          "caution": "細部の希望も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "顔まわり",
+          "explanation": "前髪や頬にかかる部分を指してもらいます。",
+          "benefit": "気になる所を絞れます。",
+          "caution": "全体とのバランスも見ます。"
+        },
+        {
+          "id": "option-3",
+          "label": "雰囲気の言葉",
+          "explanation": "「軽い」と聞いたら、毛先の動きと見た目の量のどちらに近いか尋ねます。",
+          "benefit": "好みを話しやすいです。",
+          "caution": "抽象語の意味を合わせます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "実現する範囲",
+      "situation": "本人は軽い印象を気に入っています。髪の状態から、同じ形より別の作り方が合いそうです。",
+      "question": "説明の軸は？",
+      "contextExplanation": "できないと切り捨てず、残せる希望と必要な手入れを分けます。",
+      "insight": "好きな印象を残す方法を考える",
+      "perspective": "いまの長さで作れる軽さと、毎朝の手入れで作る軽さでは負担が違います。続けやすさまで本人と考えます。",
+      "reflectionResponse": "「軽く見せたい、という一つの希望にも何通りか道がある。」",
+      "workConnection": "美容師の施術内容の提案を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "似せられる要素",
+          "explanation": "いまの髪でも取り入れやすい輪郭や毛先の印象を示します。",
+          "benefit": "希望を保って相談できます。",
+          "caution": "似ない点も伝えます。"
+        },
+        {
+          "id": "option-2",
+          "label": "手入れの違い",
+          "explanation": "写真に近い仕上げを自宅でするなら何が必要かを説明します。",
+          "benefit": "生活に合うか考えられます。",
+          "caution": "手入れを負担に感じる人もいます。"
+        },
+        {
+          "id": "option-3",
+          "label": "段階的な形",
+          "explanation": "今できる形と、伸びてから相談できる形を分けて示します。",
+          "benefit": "長期の見通しを持てます。",
+          "caution": "次回の希望は変わり得ます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "合意を確かめる",
+      "situation": "方向が決まりました。施術の前に、写真と今回の提案の違いを本人と確認します。",
+      "question": "確認の形は？",
+      "contextExplanation": "うなずきだけで全て伝わったと判断せず、本人が疑問を出せる間を作ります。",
+      "insight": "切る前に違いを見つける",
+      "perspective": "仕上がりを言葉と鏡で示し、本人が想像した長さと合っているか、切る前に確かめます。",
+      "reflectionResponse": "「「分かりました」だけで終えずに、鏡で一度確かめたい。」",
+      "workConnection": "美容師の施術前の意思確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "要点を短くまとめる",
+          "explanation": "残す長さと目指す印象を一文ずつ伝えます。",
+          "benefit": "認識の違いを探せます。",
+          "caution": "一方的な説明で終えません。"
+        },
+        {
+          "id": "option-2",
+          "label": "気になる点を聞く",
+          "explanation": "今回の提案で迷っている点を、本人から聞く時間を取ります。",
+          "benefit": "不安を出しやすいです。",
+          "caution": "答えを急がせません。"
+        },
+        {
+          "id": "option-3",
+          "label": "鏡で位置を示す",
+          "explanation": "残る毛先の位置を鏡に映して示します。",
+          "benefit": "具体的に想像できます。",
+          "caution": "乾燥後などの変化も説明します。"
+        }
+      ]
+    }
+  ]
+}

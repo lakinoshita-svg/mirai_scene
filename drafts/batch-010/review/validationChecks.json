@@ -1,0 +1,49 @@
+{
+  "batchId": "batch-010",
+  "checkedAt": "2026-11-19",
+  "checks": [
+    {
+      "command": "npm run content:verify-review -- batch-010",
+      "result": "pass",
+      "scope": "99体験・297シーン・891案の確認記録と正本JSONが一致"
+    },
+    {
+      "command": "npm run content:export-drafts -- batch-010",
+      "result": "pass",
+      "scope": "原稿一覧HTML・職種確認表・回答確認表を生成。正本と確認記録からの再生成結果と一致"
+    },
+    {
+      "command": "node tmp/batch010Catalog.mjs",
+      "result": "pass",
+      "scope": "全300体験のslug・並び順・題名の重複なし。29カテゴリーは各9〜14体験。全300原稿を一時コピーで監査・Astroビルド。監査エラー0件、637ページ生成",
+      "auditLog": "tmp/allContentPreview-ZmDHyX/audit.log",
+      "buildLog": "tmp/allContentPreview-ZmDHyX/build.log"
+    },
+    {
+      "command": "node tmp/batch010HtmlChecks.mjs",
+      "result": "pass",
+      "scope": "batch-010の原稿とビルド対象99件が一致。生成HTMLに297問・891案の説明、良い点、懸念点を確認。内部リンク・画像等1683参照の欠落0件"
+    },
+    {
+      "command": "npm run content:inventory",
+      "result": "pass",
+      "scope": "全300体験・40職種・29カテゴリー。公開元19・下書き281・プレビュー設定111。確認記録・閲覧資料の不一致0件"
+    }
+  ],
+  "counts": {
+    "experiences": 300,
+    "occupations": 40,
+    "categories": 29,
+    "published": 19,
+    "drafts": 281,
+    "preview": 111,
+    "files": 300
+  },
+  "browserReview": "drafts/batch-010/review/displayChecks.md",
+  "limitations": [
+    "同じAIによる二巡の自己確認であり、独立レビュー・実務経験者の監修・高校生の試読・公開承認は未実施。",
+    "機械検証はデータ構造・参照・ページ生成を対象とし、実際の業務の正確さや広告配信を保証しない。",
+    "ブラウザでの目視と操作は今回の検証範囲に含まない。",
+    "通常の公開元・固定導入版・ZIP・GitHubプレビュー設定への反映は行っていない。"
+  ]
+}

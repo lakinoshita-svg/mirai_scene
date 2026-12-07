@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-inheritance-desk",
+  "order": 279,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "大変な時の相談を、担当へつなぐ。",
+  "description": "相続に関する銀行手続の入口を支える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の学びは、取引の仕組みと正確な事務処理につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "銀行窓口担当者の仕事を参考にした架空の職場設定です。銀行ごとの本人確認・受付手順に従う。相続の権利判断は担当窓口等へつなぎ、一律の必要書類・手数料・発行期日を断定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "相談を受け止める",
+      "situation": "銀行窓口で家族が亡くなったとの相談を受けます。銀行の相続受付手順と必要な確認を行い、法律判断は専門職へつなぎます。",
+      "question": "案内の入口は？",
+      "contextExplanation": "事情を聞く負担に配慮し、取引情報を権限確認前に開示しません。",
+      "insight": "相談したいことを繰り返さずに受け付ける",
+      "perspective": "個別情報を開示する前でも、相談の目的を聞き、専門担当が何を確認するかという流れは案内できます。",
+      "reflectionResponse": "「同じ事情を何度も話さずに済む受付なら少し落ち着けそう。」",
+      "workConnection": "銀行窓口担当者の相続相談の受付を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "今知りたいこと",
+          "explanation": "困っている点を聞きます。",
+          "benefit": "必要な案内から始められます。",
+          "caution": "必須の確認は別に行います。"
+        },
+        {
+          "id": "option-2",
+          "label": "担当窓口の説明",
+          "explanation": "相談先と役割を示します。",
+          "benefit": "次に話す相手が分かります。",
+          "caution": "全ての手続をその場で完了とはしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "受付の流れ",
+          "explanation": "確認から案内までを示します。",
+          "benefit": "見通しを持てます。",
+          "caution": "状況による違いも伝えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "担当へ引き継ぐ",
+      "situation": "銀行内の専門担当へつなぎます。必要書類は個別の事情と銀行の手順により確認します。",
+      "question": "引き継ぎの重点は？",
+      "contextExplanation": "相続人や分け方を窓口で独断認定せず、確認済みと未確認を分けます。",
+      "insight": "銀行側で確かめたことを引き継ぐ",
+      "perspective": "相談者から聞いた話と、正式に確認できた事項を分ければ、専門担当が引き継ぐ際に権利関係を決めつけずに済みます。",
+      "reflectionResponse": "「聞いたことに、確認できた印を勝手に付けないようにしたい。」",
+      "workConnection": "銀行窓口担当者の専門担当との連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "相談者の疑問",
+          "explanation": "相談者が何を知りたいかを、その人の言葉でまとめます。",
+          "benefit": "説明の重複を減らせます。",
+          "caution": "推測で意向を補いません。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認済み事項",
+          "explanation": "実施した確認を示します。",
+          "benefit": "手続を引き継げます。",
+          "caution": "再確認が必要な項目もあります。"
+        },
+        {
+          "id": "option-3",
+          "label": "連絡希望",
+          "explanation": "方法と都合を確認します。",
+          "benefit": "相談を続けやすいです。",
+          "caution": "情報を伝えてよい相手か確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の行動を明確に",
+      "situation": "専門担当の案内後、利用者が準備事項を整理したいと希望します。",
+      "question": "補助の形は？",
+      "contextExplanation": "正式な個別案内を基にし、税務・法律の判断を付け足しません。",
+      "insight": "次に何を用意するかを整える",
+      "perspective": "個別に案内された書類、銀行に聞けること、別の窓口で確認することを整理すると、一度に全部を判断する負担を減らせます。",
+      "reflectionResponse": "「家に戻ってから、一つずつ何を準備すればよいか分かるといい。」",
+      "workConnection": "銀行窓口担当者の手続準備の支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "準備物の確認表",
+          "explanation": "案内された項目を整理します。",
+          "benefit": "不足を確かめられます。",
+          "caution": "独自に書類を追加しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "問い合わせの区分",
+          "explanation": "銀行と他機関を分けます。",
+          "benefit": "確認先を選べます。",
+          "caution": "他機関の回答を保証しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "未確認の一覧",
+          "explanation": "分からない点を残します。",
+          "benefit": "次の相談に使えます。",
+          "caution": "不明のまま手続を進めません。"
+        }
+      ]
+    }
+  ]
+}

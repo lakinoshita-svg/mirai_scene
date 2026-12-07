@@ -9,7 +9,11 @@
   "cardTheme": "make",
   "color": "#f0e9ff",
   "ink": "#7144b8",
-  "interests": ["make", "solve", "support"],
+  "interests": [
+    "make",
+    "solve",
+    "support"
+  ],
   "estimatedMinutes": 3,
   "reviewStatus": "editorial-draft",
   "mission": "レストランの野菜スープを題材に、仕込み・盛り付け・引き継ぎの目安を考えます。",
@@ -19,9 +23,15 @@
     "goal": "誰が作っても、店で決めた一杯に近づける手順を共有する",
     "constraint": "料理長が決めた料理と分量を基に、営業前の試作で確かめる。衛生管理は店の手順に従う。"
   },
-  "studies": ["調理実習", "食材の扱い", "調理工程の管理"],
+  "studies": [
+    "調理実習",
+    "食材の扱い",
+    "調理工程の管理"
+  ],
   "learning": "野菜の切り方、一杯に盛る量、ほかの料理人への伝え方を考えました。調理の実習で、作る技術に加えて仕上がりを確かめ、複数人で共有する方法にも注目してみましょう。",
-  "learningIds": ["cooking"],
+  "learningIds": [
+    "cooking"
+  ],
   "reference": {
     "title": "西洋料理調理人（コック）",
     "publisher": "厚生労働省 job tag",
@@ -96,7 +106,11 @@
       "perspective": "レシピの総量と、お客さまへ届く一杯の中身をつなぎます。",
       "insight": "一杯ごとの中身を見る",
       "reflectionResponse": "同じ鍋から盛っても、一杯ずつの具の量は違う。その小さな差が気になったのかもしれません。料理を作り終えた後にも、盛り方や量の確かめ方を工夫する余地がありそうです。",
-      "workConnection": "job tagの盛り付け業務と、USDAの配分量・容量と重さの区別を参照。三案は教材内で比べる試作方法で、特定の盛り方の有効性や提供速度を実証したものではない。"
+      "workConnection": "job tagの盛り付け業務と、USDAの配分量・容量と重さの区別を参照。三案は教材内で比べる試作方法で、特定の盛り方の有効性や提供速度を実証したものではない。",
+      "image": {
+        "src": "assets/soupServingComparison.webp",
+        "alt": "左は具が多く、右は具が少ない、同じ器に盛ったスープのイメージ。汁の量だけでは具の量はそろいません。"
+      }
     },
     {
       "id": "scene-3",

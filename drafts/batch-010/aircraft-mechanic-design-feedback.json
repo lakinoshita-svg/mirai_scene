@@ -1,0 +1,136 @@
+{
+  "slug": "aircraft-mechanic-design-feedback",
+  "order": 290,
+  "name": "航空整備士",
+  "category": "航空",
+  "entryTitle": "現場の気づきを、次の使いやすさへ。",
+  "description": "整備で見つけた課題を技術部門へ伝える。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "航空整備",
+    "航空工学"
+  ],
+  "learningIds": [
+    "aviation"
+  ],
+  "learning": "航空整備では技術資料を読み、対象と手順を正確に確認する力を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "航空整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
+    "checkedAt": "2026-11-19",
+    "background": "航空整備士の仕事を参考にした架空の職場設定です。有効な技術資料・対象・適用範囲・作業権限を確認する。部品や工具の独自代用、未承認の手順変更、個人の運航可否判断は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "不便を具体化する",
+      "situation": "航空整備士です。所定手順の作業中、表示が確認しにくいという声が出ました。手順は省かず、改善提案を技術部門へ出します。",
+      "question": "何を記録する？",
+      "contextExplanation": "現場で独自に部品や手順を変更せず、具体的な条件を伝えます。",
+      "insight": "読み取りにくさを再確認できる形にする",
+      "perspective": "見えなかった情報、見る位置、周囲の条件をそろえると、技術部門が現場の指摘を確かめられます。",
+      "reflectionResponse": "「「見にくい」だけで終わらず、何が読めないかまで伝えたい。」",
+      "workConnection": "航空整備士の整備上の改善提案を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "見えにくい位置",
+          "explanation": "対象と姿勢を示します。",
+          "benefit": "課題を共有できます。",
+          "caution": "個人の身長だけで判断しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な確認内容",
+          "explanation": "どの情報が必要か整理します。",
+          "benefit": "改善の目的が明確になります。",
+          "caution": "既存の確認を省く理由にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "発生する条件",
+          "explanation": "照明や周囲の状態を記します。",
+          "benefit": "再現確認に使えます。",
+          "caution": "設備の安全条件も守ります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "提案を組み立てる",
+      "situation": "技術部門へ、問題と改善の方向を説明します。採否や設計変更は所定の評価・承認を経ます。",
+      "question": "提案の重点は？",
+      "contextExplanation": "案を唯一の解決策として押し付けず、必要な機能と課題を分けます。",
+      "insight": "解決案の前に必要な機能を伝える",
+      "perspective": "見やすくしたい対象と確認の目的を示すと、技術部門は表示、位置、資料との対応など複数の方法を検討できます。",
+      "reflectionResponse": "「こう変えて、と頼む前に、何が確認できればいいかを考えたい。」",
+      "workConnection": "航空整備士の技術部門との協議を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "表示の視認性",
+          "explanation": "見える条件を改善目標にします。",
+          "benefit": "確認のしやすさを考えられます。",
+          "caution": "表示の規格や耐久性も検討が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認時のアクセス",
+          "explanation": "見に行く手順を整理します。",
+          "benefit": "作業環境を検討できます。",
+          "caution": "安全な接近条件は維持します。"
+        },
+        {
+          "id": "option-3",
+          "label": "資料との対応",
+          "explanation": "実物と説明の関係を示します。",
+          "benefit": "情報の探しやすさを検討できます。",
+          "caution": "資料の正規手続きを守ります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "検討結果を現場へ返す",
+      "situation": "技術部門から検討状況が届きました。提案中と正式に使える内容を区別して共有します。",
+      "question": "何を明確にする？",
+      "contextExplanation": "改善提案の存在だけで、現場の手順が変わるわけではありません。",
+      "insight": "検討中の案と有効な手順を区別する",
+      "perspective": "改善案が検討されたこと、正式に承認されたこと、どの機体に適用できるかは、それぞれ別の情報です。",
+      "reflectionResponse": "「提案した人の「よさそう」と、正式に使える手順は区別したい。」",
+      "workConnection": "航空整備士の技術情報の共有を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "承認の状態",
+          "explanation": "正式に使える範囲を示します。",
+          "benefit": "誤用を避けやすいです。",
+          "caution": "有効な手順を確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "対象の範囲",
+          "explanation": "機体や部位を明示します。",
+          "benefit": "適用違いを探せます。",
+          "caution": "似た対象へ広げません。"
+        },
+        {
+          "id": "option-3",
+          "label": "未決の課題",
+          "explanation": "残る検討事項を分けます。",
+          "benefit": "今後の相談につながります。",
+          "caution": "未決の案を先に実施しません。"
+        }
+      ]
+    }
+  ]
+}

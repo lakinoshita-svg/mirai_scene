@@ -1,0 +1,136 @@
+{
+  "slug": "auto-mechanic-air-conditioning",
+  "order": 293,
+  "name": "自動車整備士",
+  "category": "自動車",
+  "entryTitle": "「冷えにくい」を、条件から確かめる。",
+  "description": "車内空調の相談を点検につなげる。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "自動車整備",
+    "自動車工学"
+  ],
+  "learningIds": [
+    "automotive"
+  ],
+  "learning": "整備技術と記録・説明は、車を使う人との信頼を支えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "自動車整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+    "checkedAt": "2026-11-19",
+    "background": "自動車整備士の仕事を参考にした架空の職場設定です。整備手順と顧客の承諾範囲を守る。危険な再現走行や基準値の推測を求めない。指定工場の完成検査などの最終判断は所定の体制で行う。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "感じた場面を聞く",
+      "situation": "整備工場で利用者が『エアコンが冷えにくい』と相談しています。自動車整備士として安全な点検を行う前に状況を聞きます。",
+      "question": "何を聞く？",
+      "contextExplanation": "感じ方と機器の状態を分け、冷媒などの作業は資格・設備・手順の条件を守ります。",
+      "insight": "冷えにくさが出る時を具体化する",
+      "perspective": "日差し、設定、以前との違いを聞くと、利用者の感覚を、その場の情報を保ったまま点検に渡せます。",
+      "reflectionResponse": "「同じエアコンでも、何時にどんな設定で使ったかを聞いてみたい。」",
+      "workConnection": "自動車整備士の不具合の相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "起きる時間帯",
+          "explanation": "気温や日差しの状況を聞きます。",
+          "benefit": "条件を整理できます。",
+          "caution": "天候だけを原因としません。"
+        },
+        {
+          "id": "option-2",
+          "label": "使っていた設定",
+          "explanation": "普段の操作を確認します。",
+          "benefit": "利用状況を把握できます。",
+          "caution": "操作ミスと決めつけません。"
+        },
+        {
+          "id": "option-3",
+          "label": "いつからの変化",
+          "explanation": "経過を聞きます。",
+          "benefit": "点検の手がかりになります。",
+          "caution": "記憶だけで故障時期を確定しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "点検結果を照合",
+      "situation": "車種に合う資料と設備で点検し、同じ設定で時間を置いて測った記録があります。測定時の環境と、利用者が冷えにくいと感じた環境を照らし合わせます。",
+      "question": "整理の軸は？",
+      "contextExplanation": "測定した条件を添え、数値だけで訴えを否定しません。",
+      "insight": "同じ条件で比べられる値を選ぶ",
+      "perspective": "工場で測った値が、利用者の困った環境と一致するとは限りません。比べた条件と未確認の場面を区別します。",
+      "reflectionResponse": "「工場で冷えたからといって、真昼の車内でも同じとは言えなさそう。」",
+      "workConnection": "自動車整備士の点検情報の分析を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "条件と測定値",
+          "explanation": "実施環境を結びます。",
+          "benefit": "結果の意味が分かります。",
+          "caution": "別の環境への一般化は避けます。"
+        },
+        {
+          "id": "option-2",
+          "label": "測った条件を比較する",
+          "explanation": "同じ設定での測定の変化を、測った時点や環境と組み合わせて見ます。",
+          "benefit": "変化の手がかりになります。",
+          "caution": "同じ条件で比べたか確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "未再現の場面",
+          "explanation": "試せていない条件を示します。",
+          "benefit": "追加確認を相談できます。",
+          "caution": "危険な再現方法は取りません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "結果を説明する",
+      "situation": "原因が確認できた部分と、追加確認が必要な部分を整理しました。修理は承諾を得て行います。",
+      "question": "伝える重点は？",
+      "contextExplanation": "未確認の性能回復を約束せず、確認した事実と作業を結びます。",
+      "insight": "確認できた状態に合う作業を説明する",
+      "perspective": "修理の提案は確認した原因に結び付け、他の部分は追加の確認として示すと、利用者が依頼範囲を決められます。",
+      "reflectionResponse": "「全部直ると聞くより、何を直せばどこを確かめられるか聞きたい。」",
+      "workConnection": "自動車整備士の整備結果の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認した状態",
+          "explanation": "点検の結果から説明します。",
+          "benefit": "根拠を理解できます。",
+          "caution": "専門語の言い換えが必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "対応する作業",
+          "explanation": "理由と内容を示します。",
+          "benefit": "依頼を検討できます。",
+          "caution": "費用や所要も確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "残る確認条件",
+          "explanation": "今後調べる範囲を示します。",
+          "benefit": "見通しを持てます。",
+          "caution": "不明を放置する説明にしません。"
+        }
+      ]
+    }
+  ]
+}

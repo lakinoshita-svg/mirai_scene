@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-address-update",
+  "order": 188,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "届出の一つ先まで、確認する。",
+  "description": "住所変更の受付で、対象の取引と案内をそろえる。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の事務では、本人の意思と正確な記録をつなぐことが重要です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "諸届の受付・本人情報確認・部署引継ぎを参照。架空銀行の規程に従い必要書類を一律に指定しない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "「全部、住所を変えたい」",
+      "situation": "あなたは銀行窓口担当者。本人確認を所定手順で行い、住所変更の相談を受けます。お客さまは複数の取引を利用しています。",
+      "question": "受付範囲をどう確かめる？",
+      "contextExplanation": "一つの届出ですべてのサービスへ反映されるとは限りません。対象の取引と担当を確認し、本人の意向に沿って案内します。規程にない省略や代理処理は行いません。",
+      "insight": "一つの希望を必要な手続へ分ける",
+      "reflectionResponse": "「全部」という言葉を、漏れない案内へ変える。その窓口の仕事が気になったのかもしれません。",
+      "perspective": "一つの希望を必要な手続へ分ける",
+      "workConnection": "住所変更届の対象確認。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "利用中の取引を確認する",
+          "explanation": "許可された範囲の記録と本人の話を照合します。",
+          "benefit": "対象を見落としにくい。",
+          "caution": "不要な取引情報を周囲へ聞こえる形で扱いません。"
+        },
+        {
+          "id": "option-2",
+          "label": "この窓口で受ける範囲を調べる",
+          "explanation": "所定の案内で担当部署の違いを確認します。",
+          "benefit": "別の手続が必要な部分を示せる。",
+          "caution": "担当外も完了すると約束しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "本人が気になる郵送物を聞く",
+          "explanation": "何が届くことを心配しているか尋ねます。",
+          "benefit": "優先して説明する内容が見える。",
+          "caution": "発送済みの物まで転送されると保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "書類の表記が違う",
+      "situation": "住所の表記に、申込内容と確認資料の違いがあります。銀行の手順に従って照合します。",
+      "question": "どう確認を進める？",
+      "contextExplanation": "同じ住所に見えても、担当者が勝手に省略や修正をすると記録の誤りにつながります。表記と本人の申告を確認し、判断に迷えば所定の担当へ相談します。",
+      "insight": "似た情報を同じと決めつけない",
+      "reflectionResponse": "細かな表記にも確認する理由がある。その正確さが気になったのかもしれません。",
+      "perspective": "似た情報を同じと決めつけない",
+      "workConnection": "届出資料の照合。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "異なる箇所を本人と確認する",
+          "explanation": "番地や建物名等の該当部分を示して尋ねます。",
+          "benefit": "思い違いの箇所を特定しやすい。",
+          "caution": "担当者が推測で書き直しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "所定の記載方法を確認する",
+          "explanation": "銀行の案内に沿って扱いを調べます。",
+          "benefit": "職員ごとの処理の違いを減らせる。",
+          "caution": "他の銀行も同じ扱いとは説明しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "判断が必要な点を担当へ照会する",
+          "explanation": "資料と不明点を整理して相談します。",
+          "benefit": "例外を独断で扱うことを避けられる。",
+          "caution": "確認中の進捗も本人へ伝えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "受付と完了の違い",
+      "situation": "必要な確認を終えました。一部の取引は別部署での処理となります。帰る前に状態を説明します。",
+      "question": "何を分けて案内する？",
+      "contextExplanation": "届出を受けた時点と記録に反映された時点は同じとは限りません。現在の状態、追加手続、問い合わせ先を伝えます。全部済んだと誤解する案内にしません。",
+      "insight": "進み具合を分かる形で渡す",
+      "reflectionResponse": "裏側の処理の違いを、利用者にも分かる言葉にする。その説明が気になったのかもしれません。",
+      "perspective": "進み具合を分かる形で渡す",
+      "workConnection": "手続状況と担当窓口の案内。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "取引ごとの状態を示す",
+          "explanation": "完了、受付済み、別途手続を分けて説明します。",
+          "benefit": "残っている作業が分かる。",
+          "caution": "未確定の完了日を約束しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人が行うことを整理する",
+          "explanation": "追加手続があれば所定の案内を渡します。",
+          "benefit": "次に何をするか見通せる。",
+          "caution": "不要な書類を推測で求めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認先と控えを案内する",
+          "explanation": "銀行所定の受付記録と相談窓口を説明します。",
+          "benefit": "後日状況を問い合わせやすい。",
+          "caution": "控えに不要な機密情報を載せません。"
+        }
+      ]
+    }
+  ]
+}

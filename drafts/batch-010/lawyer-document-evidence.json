@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-document-evidence",
+  "order": 297,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "一枚の資料で、何が分かる？",
+  "description": "資料が示すことと示さないことを分ける。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "弁護士の仕事を参考にした架空の職場設定です。架空の相談で事実・伝聞・推測を整理する。証拠や発言の誘導をせず、秘密を守る。具体的な法的結論・法定期限・勝敗は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "資料を読み分ける",
+      "situation": "弁護士として、利益相反の有無など相談を受けるための確認を済ませました。売買をめぐって相談者から契約書、メール、請求書が示されています。",
+      "question": "整理の入口は？",
+      "contextExplanation": "書かれている内容と、実際に行われたことを混同しません。",
+      "insight": "資料ごとに何を裏付けるか読む",
+      "perspective": "契約書の約束、メールで伝えたこと、請求書で求めた金額は別の情報です。請求書だけで支払いの完了までは確認できません。",
+      "reflectionResponse": "「一枚の請求書から、どこまで本当に言えるのか考えてみたい。」",
+      "workConnection": "弁護士の法律相談での資料整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "資料の種類で分ける",
+          "explanation": "作成目的ごとに整理します。",
+          "benefit": "示せる内容を考えられます。",
+          "caution": "種類だけで信用性は決まりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "出来事の順に並べる",
+          "explanation": "日時と資料を結びます。",
+          "benefit": "経過を追えます。",
+          "caution": "作成日と出来事の日を分けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認したい点で分ける",
+          "explanation": "争点と資料を対応させます。",
+          "benefit": "不足する根拠が見えます。",
+          "caution": "有利な資料だけを選びません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "一部が欠けている",
+      "situation": "メールの画面写真はありますが、前後のやり取りがありません。適法な方法で資料を確認します。",
+      "question": "次の確認の軸は？",
+      "contextExplanation": "画面写真だけでは、その一文が何に対する返事か分からないことがあります。本人が適法に確認できる範囲で、前後の記録や他の資料と照らします。",
+      "insight": "切り取られた一文の前後を確かめる",
+      "perspective": "前後の会話、日時、他の資料を組み合わせると、その一文がどの条件について交わされたかを検討できます。",
+      "reflectionResponse": "「短い返事一つでも、その前の質問で意味が変わりそう。」",
+      "workConnection": "弁護士の証拠資料の検討を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "前後の会話",
+          "explanation": "本人が適法に保有する記録を確認します。",
+          "benefit": "意味の変化を探せます。",
+          "caution": "他人の権利を侵害して集めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "送受信の情報",
+          "explanation": "日時と相手を確認します。",
+          "benefit": "対象を特定できます。",
+          "caution": "表示だけで真正を断定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "別の資料との対応",
+          "explanation": "契約書などと比べます。",
+          "benefit": "一致と矛盾を探せます。",
+          "caution": "一致だけで事実が確定するわけではありません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "依頼者へ見通しを返す",
+      "situation": "資料から確認できる点と、不明な点を整理しました。勝敗は断定しません。",
+      "question": "説明の重点は？",
+      "contextExplanation": "法的な見通しには不確実さがあります。根拠と不足を示して相談します。",
+      "insight": "資料が支える範囲を依頼者と共有する",
+      "perspective": "根拠のある点と足りない点、相手が示し得る別の読み方を分けると、依頼者と次に調べることを相談できます。",
+      "reflectionResponse": "「自分に有利な読み方だけだと、次の相談で困りそう。」",
+      "workConnection": "弁護士の法的見通しの説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "根拠のある点",
+          "explanation": "資料との対応を示します。",
+          "benefit": "判断理由を理解できます。",
+          "caution": "資料の限界も説明します。"
+        },
+        {
+          "id": "option-2",
+          "label": "不足する点",
+          "explanation": "確認できない内容を分けます。",
+          "benefit": "次の調査を考えられます。",
+          "caution": "必ず資料が得られるとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "相手の反論の可能性",
+          "explanation": "別の読み方も検討します。",
+          "benefit": "対応を相談できます。",
+          "caution": "反論を事実として扱いません。"
+        }
+      ]
+    }
+  ]
+}

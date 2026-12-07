@@ -7,9 +7,11 @@ import CategorySchoolAds from '../../components/categorySchoolAds.astro';
 import ActionArrow from '../../components/actionArrow.astro';
 import { getCareers, type Career } from '../../lib/careers';
 import { sitePath } from '../../lib/paths';
+import { buildRelatedCareers } from '../../lib/relatedCareers.mjs';
 export async function getStaticPaths() {
   const careers = await getCareers();
-  return careers.map(career => ({ params:{slug:career.slug}, props:{career,related:careers.filter(v=>v.slug!==career.slug).sort((a,b)=>b.interests.filter(t=>career.interests.includes(t)).length-a.interests.filter(t=>career.interests.includes(t)).length).slice(0,2)} }));
+  const related = buildRelatedCareers(careers);
+  return careers.map(career => ({ params:{slug:career.slug}, props:{career,related:related.get(career.slug) ?? []} }));
 }
 interface Props { career: Career; related: Career[] }
 const { career, related } = Astro.props;

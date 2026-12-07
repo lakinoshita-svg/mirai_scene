@@ -36,6 +36,12 @@
     "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/architecture/"
   },
   {
+    "lessonSlug": "engineering_civil_architecture",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=engineering_civil_architecture",
+    "label": "土木・測量のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/civil-engineering/"
+  },
+  {
     "lessonSlug": "architecture_architecture",
     "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=architecture_architecture",
     "label": "建築のミライシーンへ",
@@ -138,6 +144,12 @@
     "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/finance/"
   },
   {
+    "lessonSlug": "socialscience_commerce",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=socialscience_commerce",
+    "label": "販売・店舗運営のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/retail/"
+  },
+  {
     "lessonSlug": "music_business",
     "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=music_business",
     "label": "イベントのミライシーンへ",
@@ -228,6 +240,12 @@
     "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/welfare/"
   },
   {
+    "lessonSlug": "socialscience_social_welfare",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=socialscience_social_welfare",
+    "label": "社会福祉・相談援助のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/social-work/"
+  },
+  {
     "lessonSlug": "welfare_care",
     "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=welfare_care",
     "label": "介護・福祉のミライシーンへ",
@@ -238,6 +256,12 @@
     "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=science_chemistry",
     "label": "材料・化学のミライシーンへ",
     "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/materials/"
+  },
+  {
+    "lessonSlug": "science_chemistry",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=science_chemistry",
+    "label": "食品科学のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/food-science/"
   },
   {
     "lessonSlug": "engineering_materials",
@@ -352,5 +376,185 @@
     "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=medicaladmin_health_info",
     "label": "医療事務のミライシーンへ",
     "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/medical-administration/"
+  },
+  {
+    "lessonSlug": "medical_physical_therapy",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=medical_physical_therapy",
+    "label": "理学療法のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/physical-therapy/"
+  },
+  {
+    "lessonSlug": "rehabilitation_physical",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=rehabilitation_physical",
+    "label": "理学療法のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/physical-therapy/"
+  },
+  {
+    "lessonSlug": "medical_occupational_therapy",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=medical_occupational_therapy",
+    "label": "作業療法のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/occupational-therapy/"
+  },
+  {
+    "lessonSlug": "rehabilitation_occupational",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=rehabilitation_occupational",
+    "label": "作業療法のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/occupational-therapy/"
+  },
+  {
+    "lessonSlug": "medical_clinical_test",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=medical_clinical_test",
+    "label": "臨床検査のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/clinical-testing/"
+  },
+  {
+    "lessonSlug": "clinicalengineering_clinical_test",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=clinicalengineering_clinical_test",
+    "label": "臨床検査のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/clinical-testing/"
+  },
+  {
+    "lessonSlug": "medical_radiology",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=medical_radiology",
+    "label": "診療放射線のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/radiology/"
+  },
+  {
+    "lessonSlug": "clinicalengineering_radiology",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=clinicalengineering_radiology",
+    "label": "診療放射線のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/radiology/"
+  },
+  {
+    "lessonSlug": "dental_dental_hygiene",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=dental_dental_hygiene",
+    "label": "歯科衛生のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/dental-hygiene/"
+  },
+  {
+    "lessonSlug": "humanities_psychology",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=humanities_psychology",
+    "label": "心理のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/psychology/"
+  },
+  {
+    "lessonSlug": "nutrition_nutrition",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=nutrition_nutrition",
+    "label": "栄養のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/nutrition/"
+  },
+  {
+    "lessonSlug": "engineering_bioengineering",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=engineering_bioengineering",
+    "label": "食品科学のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/food-science/"
+  },
+  {
+    "lessonSlug": "engineering_bioengineering",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=engineering_bioengineering",
+    "label": "生命工学・バイオのミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/biotechnology/"
+  },
+  {
+    "lessonSlug": "agriculture_biotech",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=agriculture_biotech",
+    "label": "生命工学・バイオのミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/biotechnology/"
+  },
+  {
+    "lessonSlug": "civilengineering_civil",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=civilengineering_civil",
+    "label": "土木・測量のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/civil-engineering/"
+  },
+  {
+    "lessonSlug": "civilengineering_survey",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=civilengineering_survey",
+    "label": "土木・測量のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/civil-engineering/"
+  },
+  {
+    "lessonSlug": "engineering_electrical",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=engineering_electrical",
+    "label": "電気・設備のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/electrical/"
+  },
+  {
+    "lessonSlug": "electronics_electronics",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=electronics_electronics",
+    "label": "電気・設備のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/electrical/"
+  },
+  {
+    "lessonSlug": "hotel_hotel",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=hotel_hotel",
+    "label": "ホテルのミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/hotel/"
+  },
+  {
+    "lessonSlug": "fashion_business",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=fashion_business",
+    "label": "ファッション販売のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/fashion-retail/"
+  },
+  {
+    "lessonSlug": "tourism_railway",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=tourism_railway",
+    "label": "鉄道・交通のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/transport/"
+  },
+  {
+    "lessonSlug": "tourism_airline",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=tourism_airline",
+    "label": "エアライン・空港サービスのミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/airline/"
+  },
+  {
+    "lessonSlug": "lawadmin_fire_police",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=lawadmin_fire_police",
+    "label": "警察・消防のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/public-safety/"
+  },
+  {
+    "lessonSlug": "agriculture_veterinary",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=agriculture_veterinary",
+    "label": "獣医学のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/veterinary/"
+  },
+  {
+    "lessonSlug": "animal_vet_nurse",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=animal_vet_nurse",
+    "label": "動物看護のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/veterinary-nursing/"
+  },
+  {
+    "lessonSlug": "humanities_language",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=humanities_language",
+    "label": "語学・通訳・翻訳のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/languages/"
+  },
+  {
+    "lessonSlug": "language_language",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=language_language",
+    "label": "語学・通訳・翻訳のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/languages/"
+  },
+  {
+    "lessonSlug": "agriculture_forestry",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=agriculture_forestry",
+    "label": "森林科学のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/forestry/"
+  },
+  {
+    "lessonSlug": "agriculture_fisheries",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=agriculture_fisheries",
+    "label": "水産のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/fisheries/"
+  },
+  {
+    "lessonSlug": "agriculture_environment",
+    "lessonUrl": "https://shinronavi.com/forteacher/lesson?slug=agriculture_environment",
+    "label": "環境のミライシーンへ",
+    "miraiUrl": "https://lakinoshita-svg.github.io/mirai_scene/explore/environment/"
   }
 ]

@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-waiting-information",
+  "order": 275,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "待つ理由を、分かる範囲で伝える。",
+  "description": "窓口での待ち時間の案内を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務の学びでは、待っている手続を特定し、院内の進み具合を患者に伝える窓口対応を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "医療事務の仕事を参考にした架空の職場設定です。文書内容の医学的判断、診療の順番・必要性は医療職へつなぐ。旧い保険証手順、診療報酬の具体的な金額や点数は転用しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "待っている内容",
+      "situation": "医療事務の窓口で『まだですか』と聞かれました。診察・会計・書類のどれを待つかを確認します。体調不良の訴えは医療職へつなぎます。",
+      "question": "聞き方の重点は？",
+      "contextExplanation": "不満と決めつけず、何を知りたいかを確認します。診療の優先順位は事務が決めません。",
+      "insight": "「まだですか」が指す手続を特定する",
+      "perspective": "診察を待つ人と、会計を待つ人では確認先が異なります。受けた案内を聞くと、行き違いも見つけられます。",
+      "reflectionResponse": "「同じ待合室でも、全員が同じことを待っているわけじゃない。」",
+      "workConnection": "医療事務の窓口での状況確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "待っている手続",
+          "explanation": "対象を確かめます。",
+          "benefit": "確認先を選べます。",
+          "caution": "周囲に診療内容を聞かせない配慮が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "受けた案内",
+          "explanation": "これまでの説明を聞きます。",
+          "benefit": "行き違いを探せます。",
+          "caution": "本人の記憶を責めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "知りたい見通し",
+          "explanation": "時間や場所の疑問を聞きます。",
+          "benefit": "説明を合わせられます。",
+          "caution": "確かな時刻が出せない場合があります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "見通しが未確定",
+      "situation": "担当部署へ確認しましたが、完了時刻はまだ分かりません。",
+      "question": "何を伝える？",
+      "contextExplanation": "不明な時刻を作らず、現状と次の確認方法を示します。",
+      "insight": "見通しが立たない時にも道筋を示す",
+      "perspective": "呼び出し方法や次の確認の時刻を伝えると、完了時刻が未定でも、待つ人がその場で何をすればよいか分かります。",
+      "reflectionResponse": "「待つ時間が読めない時ほど、次にどう呼ばれるか知りたい。」",
+      "workConnection": "医療事務の待機中の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "現在の段階",
+          "explanation": "確認済みの状況を説明します。",
+          "benefit": "何を待つか理解できます。",
+          "caution": "個別の診療理由は医療職へつなぎます。"
+        },
+        {
+          "id": "option-2",
+          "label": "次に案内する方法",
+          "explanation": "呼出しや連絡方法を伝えます。",
+          "benefit": "待ち方を選びやすいです。",
+          "caution": "院内の許可範囲で案内します。"
+        },
+        {
+          "id": "option-3",
+          "label": "再確認の予定",
+          "explanation": "次に状況を確認する時を示します。",
+          "benefit": "放置された不安を減らせます。",
+          "caution": "完了時刻とは区別します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "案内の課題を探す",
+      "situation": "同じ質問が窓口で繰り返されています。個人を特定しない形で内容を集計します。",
+      "question": "何を整理する？",
+      "contextExplanation": "待ち時間そのものと、案内が伝わらない問題を分けます。",
+      "insight": "質問の場所と迷いが起きた場所を分ける",
+      "perspective": "窓口は質問した場所です。どこで何の案内が分からなくなったかを聞いて初めて、掲示や説明の改善箇所を絞れます。",
+      "reflectionResponse": "「窓口が混む理由が、手前の掲示にあることもありそう。」",
+      "workConnection": "医療事務の受付案内の改善を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "迷った地点を聞く",
+          "explanation": "質問を受けた窓口と、本人が迷ったと話した地点を分けて記録します。",
+          "benefit": "案内の置き方を考えられます。",
+          "caution": "掲示だけで解決するとは限りません。"
+        },
+        {
+          "id": "option-2",
+          "label": "分からない言葉",
+          "explanation": "案内文の表現を点検します。",
+          "benefit": "説明を読みやすくできます。",
+          "caution": "正式名称との対応も保ちます。"
+        },
+        {
+          "id": "option-3",
+          "label": "案内のタイミング",
+          "explanation": "いつ伝えたかを見ます。",
+          "benefit": "必要な時に情報を渡せます。",
+          "caution": "何度も説明する負担も考えます。"
+        }
+      ]
+    }
+  ]
+}

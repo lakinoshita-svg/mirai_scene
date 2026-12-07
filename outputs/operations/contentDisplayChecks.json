@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-11-24",
+  "total": 344,
+  "pageResponses": "pass",
+  "threeScenesAndSummaryMarkup": "pass",
+  "sceneAssets": 41,
+  "imageLinksAndBasePath": "pass",
+  "previewNoindex": "pass",
+  "browserInteraction": {
+    "instrument": "Microsoft Edge・ブラウザー自動操作",
+    "devices": "画面幅を指定して実施",
+    "completed": 344,
+    "byWidth": {
+      "390": 172,
+      "1440": 172
+    },
+    "sceneActions": 1032,
+    "reflectionButtons": 1032,
+    "catalog": [
+      {
+        "test": "desktop pagination",
+        "initial": 9,
+        "after": 18,
+        "status": "pass"
+      },
+      {
+        "test": "desktop alias search and width",
+        "status": "pass"
+      },
+      {
+        "test": "mobile pagination",
+        "initial": 8,
+        "after": 16,
+        "status": "pass"
+      },
+      {
+        "test": "mobile alias search and width",
+        "status": "pass"
+      }
+    ],
+    "runtimeErrors": 0,
+    "localResponseErrors": 0
+  },
+  "htmlPages": 749,
+  "localReferences": 8397,
+  "manuscriptMismatches": [],
+  "renderedChoiceErrors": [],
+  "linkErrors": [],
+  "selectedAndAlternativeChoices": 3096,
+  "learningAndRecommendations": {
+    "httpOk": 344,
+    "assetResponses": 41,
+    "reflections": 1032,
+    "schoolLinks": 344,
+    "relatedLinks": 688,
+    "relatedTargets": 344,
+    "minimumLinks": 1,
+    "maximumLinks": 3,
+    "catalogRecords": 344
+  },
+  "queries": [
+    {
+      "query": "医者",
+      "count": 4
+    },
+    {
+      "query": "お医者さん",
+      "count": 4
+    },
+    {
+      "query": "医師",
+      "count": 7
+    },
+    {
+      "query": "小学校の先生",
+      "count": 10
+    },
+    {
+      "query": "小学校教諭",
+      "count": 10
+    },
+    {
+      "query": "プログラマー",
+      "count": 8
+    },
+    {
+      "query": "Webエンジニア",
+      "count": 8
+    },
+    {
+      "query": "運転手",
+      "count": 5
+    },
+    {
+      "query": "レジ",
+      "count": 2
+    },
+    {
+      "query": "研究者",
+      "count": 10
+    }
+  ],
+  "unitTests": {
+    "passed": 70,
+    "failed": 0
+  },
+  "typeCheck": {
+    "files": 118,
+    "errors": 0,
+    "warnings": 0
+  },
+  "limitations": [
+    "ブラウザー確認はPC幅・スマートフォン幅での自動操作。実機のタッチや支援技術による利用、高校生の試読・所要時間、実務監修は別工程。"
+  ]
+}

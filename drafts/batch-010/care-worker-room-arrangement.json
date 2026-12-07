@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-room-arrangement",
+  "order": 267,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "いつもの物が、手の届く所に。",
+  "description": "居室の使い方を本人と一緒に考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "どこに置きたいか",
+      "situation": "介護福祉士です。利用者が日用品の置き場所を変えたいと話します。移動の安全と支援計画を確認した範囲で相談します。",
+      "question": "何を聞く？",
+      "contextExplanation": "職員の便利さだけで整理せず、本人の習慣と希望を大切にします。",
+      "insight": "物の置き場にある習慣を聞く",
+      "perspective": "物を使う場所や、同じ並びを保ちたい理由を聞くと、職員には見えにくい暮らしの工夫が分かります。",
+      "reflectionResponse": "「他の人には散らかって見えても、自分には取りやすい並びかもしれない。」",
+      "workConnection": "介護福祉士の生活環境の援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "よく使う物",
+          "explanation": "使う頻度を聞きます。",
+          "benefit": "優先する置き場を考えられます。",
+          "caution": "頻度が低くても大切な物があります。"
+        },
+        {
+          "id": "option-2",
+          "label": "使う場所",
+          "explanation": "どこで手に取るか聞きます。",
+          "benefit": "動きに合う配置を考えられます。",
+          "caution": "安全な動線は守ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "残したい並び",
+          "explanation": "元のままにしておきたい物はどれか、本人に尋ねます。",
+          "benefit": "習慣を尊重できます。",
+          "caution": "危険な点は説明して相談します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "少し試してみる",
+      "situation": "本人と候補の置き場を決めました。必要な安全確認を行い、負担のない範囲で使ってもらいます。",
+      "question": "見る重点は？",
+      "contextExplanation": "届いたかだけでなく、迷いや姿勢の負担も本人と確かめます。",
+      "insight": "取って戻すまでの動きを見る",
+      "perspective": "手が届いたかだけでなく、迷わず見つけられるか、使い終えた物を戻せるかまで、一連の動きを確かめます。",
+      "reflectionResponse": "「一度取れたことと、毎日楽に使えることは違いそう。」",
+      "workConnection": "介護福祉士の環境調整後の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "探す様子",
+          "explanation": "自然に見つかるかを見ます。",
+          "benefit": "分かりやすさを確認できます。",
+          "caution": "慣れる時間も考えます。"
+        },
+        {
+          "id": "option-2",
+          "label": "取る時の負担",
+          "explanation": "無理を求めず、手に取った時に負担があったかを本人に聞きます。",
+          "benefit": "置く高さを相談できます。",
+          "caution": "動作の専門判断は必要な職種と連携します。"
+        },
+        {
+          "id": "option-3",
+          "label": "使った後の戻し方",
+          "explanation": "一連の動きを見ます。",
+          "benefit": "生活の流れを考えられます。",
+          "caution": "一回で習慣化を判断しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "チームで保つ",
+      "situation": "本人が気に入った配置を、関わる職員に必要な範囲で共有します。",
+      "question": "伝える重点は？",
+      "contextExplanation": "職員ごとの片付け方で、本人の物の位置が変わらないようにします。",
+      "insight": "次の職員にも置き方の意味を伝える",
+      "perspective": "置き場所と本人がそこを選んだ理由を共有すると、別の職員が善意で別の場所に片付ける行き違いを防げます。",
+      "reflectionResponse": "「置く位置だけでなく「ここなら朝手が届く」と伝えておきたい。」",
+      "workConnection": "介護福祉士の介護チームの連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "位置と理由",
+          "explanation": "本人の希望を添えます。",
+          "benefit": "配置の意味が伝わります。",
+          "caution": "希望の変化にも応じます。"
+        },
+        {
+          "id": "option-2",
+          "label": "触れてよい範囲",
+          "explanation": "私物のうち、職員が整理してよい範囲を本人と確認して伝えます。",
+          "benefit": "勝手な片付けを避けやすいです。",
+          "caution": "衛生上の対応は相談します。"
+        },
+        {
+          "id": "option-3",
+          "label": "再確認する機会",
+          "explanation": "使い心地を聞く時を決めます。",
+          "benefit": "困り事を拾えます。",
+          "caution": "日常の声もその都度受け取ります。"
+        }
+      ]
+    }
+  ]
+}

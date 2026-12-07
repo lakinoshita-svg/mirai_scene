@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-appointment-coordination",
+  "order": 170,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "予約の一枠を、受診の流れへ。",
+  "description": "検査と診察の予約について、指示と本人の都合を照らして案内する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務では正確な手続と、医療職につなぐ判断が大切です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "受付・検査案内・予約業務を参照。医療上の順序や優先度は医療職が指示する。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "空いている日ならよい？",
+      "situation": "あなたは医療事務。医師の指示に基づき検査と診察を予約します。本人は同日に済ませたい希望ですが、必要な順序は医療職へ確認します。",
+      "question": "予約案を作るため何を整理する？",
+      "contextExplanation": "空き枠だけでは受診計画は作れません。指示の範囲、所要の見通し、本人の都合をそろえます。事務職が必要な検査を減らしたり、医学的な順序を変えたりしません。",
+      "insight": "空き枠と受診条件を合わせる",
+      "reflectionResponse": "予定を埋めるだけでなく、受診の流れをつなぐ。その調整が気になったのかもしれません。",
+      "perspective": "空き枠と受診条件を合わせる",
+      "workConnection": "指示に基づく予約案内。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "指示された順序を確認する",
+          "explanation": "院内の記録と担当医療職の案内を照合します。",
+          "benefit": "予約の前提をそろえられる。",
+          "caution": "曖昧な点を経験だけで判断しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人が来院できる条件を聞く",
+          "explanation": "曜日や移動などの希望を確認します。",
+          "benefit": "候補を現実的な日程へ絞れる。",
+          "caution": "希望どおりの枠を保証しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "各部門の受入条件を調べる",
+          "explanation": "必要な枠と案内方法を部門へ確認します。",
+          "benefit": "部署をまたぐ予定を組みやすい。",
+          "caution": "所要時間は確約値と目安を分けます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "希望の日にそろわない",
+      "situation": "確認した条件では同日に両方の予約が取れません。医療職から提示可能な範囲を確認したうえで案内します。",
+      "question": "候補をどう伝える？",
+      "contextExplanation": "取れない理由だけで終わらず、確認済みの候補と本人が選ぶ条件を示します。キャンセルが出ることを約束せず、体調の相談は医療職へつなぎます。",
+      "insight": "制約の中で選べる案内をする",
+      "reflectionResponse": "希望がかなわない時にも、選べる条件を示す。その対応が気になったのかもしれません。",
+      "perspective": "制約の中で選べる案内をする",
+      "workConnection": "予約候補の説明。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "別の日程を一覧で示す",
+          "explanation": "医療職が認めた範囲の候補を並べます。",
+          "benefit": "本人が都合を比べやすい。",
+          "caution": "仮の候補と確定予約を区別します。"
+        },
+        {
+          "id": "option-2",
+          "label": "分けて来院する場合を説明する",
+          "explanation": "確認済みの順序に沿い、二日になる案を示します。",
+          "benefit": "移動や予定の負担を検討できる。",
+          "caution": "通院負担を軽く扱いません。"
+        },
+        {
+          "id": "option-3",
+          "label": "迷う理由を聞いて再確認する",
+          "explanation": "本人の困り事を整理し、必要なら医療職へ相談します。",
+          "benefit": "予定以外の懸念も拾える。",
+          "caution": "空き枠を独断で増やしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "予約したつもりの違い",
+      "situation": "予約を確定した後、案内を確認します。本人は検査と診察の開始時刻を混同していました。",
+      "question": "行き違いを防ぐ確認は？",
+      "contextExplanation": "説明したことと相手が受け取ったことは一致しない場合があります。日付、集合場所、予約内容を対応させます。検査前の医学的な注意は確認済みの案内に従います。",
+      "insight": "予定を相手と同じ形で持つ",
+      "reflectionResponse": "入力の正しさだけでなく、本人の受け取り方まで確かめる。その仕上げが気になったのかもしれません。",
+      "perspective": "予定を相手と同じ形で持つ",
+      "workConnection": "確定予約と案内の照合。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "時間と行き先を順に確認する",
+          "explanation": "当日の流れを案内用紙と一緒に見ます。",
+          "benefit": "開始時刻と受付場所を区別しやすい。",
+          "caution": "分からない点はその場で聞けるようにします。"
+        },
+        {
+          "id": "option-2",
+          "label": "予約記録と渡す紙を照合する",
+          "explanation": "診療科、検査、日付が一致するか確認します。",
+          "benefit": "古い案内や転記のずれを探せる。",
+          "caution": "記録が正しくても説明の確認は必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "本人の言葉で予定を聞く",
+          "explanation": "どこへ何時に来ると理解したか確認します。",
+          "benefit": "思い違いを見つけやすい。",
+          "caution": "暗記を試すような態度にしません。"
+        }
+      ]
+    }
+  ]
+}

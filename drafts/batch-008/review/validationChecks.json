@@ -1,0 +1,11 @@
+{
+  "batchId": "batch-008",
+  "checkedAt": "2026-11-19",
+  "checks": [
+    {"command":"npm run content:verify-review -- batch-008","result":"pass","scope":"30体験・90シーン・270回答の確認記録と対象原稿の一致"},
+    {"command":"npm run content:verify-drafts -- batch-008","result":"pass","scope":"公開元19件と下書き30件の監査・Astroビルド","auditLog":"tmp/draft-preview-NaraQO/audit.log","buildLog":"tmp/draft-preview-NaraQO/build.log"},
+    {"command":"npm run content:export-drafts -- batch-008","result":"pass","scope":"原稿一覧HTML・職種確認表・回答確認表の生成"}
+  ],
+  "browserReview":"drafts/batch-008/review/displayChecks.md",
+  "limitations":["機械検証は内容の正しさ、実務監修、公開承認の代わりではない。","一時ビルドのログはtmp内であり、公開・配布対象には含めない。"]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "it-sales-proposal-comparison",
+  "order": 180,
+  "name": "IT営業",
+  "category": "営業",
+  "entryTitle": "安い見積もりと、合う提案は同じ？",
+  "description": "複数の導入案について、費用と業務の条件を比較する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経営学",
+    "情報工学"
+  ],
+  "learningIds": [
+    "business",
+    "it"
+  ],
+  "learning": "ITとビジネスの学びは、業務の課題と技術の条件をつなぐ助けになります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "コンサルティング営業（IT）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/452",
+    "checkedAt": "2026-11-18",
+    "background": "顧客課題の聞き取り・SEとの提案見積もりを参照。具体的製品や料金の断定はしない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "金額だけでは比べられない",
+      "situation": "あなたはIT営業。顧客が二つの業務システム案で迷っています。片方は初期費用が低く、対応範囲も違います。",
+      "question": "比較の前提を何からそろえる？",
+      "contextExplanation": "同じシステムという名前でも、設定や移行、支援の範囲は違います。必要な業務と見積もりの対象をそろえ、安い方が得と即断しません。技術的な可否はSEと確認します。",
+      "insight": "価格の前提を合わせる",
+      "reflectionResponse": "見積もりの数字の裏に何が含まれるかを読む。その営業の視点が気になったのかもしれません。",
+      "perspective": "価格の前提を合わせる",
+      "workConnection": "提案条件の整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "必要な業務と機能を対応させる",
+          "explanation": "必須と希望を顧客と整理します。",
+          "benefit": "目的に合う範囲を比較できる。",
+          "caution": "機能数が多い方を無条件で評価しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "含まれる作業を一覧にする",
+          "explanation": "移行、設定、研修等の範囲を照合します。",
+          "benefit": "見積もりの抜けを探しやすい。",
+          "caution": "書かれていない作業を含むと推測しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "利用期間中の費用を見る",
+          "explanation": "確認済みの利用料や保守費を分けます。",
+          "benefit": "導入時以外の負担を把握できる。",
+          "caution": "将来の人数や価格を確定値にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "便利さの条件を確かめる",
+      "situation": "顧客は「今の帳票がそのまま使えるなら良い」と話しました。実現範囲はSEと確認します。",
+      "question": "確認材料をどう集める？",
+      "contextExplanation": "できるという返答には対象と条件が必要です。実物、使う目的、変えられる範囲を整理し、技術者が検討できる形にします。営業だけで実装を確約しません。",
+      "insight": "要望を技術の確認へつなぐ",
+      "reflectionResponse": "相手の言葉をそのまま伝えるだけでなく、確かめられる条件にする。その役割が面白かったのかもしれません。",
+      "perspective": "要望を技術の確認へつなぐ",
+      "workConnection": "SEへ渡す要件整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "許可された帳票見本を確認する",
+          "explanation": "機密を除いた見本で項目や出力を整理します。",
+          "benefit": "具体的な対応範囲を検討できる。",
+          "caution": "実データを無断で持ち出しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "帳票を使う目的を聞く",
+          "explanation": "誰が何の判断に使うか確認します。",
+          "benefit": "形以外で満たせる要望を探せる。",
+          "caution": "目的が分かっても変更を押し付けません。"
+        },
+        {
+          "id": "option-3",
+          "label": "変えられない条件を分ける",
+          "explanation": "提出先等の条件を顧客へ確認します。",
+          "benefit": "必須条件を見落としにくい。",
+          "caution": "推測した規則を要件にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "決める人へ説明する",
+      "situation": "技術確認が終わり、顧客の決裁者へ比較を説明します。現場担当者も同席します。",
+      "question": "説明をどうまとめる？",
+      "contextExplanation": "機能、費用、導入の負担を同じ基準で示します。選ばせたい案だけ有利な条件を使わず、残る確認も説明します。導入効果は前提付きの見込みです。",
+      "insight": "比較できる材料を公平に渡す",
+      "reflectionResponse": "売るための説明だけでなく、相手が納得して判断する材料を作る。その役割が気になったのかもしれません。",
+      "perspective": "比較できる材料を公平に渡す",
+      "workConnection": "顧客への提案説明。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "業務目的ごとに比較する",
+          "explanation": "どの案がどの課題に対応するか示します。",
+          "benefit": "必要性と費用を結び付けられる。",
+          "caution": "対応しない課題も省略しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "導入作業と担当を示す",
+          "explanation": "顧客側に必要な準備も含めて説明します。",
+          "benefit": "導入負担を見積もりやすい。",
+          "caution": "社内人員の確保を勝手に前提にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認済みと条件付きの項目を分ける",
+          "explanation": "未決事項を期限や確認先とともに示します。",
+          "benefit": "判断前に残る課題を共有できる。",
+          "caution": "未確認を承認済みのように見せません。"
+        }
+      ]
+    }
+  ]
+}

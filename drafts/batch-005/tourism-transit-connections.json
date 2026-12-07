@@ -9,7 +9,11 @@
   "cardTheme": "discover",
   "color": "#deefff",
   "ink": "#226c9e",
-  "interests": ["discover", "support", "solve"],
+  "interests": [
+    "discover",
+    "support",
+    "solve"
+  ],
   "estimatedMinutes": 3,
   "reviewStatus": "editorial-draft",
   "mission": "公共交通で地域を巡る旅行について、乗り換えと滞在時間を含めた旅程を提案します。",
@@ -19,9 +23,15 @@
     "goal": "乗車時間だけでなく、乗り換えや休憩を含めて、希望する体験ができる行程を相談する",
     "constraint": "時刻と所要時間は教材用の架空設定。実際の案内では交通事業者の情報と利用日・予約条件を確認し、必ず乗り継げるとは保証しない。"
   },
-  "studies": ["観光学", "旅行実務", "地域研究"],
+  "studies": [
+    "観光学",
+    "旅行実務",
+    "地域研究"
+  ],
   "learning": "名所を並べるだけでなく、乗り換えや待ち時間まで含めて旅の過ごし方を考えました。観光の学びでは、地域の魅力を知る授業と、交通・宿泊の手配や旅程づくりの実習を合わせて見てみましょう。",
-  "learningIds": ["tourism"],
+  "learningIds": [
+    "tourism"
+  ],
   "reference": {
     "title": "旅行会社カウンター係",
     "publisher": "厚生労働省 job tag",
@@ -62,7 +72,11 @@
       "perspective": "時刻表の間にある、人の移動を考える",
       "insight": "乗っていない時間も計画したい",
       "reflectionResponse": "電車とバスの時刻だけならつながって見えても、その間には出口を探したり荷物を運んだりする時間がある。そういう見えにくい部分を考えるのが気になったのかもしれません。",
-      "workConnection": "job tagの希望の聞き取り、最新情報による旅行助言、交通手配に対応。駅員による運行判断や添乗中の誘導ではなく、出発前の旅程相談を扱う。"
+      "workConnection": "job tagの希望の聞き取り、最新情報による旅行助言、交通手配に対応。駅員による運行判断や添乗中の誘導ではなく、出発前の旅程相談を扱う。",
+      "image": {
+        "src": "assets/transitConnectionTime.svg",
+        "alt": "電車は10時着、バスは10時15分発。その間にホーム、改札・出口、バス乗り場の移動があり、必要時間は未確認。"
+      }
     },
     {
       "id": "scene-2",

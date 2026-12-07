@@ -1,0 +1,136 @@
+{
+  "slug": "accountant-expense-claims",
+  "order": 184,
+  "name": "経理担当者",
+  "category": "事務",
+  "entryTitle": "立て替えた費用を、確かな記録へ。",
+  "description": "社員の経費申請について、証憑と目的を照らして確認する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "会計学",
+    "簿記"
+  ],
+  "learningIds": [
+    "accounting"
+  ],
+  "learning": "会計の学びは、取引を記録し根拠とつなげる力になります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "経理事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/430",
+    "checkedAt": "2026-11-18",
+    "background": "経費の会計処理・記録を参照。税務判断は出題せず架空の社内規程に沿う。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "領収書だけで分かる？",
+      "situation": "あなたは経理担当者。社員の立替申請に領収書はありますが、利用目的が短く、規程に沿うか確認できません。",
+      "question": "何を確認して処理する？",
+      "contextExplanation": "金額の証拠があっても、業務との関係や申請の重複は別に確認します。本人へ必要な事項を聞き、推測で目的を補いません。判断に迷う扱いは責任者へ相談します。",
+      "insight": "金額と目的を結び付ける",
+      "reflectionResponse": "数字を入力する前に、何の費用か確かめる。その経理の視点が気になったのかもしれません。",
+      "perspective": "金額と目的を結び付ける",
+      "workConnection": "社内規程に基づく経費確認。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "目的と利用日を本人へ聞く",
+          "explanation": "業務との関係が分かる範囲で確認します。",
+          "benefit": "申請の内容を具体化できる。",
+          "caution": "不要な個人情報まで集めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "証憑と申請項目を照合する",
+          "explanation": "日付、金額、対象を見比べます。",
+          "benefit": "転記や対象のずれを探せる。",
+          "caution": "一致しても業務上の扱いは別に確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "関連する申請を確認する",
+          "explanation": "所定の範囲で同じ取引の重複がないか見ます。",
+          "benefit": "二重処理を防ぐ手がかりになる。",
+          "caution": "同額だから重複と決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "一部が確認待ち",
+      "situation": "複数の申請のうち、一件だけ追加資料を待っています。締めの予定が近づきました。",
+      "question": "処理状況をどう整理する？",
+      "contextExplanation": "期限が近くても未確認を確定させません。社内の手順に沿って確認済みと保留を分け、本人と責任者へ必要な連絡をします。急がせるだけでは根拠はそろいません。",
+      "insight": "未確認を隠さず進行を管理する",
+      "reflectionResponse": "処理を早く終えるだけでなく、分からない部分を残して管理する。その仕事が面白かったのかもしれません。",
+      "perspective": "未確認を隠さず進行を管理する",
+      "workConnection": "経費処理の進行管理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "保留理由と必要資料を明示する",
+          "explanation": "本人が何を用意すればよいか短く伝えます。",
+          "benefit": "確認の往復を減らしやすい。",
+          "caution": "提出できない事情も相談できるようにします。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認済みの範囲を整理する",
+          "explanation": "規程上進められる処理と保留を区別します。",
+          "benefit": "全体を止めず適切に進行できる。",
+          "caution": "分割処理の可否は社内手順で確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "期限への影響を責任者へ伝える",
+          "explanation": "残件と見通しを共有します。",
+          "benefit": "締めに必要な対応を相談できる。",
+          "caution": "権限外で例外承認をしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "利用目的の欄で、毎月確認が必要になる",
+      "situation": "処理を終えて見ると、毎月同じ目的欄の不足がありました。申請方法を分かりやすくする相談をします。",
+      "question": "どこを整える？",
+      "contextExplanation": "申請者の注意不足だけでなく、書式や案内が分かりにくい可能性もあります。必要な根拠を保ち、迷いを減らす工夫をします。規程そのものは承認なく変えません。",
+      "insight": "確認の手間を仕組みから減らす",
+      "reflectionResponse": "毎月の確認から、次の申請を楽にする工夫が見つかる。その改善が気になったのかもしれません。",
+      "perspective": "確認の手間を仕組みから減らす",
+      "workConnection": "申請案内の整備。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "目的欄に具体例を付ける",
+          "explanation": "必要な情報が分かる例を架空の内容で示します。",
+          "benefit": "書く範囲を理解しやすい。",
+          "caution": "例の丸写しを促す形にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "よくある不足をまとめる",
+          "explanation": "申請前に確認できる短い案内を作ります。",
+          "benefit": "繰り返す質問を減らす助けになる。",
+          "caution": "例外の相談窓口も残します。"
+        },
+        {
+          "id": "option-3",
+          "label": "試した人の迷いを聞く",
+          "explanation": "申請者に案内を読んでもらい不明点を確認します。",
+          "benefit": "経理側だけでは見えない難しさを知れる。",
+          "caution": "少数の意見だけで全員へ押し付けません。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "sports-instructor-explanation",
+  "order": 235,
+  "name": "スポーツインストラクター",
+  "category": "スポーツ",
+  "entryTitle": "見せる説明、伝わる説明。",
+  "description": "運動の動きを参加者に合わせて伝える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "体育学",
+    "健康科学",
+    "スポーツ指導"
+  ],
+  "learningIds": [
+    "sports"
+  ],
+  "learning": "運動の学びは、動きを観察し、本人と目標を考える指導にもつながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "スポーツインストラクター",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/120",
+    "checkedAt": "2026-11-19",
+    "background": "スポーツインストラクターの仕事を参考にした架空の職場設定です。専門範囲内の初心者向け教室を想定。安全・負荷の確認は全案共通。痛みへの診断や治療はせず、上達や健康効果を保証しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "動きが伝わらない",
+      "situation": "安全管理と体調確認を行った運動教室です。インストラクターの動きを見ても、腕の順番が分からない参加者がいます。",
+      "question": "どう伝える？",
+      "contextExplanation": "できない理由を能力と決めつけず、見え方や説明の量を調整します。",
+      "insight": "腕の順番を見せ分ける",
+      "perspective": "動きが多いのか、腕が隠れているのかで、役立つ説明が変わります。",
+      "reflectionResponse": "「同じ動きでも横から見たら分かるかも。」",
+      "workConnection": "スポーツインストラクターの実技の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "動きを分ける",
+          "explanation": "左右の腕を一つずつ示し、最後につなげます。",
+          "benefit": "覚える量を減らせます。",
+          "caution": "全体の流れにも戻します。"
+        },
+        {
+          "id": "option-2",
+          "label": "見る向きを変える",
+          "explanation": "腕が重なって見えない参加者からの見え方を確かめます。",
+          "benefit": "隠れていた動きが見えます。",
+          "caution": "左右の混乱にも配慮します。"
+        },
+        {
+          "id": "option-3",
+          "label": "短い言葉を添える",
+          "explanation": "実演しながら、いま注目してほしい腕だけを短く伝えます。",
+          "benefit": "注目点を絞れます。",
+          "caution": "言葉を増やしすぎません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "理解を確かめる",
+      "situation": "説明後、実際に試してもらいます。無理な動作は求めず、休憩や見学も選べます。",
+      "question": "どこを見る？",
+      "contextExplanation": "見た目が似たことと、本人が分かったことは同じではありません。",
+      "insight": "止まった理由を本人に聞く",
+      "perspective": "動きが止まった瞬間は声をかける手がかりです。疲れや見えにくさなど、外から分からない理由も聞きます。",
+      "reflectionResponse": "「止まったからといって、やり方を忘れたとは限らない。」",
+      "workConnection": "スポーツインストラクターの指導後の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "迷う瞬間",
+          "explanation": "どの腕から次の動きに移る時に止まるかを見ます。",
+          "benefit": "補う説明を選べます。",
+          "caution": "止まる理由は本人にも聞きます。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人の言葉",
+          "explanation": "自分から見えにくかった部分があるかを尋ねます。",
+          "benefit": "見えない疑問を拾えます。",
+          "caution": "答えを急がせません。"
+        },
+        {
+          "id": "option-3",
+          "label": "一部分の試行",
+          "explanation": "本人が試せる部分だけを選び、説明と動きがつながるかを見ます。",
+          "benefit": "負担を抑えて見られます。",
+          "caution": "全体での難しさも別に見ます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次回の説明を整える",
+      "situation": "教室後、説明が長い所で迷う人が多かったと分かりました。安全説明は省きません。",
+      "question": "何を準備する？",
+      "contextExplanation": "短くするだけでなく、伝える順序と確認の間を考えます。",
+      "insight": "実演と試す時間を組み合わせる",
+      "perspective": "全員から見える位置、見る動きの順番、自分で試す間を一組にすると、次の説明へ進む時機を決められます。",
+      "reflectionResponse": "「教える側になったら、一息ついて試せる間を作りたい。」",
+      "workConnection": "スポーツインストラクターの指導計画の準備を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "要点の順番",
+          "explanation": "最初は腕の順番に注目してもらい、次に全身を示します。",
+          "benefit": "説明を追いやすくできます。",
+          "caution": "個別の疑問にも応じます。"
+        },
+        {
+          "id": "option-2",
+          "label": "実演する位置",
+          "explanation": "後ろの参加者からも腕が見える位置を確かめます。",
+          "benefit": "見えにくさを減らせます。",
+          "caution": "会場の安全な間隔を守ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認する区切り",
+          "explanation": "一まとまりの実演ごとに、試す時間を予定に入れます。",
+          "benefit": "理解を確かめながら進められます。",
+          "caution": "時間内に詰め込みすぎません。"
+        }
+      ]
+    }
+  ]
+}

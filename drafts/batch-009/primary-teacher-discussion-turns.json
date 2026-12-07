@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-discussion-turns",
+  "order": 197,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "話す子も、聞いている子も。",
+  "description": "学級の話合いで、一人ひとりが考えを出せる進め方を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-18",
+    "background": "学習・学級での生活支援を参照。発言量で性格や能力を決めない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "同じ子ばかり話している",
+      "situation": "あなたは小学校教諭。学級の活動案を話し合うと、発言する子が偏っています。発言していない子にも考えがありそうです。",
+      "question": "まずどう参加の入口を作る？",
+      "contextExplanation": "声を出さない理由は、考えている、緊張する、言葉にしにくいなどさまざまです。発言を強制せず、考えを表す複数の方法を用意します。",
+      "insight": "声の大きさだけで考えを測らない",
+      "reflectionResponse": "黙っている子にも考えがあると見て、入口を作る。その関わりが気になったのかもしれません。",
+      "perspective": "声の大きさだけで考えを測らない",
+      "workConnection": "話合い参加の支援。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "一人で考える時間を取る",
+          "explanation": "言葉や絵で案を整理してもらいます。",
+          "benefit": "話す前に考えを持ちやすい。",
+          "caution": "書く速さで締め切らない配慮が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "少人数で共有する",
+          "explanation": "安心して話せる組合せを考えます。",
+          "benefit": "大勢の前より表しやすい場合がある。",
+          "caution": "少人数でも話しにくい子に目を向けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "出した案を教師が紹介する",
+          "explanation": "本人の了解を得て、書いた案を取り上げます。",
+          "benefit": "発言以外の参加を生かせる。",
+          "caution": "本人の意図を教師が作り替えません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "案が違ってまとまらない",
+      "situation": "全員の案が出ました。楽しそうな案が複数あり、使える時間には限りがあります。",
+      "question": "比較する話合いをどう支える？",
+      "contextExplanation": "人気だけで決める前に、活動の目的と実施条件を共有します。教師が好みで選ぶのでなく、子どもが理由を出して考える場にします。安全上の必要条件は先に確認します。",
+      "insight": "理由を比べて決める場を作る",
+      "reflectionResponse": "多数決の前にも、考える材料をそろえる仕事がある。その授業づくりが面白かったのかもしれません。",
+      "perspective": "理由を比べて決める場を作る",
+      "workConnection": "学級活動の話合い支援。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "活動で大切にすることを確認する",
+          "explanation": "全員が参加できる等、共有した目的へ戻ります。",
+          "benefit": "案を比べる軸を持てる。",
+          "caution": "目的を教師の都合だけで決めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "時間や準備を案ごとに整理する",
+          "explanation": "実行に必要な条件を一緒に書き出します。",
+          "benefit": "楽しさ以外の条件も見える。",
+          "caution": "準備が多いだけで即却下しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "案を組み合わせる余地を聞く",
+          "explanation": "互いのよさを残せるか話し合います。",
+          "benefit": "対立だけでない考え方が生まれる。",
+          "caution": "組合せで負担が増える点も確かめます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "決まった後も気持ちは違う",
+      "situation": "話合いで活動案が決まりました。選ばれなかった案を出した子は静かです。",
+      "question": "どう振り返りを支える？",
+      "contextExplanation": "決定に従うことと、気持ちが納得することは同じではありません。結果を覆す約束をせず、話合いの過程と次の参加を考えます。表情だけで不満と決めません。",
+      "insight": "決定後の気持ちにも目を向ける",
+      "reflectionResponse": "決まったら終わりでなく、参加した子の気持ちも見る。その役割が気になったのかもしれません。",
+      "perspective": "決定後の気持ちにも目を向ける",
+      "workConnection": "学級活動後の振り返り。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "話合いをどう感じたか聞く",
+          "explanation": "個別や記述など話しやすい方法を用意します。",
+          "benefit": "言えなかった思いを知る機会になる。",
+          "caution": "不満を言うよう誘導しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "生かされた考えを振り返る",
+          "explanation": "案の一部や比較に役立った点を具体的に扱います。",
+          "benefit": "採用以外の参加の意味を見つけられる。",
+          "caution": "無理に満足させる評価にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次回の話合い方を相談する",
+          "explanation": "話しやすかった点と困った点を集めます。",
+          "benefit": "過程をよくする材料になる。",
+          "caution": "結果が違えば必ず納得すると考えません。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "batchId": "batch-009",
+  "checkedAt": "2026-11-19",
+  "checks": [
+    {
+      "command": "npm run content:verify-review -- batch-009",
+      "result": "pass",
+      "scope": "60体験・180シーン・540案の確認記録と正本JSONの一致"
+    },
+    {
+      "command": "npm run content:verify-drafts -- batch-009",
+      "result": "pass",
+      "scope": "公開元19体験と下書き60体験のコンテンツ監査・Astroビルド。監査エラー0件、195ページ生成",
+      "auditLog": "tmp/draft-preview-hx8dnl/audit.log",
+      "buildLog": "tmp/draft-preview-hx8dnl/build.log"
+    },
+    {
+      "command": "npm run content:export-drafts -- batch-009",
+      "result": "pass",
+      "scope": "原稿一覧HTML・職種確認表・回答確認表の生成。運営一覧の集計で正本との一致を照合"
+    },
+    {
+      "command": "buildContentInventory(process.cwd(), '2026-11-19')",
+      "result": "pass",
+      "scope": "201体験・40職種・29カテゴリー。公開元19、下書き182、プレビュー設定111。確認記録と閲覧資料の不一致0件"
+    },
+    {
+      "command": "node tmp/batch009Catalog.mjs",
+      "result": "pass",
+      "scope": "全201原稿のslug・並び順・題名の重複なし。batch-009の180シーンの共通解説と振り返り文の完全一致重複なし"
+    }
+  ],
+  "browserReview": "drafts/batch-009/review/displayChecks.md",
+  "limitations": [
+    "機械検証は内容の正確さ・実務監修・公開承認を保証しない。",
+    "二巡の原稿確認は同じAIによる自己確認であり、独立レビューではない。",
+    "ブラウザでの操作確認は途中終了。代表2画面の初期表示以外は未確認。",
+    "一時ビルドのログはtmpに保存。固定導入版・ZIP・GitHub表示用設定への反映は行っていない。"
+  ]
+}

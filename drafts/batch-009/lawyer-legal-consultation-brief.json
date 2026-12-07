@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-legal-consultation-brief",
+  "order": 191,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "相談の結論を、次の行動へ。",
+  "description": "法律相談後に、助言の前提と確認事項を依頼者が使える形にする。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "法律相談・紛争予防活動を参照。法的措置の選び方を一般向けに断定しない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "「結局、何をすれば？」",
+      "situation": "あなたは弁護士。架空の業務委託の相談で、法的な検討を説明しました。相談者は次に何を確認するか整理できていません。",
+      "question": "助言をどう整理し直す？",
+      "contextExplanation": "説明した法的評価には、確認済みの事実と未確認の前提があります。次の作業を分けると行動へつなげやすくなります。相談者へ証拠の改変や相手への無断の強硬対応を勧めません。",
+      "insight": "助言の前提を見える形にする",
+      "reflectionResponse": "専門的な説明を聞いた後の迷いまで支える。その役割が気になったのかもしれません。",
+      "perspective": "助言の前提を見える形にする",
+      "workConnection": "法律相談の説明整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認済みの事実を短くまとめる",
+          "explanation": "資料で確認した内容を本人と照合します。",
+          "benefit": "助言の出発点を共有できる。",
+          "caution": "本人の記憶と資料を同じ確度にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "未確認で判断が変わる点を示す",
+          "explanation": "どの情報が必要か理由とともに説明します。",
+          "benefit": "追加確認の目的が分かる。",
+          "caution": "まだない資料をある前提で結論にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次の作業を担当別に分ける",
+          "explanation": "本人が探す物と弁護士が調べる点を整理します。",
+          "benefit": "何をすればよいか見通せる。",
+          "caution": "本人に法的判断を丸投げしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "資料が多くて見つからない",
+      "situation": "相談者から、メールや契約資料が多くどれを用意するか分からないと言われました。適法な収集と保全を前提に案内します。",
+      "question": "どの整理方法を伝える？",
+      "contextExplanation": "都合のよい資料だけを選ぶと、事実関係を誤るおそれがあります。原資料を保ち、出来事と資料の関係を整理します。見つからない部分は欠落として示します。",
+      "insight": "資料を事実と対応させる",
+      "reflectionResponse": "大量の資料を、何を確かめる物かで整理する。その考え方が面白かったのかもしれません。",
+      "perspective": "資料を事実と対応させる",
+      "workConnection": "相談資料の整理と保全。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "出来事の順に資料を並べる",
+          "explanation": "契約前後や納品等の時点に対応させます。",
+          "benefit": "流れと根拠をたどりやすい。",
+          "caution": "日付が不明な物は無理に確定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認したい論点ごとに分ける",
+          "explanation": "業務範囲、連絡内容などに対応させます。",
+          "benefit": "必要な資料を探しやすい。",
+          "caution": "全体の文脈を失わないよう原資料も保ちます。"
+        },
+        {
+          "id": "option-3",
+          "label": "見つかった物と不足を一覧にする",
+          "explanation": "資料名と所在、未確認を整理します。",
+          "benefit": "追加で探す範囲が見える。",
+          "caution": "不利に見える資料を除外しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "相談後の確認メモ",
+      "situation": "相談の終わりに、本人へ確認事項を渡します。相手へ送る文書とは別の、相談用メモです。",
+      "question": "どこを照合して渡す？",
+      "contextExplanation": "短いメモでも、条件を省くと助言の意味が変わります。行動の担当、期限の根拠、再相談する点を確認します。メモだけで個別事情の違う他人へ助言を転用しません。",
+      "insight": "説明の意味を短い文でも保つ",
+      "reflectionResponse": "大事な条件を落とさず短く伝える。その最後の整理が気になったのかもしれません。",
+      "perspective": "説明の意味を短い文でも保つ",
+      "workConnection": "相談者向け助言メモの作成。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "行動と担当を読み合わせる",
+          "explanation": "誰が何を確かめるか本人と確認します。",
+          "benefit": "依頼の行き違いを減らせる。",
+          "caution": "相手への連絡権限を勝手に広げません。"
+        },
+        {
+          "id": "option-2",
+          "label": "期限と確認先を照合する",
+          "explanation": "個別に確認した日程や手続の条件を見直します。",
+          "benefit": "根拠のない締切案内を避けられる。",
+          "caution": "一般的な日数を今回の期限として使いません。"
+        },
+        {
+          "id": "option-3",
+          "label": "判断を保留した点を明記する",
+          "explanation": "追加資料で再検討する事項を残します。",
+          "benefit": "暫定の助言と確定した説明を分けられる。",
+          "caution": "保留を問題なしと誤解させません。"
+        }
+      ]
+    }
+  ]
+}

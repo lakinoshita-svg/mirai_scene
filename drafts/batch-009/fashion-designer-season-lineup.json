@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-season-lineup",
+  "order": 195,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "一着の魅力を、シリーズのまとまりへ。",
+  "description": "季節の小さな服のシリーズで、共通する印象と着回しを考える。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "販売対象・コンセプト・素材色形の検討を参照。売上の保証はしない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "好きな服を集めるだけ？",
+      "situation": "あなたはファッションデザイナー。休日向けの小さなシリーズを企画します。シャツ、パンツ、羽織りの案があります。",
+      "question": "シリーズの軸を何から決める？",
+      "contextExplanation": "一着ずつ魅力があっても、組み合わせた時にまとまりがない場合があります。着る人と場面、共通する表情を整理します。流行を入れることだけを目的にしません。",
+      "insight": "一着と全体の関係を考える",
+      "reflectionResponse": "個々の服を、同じ世界観でつなぐ。その企画の広がりが気になったのかもしれません。",
+      "perspective": "一着と全体の関係を考える",
+      "workConnection": "シリーズのデザインコンセプト。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "着る場面を具体化する",
+          "explanation": "休日の移動や過ごし方を想定します。",
+          "benefit": "必要な機能と雰囲気を考えやすい。",
+          "caution": "一つの生活像を全員に当てはめません。"
+        },
+        {
+          "id": "option-2",
+          "label": "共通する素材感を検討する",
+          "explanation": "異なるアイテムでもそろえたい表情を考えます。",
+          "benefit": "シリーズとしての統一感を作れる。",
+          "caution": "同素材で全用途に合うとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "組合せの役割を決める",
+          "explanation": "主役になる服と合わせやすい服を整理します。",
+          "benefit": "着回しを考えた構成にできる。",
+          "caution": "脇役の服の使いやすさも大切にします。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "一着ではよいのに重なる",
+      "situation": "チームで試作を合わせると、シャツと羽織りの丈の重なりが意図と違いました。",
+      "question": "どう検討する？",
+      "contextExplanation": "服は重ねると線や厚みの見え方が変わります。単品と組合せを往復して確認し、試作の条件を記録します。デザイン画だけで完成としません。",
+      "insight": "重ねて生まれる形を見る",
+      "reflectionResponse": "一着ずつでは見えなかった形が、組み合わせると現れる。その調整が面白かったのかもしれません。",
+      "perspective": "重ねて生まれる形を見る",
+      "workConnection": "試作の組合せ評価。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "丈の関係を試作で比べる",
+          "explanation": "担当者と調整し、重なり方を確認します。",
+          "benefit": "全体のバランスを検討できる。",
+          "caution": "丈を変えた後の単品の見え方も見ます。"
+        },
+        {
+          "id": "option-2",
+          "label": "開けた時と閉じた時を見る",
+          "explanation": "着方による線やボリュームを比べます。",
+          "benefit": "実際の着用の幅を考えられる。",
+          "caution": "一つの着方だけを正解にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "厚みと動作を確認する",
+          "explanation": "重ねた時の腕や腰回りの動きを見ます。",
+          "benefit": "見た目以外の着にくさを探せる。",
+          "caution": "試着者へ無理な動きを求めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "販売側へ意図を伝える",
+      "situation": "デザイン案がまとまり、販売担当へシリーズの説明をします。",
+      "question": "何を添えて渡す？",
+      "contextExplanation": "作った意図が販売側に伝わると、用途や組合せを案内しやすくなります。確認した特徴と提案を分け、似合う人の性格や体形を決めつけません。",
+      "insight": "制作の意図を着る人へつなぐ",
+      "reflectionResponse": "デザインの背景が、店での案内にもつながる。その伝え方が気になったのかもしれません。",
+      "perspective": "制作の意図を着る人へつなぐ",
+      "workConnection": "販売担当へのデザイン説明。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "組合せの例を示す",
+          "explanation": "単品と複数着の役割を説明します。",
+          "benefit": "着回しの入口を提案できる。",
+          "caution": "例以外の着方を否定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "素材と手入れの確認情報を渡す",
+          "explanation": "担当部署が確かめた特徴を共有します。",
+          "benefit": "見た目以外の質問に答えやすい。",
+          "caution": "未確認の性能を宣伝しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "想定場面と残る注意点を伝える",
+          "explanation": "向く用途と使う条件を整理します。",
+          "benefit": "生活場面に合う案内がしやすい。",
+          "caution": "誰にでも合うと断定しません。"
+        }
+      ]
+    }
+  ]
+}

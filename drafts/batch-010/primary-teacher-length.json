@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-length",
+  "order": 241,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "同じ机なのに、長さが違う？",
+  "description": "測り方を比べる算数の授業を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-19",
+    "background": "小学校教諭の仕事を参考にした架空の職場設定です。学年ごとの到達基準を断定しない架空の授業。児童の言葉・操作・記録から理解を捉え、一つの発言や作品で能力を判定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "違う答えを生かす",
+      "situation": "小学校教諭です。机の長さを紙の帯で測る活動で、同じ机でも本数が違う結果になりました。",
+      "question": "どう取り上げる？",
+      "contextExplanation": "誤答をすぐ消すのではなく、単位や測り始めを考える材料にします。",
+      "insight": "違う答えを測り方の手がかりにする",
+      "perspective": "帯の長さ、置き始め、隙間が違えば同じ机でも本数が変わります。児童の実演で違いが生まれる場所を探します。",
+      "reflectionResponse": "「答え合わせの前に、どう測ったか見せ合う授業をしてみたい。」",
+      "workConnection": "小学校教諭の算数の授業構成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "測り方を見せ合う",
+          "explanation": "二人に最初の帯から順に置いてもらいます。",
+          "benefit": "ずれの場所に気づけます。",
+          "caution": "間違えた子の責任にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "使った帯を比べる",
+          "explanation": "帯を重ねて長さを比べ、その後で机への置き方も比べます。",
+          "benefit": "単位の違いを考えられます。",
+          "caution": "教師が答えを先に言いません。"
+        },
+        {
+          "id": "option-3",
+          "label": "始点を確認する",
+          "explanation": "机のどこを端と見て測り始めたか、指してもらいます。",
+          "benefit": "測る条件に注目できます。",
+          "caution": "他の違いも扱います。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "条件をそろえる",
+      "situation": "学級で帯の長さをそろえると決めました。隙間や重なりについても考えます。",
+      "question": "活動の形は？",
+      "contextExplanation": "操作の意味を理解できるよう、結果だけでなく過程を確かめます。",
+      "insight": "一単位を並べる意味を考える",
+      "perspective": "同じ長さの帯を隙間なく並べると、初めて本数を長さの物差しとして使えます。",
+      "reflectionResponse": "「隙間が一つあるだけで、机のどの部分を数えそこなうんだろう。」",
+      "workConnection": "小学校教諭の教材と活動の準備を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "同じ机を再測定",
+          "explanation": "同じ机で測り直し、最初の本数との違いを話します。",
+          "benefit": "前後の違いが見えます。",
+          "caution": "数合わせの作業にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "隙間のある例を比べる",
+          "explanation": "すき間のある例で、帯に含まれていない部分を示してもらいます。",
+          "benefit": "理由を話しやすいです。",
+          "caution": "実際の操作にも戻します。"
+        },
+        {
+          "id": "option-3",
+          "label": "二人で確かめる",
+          "explanation": "一人が置き、もう一人が端を確認してから交代します。",
+          "benefit": "説明する機会になります。",
+          "caution": "片方だけが作業しないよう見ます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "理解を見取る",
+      "situation": "授業の最後に別の物を測ります。早く終えたかだけでは理解が分かりません。",
+      "question": "何を確かめる？",
+      "contextExplanation": "新しい対象でも単位と測り方を使えるかを見ます。",
+      "insight": "別の物にも測り方を使えるかを見る",
+      "perspective": "別の物を測るときの置き方や図から、同じ単位を繰り返す考え方を使えているかが見えます。",
+      "reflectionResponse": "「答えた数より、最初の一本をどう置いたかに注目したい。」",
+      "workConnection": "小学校教諭の学習状況の把握を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "置き方の理由",
+          "explanation": "隙間を空けない理由を、言葉や帯の動きで示してもらいます。",
+          "benefit": "考え方を確かめられます。",
+          "caution": "言葉以外の説明も認めます。"
+        },
+        {
+          "id": "option-2",
+          "label": "測る前の計画",
+          "explanation": "何を一単位にして、どこから測るかを先に考えてもらいます。",
+          "benefit": "条件への理解が見えます。",
+          "caution": "選択だけで判断しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "記録した図",
+          "explanation": "図の各帯と、実際に測った部分との対応を確かめます。",
+          "benefit": "操作を振り返れます。",
+          "caution": "絵の上手さとは分けます。"
+        }
+      ]
+    }
+  ]
+}

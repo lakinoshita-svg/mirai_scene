@@ -1,0 +1,136 @@
+{
+  "slug": "auto-mechanic-inspection-record",
+  "order": 295,
+  "name": "自動車整備士",
+  "category": "自動車",
+  "entryTitle": "点検の一つずつを、追える記録に。",
+  "description": "整備の実施状況を記録と実物で確かめる。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "自動車整備",
+    "自動車工学"
+  ],
+  "learningIds": [
+    "automotive"
+  ],
+  "learning": "整備技術と記録・説明は、車を使う人との信頼を支えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "自動車整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+    "checkedAt": "2026-11-19",
+    "background": "自動車整備士の仕事を参考にした架空の職場設定です。整備手順と顧客の承諾範囲を守る。危険な再現走行や基準値の推測を求めない。指定工場の完成検査などの最終判断は所定の体制で行う。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "記録の対象をそろえる",
+      "situation": "自動車整備士として所定の点検を行います。記録は実施した内容に基づき、その都度残します。",
+      "question": "記録を支える工夫は？",
+      "contextExplanation": "後でまとめて推測記入せず、車両と点検箇所を結びます。",
+      "insight": "どの車のどの点検かを残す",
+      "perspective": "車両と箇所を対応させ、その都度、実施した内容を記録すると、未実施の空欄と異常のなかった結果を区別できます。",
+      "reflectionResponse": "「空欄を見て「問題なし」と思ったら、まだ点検前かもしれない。」",
+      "workConnection": "自動車整備士の点検整備の記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "車両情報と照合",
+          "explanation": "対象の取り違えを確認します。",
+          "benefit": "別車両への記入を減らせます。",
+          "caution": "箇所と結果も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "実施順に記録",
+          "explanation": "点検と記入を対応させます。",
+          "benefit": "記憶頼みを減らせます。",
+          "caution": "安全な作業を妨げない方法にします。"
+        },
+        {
+          "id": "option-3",
+          "label": "未実施を区別",
+          "explanation": "空欄の意味を明確にします。",
+          "benefit": "残る点検が見えます。",
+          "caution": "未実施を問題なしにしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "測定値が読みにくい",
+      "situation": "記録した値が不鮮明な箇所があります。読み取れない値を推測して転記せず、所定の方法で確認します。",
+      "question": "確認の重点は？",
+      "contextExplanation": "書き直す前に元の測定と対象を確かめます。記録の扱いは工場の手順に従います。",
+      "insight": "読めない数値を確かめ直す",
+      "perspective": "桁の読めない記録は、同じ車両・箇所の元の記録と照合します。根拠が得られなければ再確認の要否を相談します。",
+      "reflectionResponse": "「それらしい数字で埋めず、元の測定に戻れる人になりたい。」",
+      "workConnection": "自動車整備士の点検結果の照合を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "元の測定記録",
+          "explanation": "機器等の情報と合わせます。",
+          "benefit": "値の根拠を探せます。",
+          "caution": "別の測定との混同に注意します。"
+        },
+        {
+          "id": "option-2",
+          "label": "測定した担当",
+          "explanation": "実施条件を確認します。",
+          "benefit": "経緯を追えます。",
+          "caution": "記憶だけで値を確定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "再確認の要否",
+          "explanation": "責任者と手順を確認します。",
+          "benefit": "必要な点検を決められます。",
+          "caution": "安全条件を守って実施します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "作業完了を報告",
+      "situation": "必要な点検・整備と所定の検査を行い、記録を責任者へ渡します。指定工場の完成検査などは権限を持つ者が行います。",
+      "question": "報告の軸は？",
+      "contextExplanation": "一般の整備士と検査権限を持つ担当の役割を混同しません。",
+      "insight": "実施者の記録を検査の担当へ渡す",
+      "perspective": "整備した人の記録は、必要な検査を受けるための情報になります。実施した作業、確認結果、説明事項を区別します。",
+      "reflectionResponse": "「記録の最後に誰が何を確認するのかまでつながっている。」",
+      "workConnection": "自動車整備士の点検整備の報告を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "実施した範囲",
+          "explanation": "項目と結果を対応させます。",
+          "benefit": "完了を確認しやすいです。",
+          "caution": "記録だけで現物確認を省きません。"
+        },
+        {
+          "id": "option-2",
+          "label": "対応した不具合",
+          "explanation": "処置と確認を結びます。",
+          "benefit": "経緯を追えます。",
+          "caution": "残る課題を隠しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "引き継ぐ事項",
+          "explanation": "利用者への説明点を示します。",
+          "benefit": "案内をそろえられます。",
+          "caution": "最終判断は所定の体制に従います。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "municipal-officer-statistics",
+  "order": 283,
+  "name": "地方公務員（市区町村の行政事務）",
+  "category": "公務",
+  "entryTitle": "地域の数字を、読み違えない資料へ。",
+  "description": "自治体の統計を条件とともに整理する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "行政",
+    "政治学",
+    "地域政策"
+  ],
+  "learningIds": [
+    "public-service"
+  ],
+  "learning": "公務では調査や資料作成を通じて、地域の事業を検討します。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "地方公務員（行政事務）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+    "checkedAt": "2026-11-19",
+    "background": "地方公務員（市区町村の行政事務）の仕事を参考にした架空の職場設定です。担当業務としての案内や企画資料を扱う。制度・予算・対応の可否を独断で決定せず、集計方法の差と未決定事項を明示する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "数の意味をそろえる",
+      "situation": "行政事務職として施設利用の資料を作ります。資料によって『利用者数』が延べ人数と実人数に分かれています。",
+      "question": "どう整理する？",
+      "contextExplanation": "延べ人数は同じ人の複数利用を含みます。定義をそろえず比較しません。",
+      "insight": "延べ人数と実人数をそろえて読む",
+      "perspective": "一人が三回来た時、延べ人数は三人分、期間内の実人数は一人です。まずどちらの数かをそろえます。",
+      "reflectionResponse": "「「三人利用」と聞いたら、同じ人が三回来た場合もあるのかな。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の行政資料の整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "定義を一覧にする",
+          "explanation": "数え方を明示します。",
+          "benefit": "比較できる範囲が分かります。",
+          "caution": "名前だけで同じと判断しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "期間をそろえる",
+          "explanation": "対象の月や年度を確認します。",
+          "benefit": "時間の違いを分けられます。",
+          "caution": "期間だけそろえても定義差は残ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "集計元を確認",
+          "explanation": "元データの条件を調べます。",
+          "benefit": "誤解の原因を探せます。",
+          "caution": "個人情報は必要な範囲で扱います。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "見せ方を選ぶ",
+      "situation": "同じ定義のデータがそろいました。地区ごとに人口や施設数が違います。",
+      "question": "比較の軸は？",
+      "contextExplanation": "総数と割合は別の見方です。一つの数値で地域の良し悪しを決めません。",
+      "insight": "施設の規模と人口を添えて比べる",
+      "perspective": "延べ利用数を人口で割った値は、一人あたりに換算した利用回数です。住民のうち何割が利用したかを示すには別の集計が要ります。",
+      "reflectionResponse": "「人口で割ったら全部が利用率になる、と思いかけていた。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の統計の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "総数と条件を示す",
+          "explanation": "規模の情報を併記します。",
+          "benefit": "実際の利用量を見られます。",
+          "caution": "規模の大きい地区が多くなりやすいです。"
+        },
+        {
+          "id": "option-2",
+          "label": "人口あたりの利用数",
+          "explanation": "地区の人口を分母にする時は、利用数が延べか実人数か、地区外からの利用を含むかを示します。",
+          "benefit": "規模の差を考えられます。",
+          "caution": "地区外利用などの条件も残ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "時系列で見る",
+          "explanation": "各地区の変化を追います。",
+          "benefit": "推移を捉えられます。",
+          "caution": "制度や集計方法の違いも確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "数字の限界を伝える",
+      "situation": "資料を会議で説明します。利用が増えた理由はこの統計だけでは分かりません。",
+      "question": "何を添える？",
+      "contextExplanation": "増加を事業効果と直結させず、確認できた事実と推測を分けます。",
+      "insight": "数字の変化と理由を分けて説明する",
+      "perspective": "増加が確認できても、事業による効果か、開館日数など別の条件によるものかは、この集計だけでは決まりません。",
+      "reflectionResponse": "「数字の向きが分かった後に、理由を確かめる問いが始まる。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の政策検討の資料提供を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "集計の注記",
+          "explanation": "定義と対象を残します。",
+          "benefit": "正しく読みやすいです。",
+          "caution": "注記を小さく隠しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "考えられる要因",
+          "explanation": "仮説として複数示します。",
+          "benefit": "次の調査を考えられます。",
+          "caution": "仮説を事実にしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "追加で知りたいこと",
+          "explanation": "利用状況の確認項目を示します。",
+          "benefit": "検討を進められます。",
+          "caution": "不要な個人情報を集めません。"
+        }
+      ]
+    }
+  ]
+}

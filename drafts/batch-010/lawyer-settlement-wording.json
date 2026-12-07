@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-settlement-wording",
+  "order": 296,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "合意したつもりを、同じ意味の文へ。",
+  "description": "話し合いの結果を明確な文書にする。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "弁護士の仕事を参考にした架空の職場設定です。架空の相談で事実・伝聞・推測を整理する。証拠や発言の誘導をせず、秘密を守る。具体的な法的結論・法定期限・勝敗は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "合意の範囲を確認",
+      "situation": "弁護士として依頼者の紛争解決を支えています。相手との話し合いで一定の方向が見えましたが、条件の表現が曖昧です。",
+      "question": "整理の軸は？",
+      "contextExplanation": "依頼者の意思と代理権を確認し、合意済みと検討中を分けます。法的効果は個別に検討します。",
+      "insight": "同じ約束を同じ行動として読めるか確かめる",
+      "perspective": "誰が、何を、いつ行うかに置き換えて読むと、表現は似ていても双方の理解が違う条件を見つけられます。",
+      "reflectionResponse": "「「後日」って、双方が同じ日を想像しているか確かめたい。」",
+      "workConnection": "弁護士の和解内容の検討を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "行うことを具体化",
+          "explanation": "誰が何をするか整理します。",
+          "benefit": "行動のずれを探せます。",
+          "caution": "未合意の義務を足しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "時期を確認",
+          "explanation": "約束の時期と、それが始まる条件を双方の意向と照合します。",
+          "benefit": "実施の見通しを持てます。",
+          "caution": "双方で決めた履行期限と、制度上別に確認する期限を混同しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "残る争点を分ける",
+          "explanation": "解決していない内容を示します。",
+          "benefit": "合意の範囲が明確になります。",
+          "caution": "全て解決したと誤解させません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "文案を説明する",
+      "situation": "依頼者に文案を示すと、「この条項だと、私はいつ何をすることになりますか」と質問が出ました。意味が伝わる形で説明します。",
+      "question": "説明の形は？",
+      "contextExplanation": "署名を急がせず、効果と負担を分かる言葉で伝えます。",
+      "insight": "条項を依頼者の暮らしに置き換える",
+      "perspective": "合意したら自分に何が求められるかを例で示すと、依頼者は文案と希望の違いに気づいて質問できます。",
+      "reflectionResponse": "「署名の前に、自分がすることを自分の言葉で確かめたい。」",
+      "workConnection": "弁護士の依頼者への法的説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "行動の例で示す",
+          "explanation": "合意後の場面を説明します。",
+          "benefit": "影響を想像できます。",
+          "caution": "例だけで効果を限定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "条項ごとに確認",
+          "explanation": "意味を区切って話します。",
+          "benefit": "疑問を出しやすいです。",
+          "caution": "全体の関係も説明します。"
+        },
+        {
+          "id": "option-3",
+          "label": "希望との対応を見る",
+          "explanation": "当初の意向と比べます。",
+          "benefit": "納得できるか考えられます。",
+          "caution": "不利益な点も省略しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "実施へつなぐ",
+      "situation": "双方の確認を経た合意について、依頼者が行うことを整理します。結果を保証する場面ではありません。",
+      "question": "案内の重点は？",
+      "contextExplanation": "文書を渡して終わりにせず、義務と確認先を明確にします。",
+      "insight": "合意の条件を実行できる形にする",
+      "perspective": "合意後の行動と時期を本文に結び、履行を確かめる記録と困った時の相談先を整理します。",
+      "reflectionResponse": "「合意ができた後に迷わず動けるところまで考えるのが面白い。」",
+      "workConnection": "弁護士の合意履行の支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "行動の一覧",
+          "explanation": "内容と時期を結びます。",
+          "benefit": "実施の抜けを減らせます。",
+          "caution": "文書の意味を変えないようにします。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認する記録",
+          "explanation": "実施を示す資料を整理します。",
+          "benefit": "後で経過を確認できます。",
+          "caution": "不要な個人情報を集めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "困った時の連絡",
+          "explanation": "疑問や不履行への相談方法を示します。",
+          "benefit": "独断の対応を避けやすいです。",
+          "caution": "解決を無条件に約束しません。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-town-map",
+  "order": 242,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "見てきた町を、伝わる地図へ。",
+  "description": "地域の観察を授業で整理する。",
+  "cardTheme": "discover",
+  "interests": [
+    "discover"
+  ],
+  "word": "DISCOVER",
+  "color": "#E7F3EB",
+  "ink": "#3D7C62",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-19",
+    "background": "小学校教諭の仕事を参考にした架空の職場設定です。学年ごとの到達基準を断定しない架空の授業。児童の言葉・操作・記録から理解を捉え、一つの発言や作品で能力を判定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "何を地図に残す",
+      "situation": "小学校教諭です。安全に実施した地域見学の記録をまとめます。店、道路、公園など多くの発見があります。",
+      "question": "整理の入口は？",
+      "contextExplanation": "見た物を全て詰めず、学習の目的に沿って特徴を考えます。",
+      "insight": "発見を地図で比べられる形にする",
+      "perspective": "見学の順に並べると道のつながりが、場所の種類で分けると施設の集まりが見えてきます。",
+      "reflectionResponse": "「同じ町のメモでも、並べ方で気づくことが変わりそう。」",
+      "workConnection": "小学校教諭の社会科の教材整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "場所の種類で分ける",
+          "explanation": "店や公園を種類ごとに地図に置きます。",
+          "benefit": "分布の特徴を見られます。",
+          "caution": "分類しにくい場所もあります。"
+        },
+        {
+          "id": "option-2",
+          "label": "歩いた順に並べる",
+          "explanation": "曲がり角と訪ねた順番を手がかりに場所を置きます。",
+          "benefit": "経験と地図を結べます。",
+          "caution": "距離の正確さは別に確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "気づいた違いを集める",
+          "explanation": "二つの通りで見つけた違いを、地図の場所に結びます。",
+          "benefit": "問いを見つけられます。",
+          "caution": "印象だけで地域を決めつけません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "記号をそろえる",
+      "situation": "班ごとに作った地図は記号が異なり、読み取りにくくなっています。",
+      "question": "どう学習につなぐ？",
+      "contextExplanation": "教師が全て描き直すより、他者が読める条件を考える活動にします。",
+      "insight": "別の班にも読める地図を作る",
+      "perspective": "凡例を読む、共通の記号を決める、別の班が試すという方法で、自分たちだけが分かる記号に気づけます。",
+      "reflectionResponse": "「自分たちが当たり前に使う印を、別の班はどう読むだろう。」",
+      "workConnection": "小学校教諭の表現方法の指導を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "凡例を付ける",
+          "explanation": "記号と意味を並べた欄を、地図を見ながら読める場所に置きます。",
+          "benefit": "読む手がかりになります。",
+          "caution": "似た記号が多いと迷います。"
+        },
+        {
+          "id": "option-2",
+          "label": "共通の記号を相談",
+          "explanation": "学級で用いる印を相談し、違う地図でも同じ意味になるようにします。",
+          "benefit": "地図を比べやすくなります。",
+          "caution": "公的な地図記号とは区別して扱います。"
+        },
+        {
+          "id": "option-3",
+          "label": "別の班に読んでもらう",
+          "explanation": "別の班にある場所を探してもらい、迷った印を尋ねます。",
+          "benefit": "伝わりにくさに気づけます。",
+          "caution": "批判だけのやり取りにしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "地図から問いを作る",
+      "situation": "地図を並べると駅の近くに店が多いと気づく子がいました。理由はまだ調べていません。",
+      "question": "どう深める？",
+      "contextExplanation": "見えた分布とその理由は別です。仮説を事実として教えません。",
+      "insight": "分布から確かめたい問いを作る",
+      "perspective": "地図に店が集まって見えることと、その理由は別です。調べる場所、資料、聞く相手を問いに合わせて選びます。",
+      "reflectionResponse": "「駅前に店が多い理由を決める前に、どんな手がかりがあるか知りたい。」",
+      "workConnection": "小学校教諭の学習の問いづくりを扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "別の場所と比べる",
+          "explanation": "同じ範囲を調べた他の通りと比べ、見学場所の偏りも確かめます。",
+          "benefit": "条件の違いを探せます。",
+          "caution": "地図にない店の有無も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "資料で確かめる",
+          "explanation": "地域の資料の時期と地図の範囲をそろえて見ます。",
+          "benefit": "考えの根拠を増やせます。",
+          "caution": "作られた時期を確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "聞きたいことを整理",
+          "explanation": "店の人に、出店場所をどう考えたか尋ねる問いを作ります。",
+          "benefit": "次の調査につながります。",
+          "caution": "訪問や質問は学校で調整します。"
+        }
+      ]
+    }
+  ]
+}

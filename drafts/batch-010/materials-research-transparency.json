@@ -1,0 +1,136 @@
+{
+  "slug": "materials-research-transparency",
+  "order": 248,
+  "name": "材料研究者（高分子）",
+  "category": "研究",
+  "entryTitle": "透明なら、中は見える？",
+  "description": "樹脂の見え方を目的に合わせて評価する。",
+  "cardTheme": "discover",
+  "interests": [
+    "discover"
+  ],
+  "word": "DISCOVER",
+  "color": "#E7F3EB",
+  "ink": "#3D7C62",
+  "estimatedMinutes": 3,
+  "studies": [
+    "材料工学",
+    "化学"
+  ],
+  "learningIds": [
+    "materials"
+  ],
+  "learning": "高分子材料の学びでは、物質の構造と性質、試験による評価を扱います。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "高分子化学技術者",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/308",
+    "checkedAt": "2026-11-19",
+    "background": "材料研究者（高分子）の仕事を参考にした架空の職場設定です。試験条件と試料をそろえ、複数の結果と未確認条件を分ける。危険な実験の手順や数値を出題せず、試験の結果を製品寿命や全用途に一般化しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "見え方の目的",
+      "situation": "樹脂製の窓材を研究しています。依頼は『中身が見えること』ですが、輪郭か色かで必要な性質が異なります。",
+      "question": "何を聞く？",
+      "contextExplanation": "透明という一語だけで評価を決めません。用途と安全条件を先に確認します。",
+      "insight": "何を見分ける窓なのか聞く",
+      "perspective": "中に物があると分かればよい窓と、小さな文字や色まで見たい窓では、同じ透明さでも役立ち方が違います。",
+      "reflectionResponse": "「「透明」という言葉だけで、文字が読めると決めていたかも。」",
+      "workConnection": "材料研究者（高分子）の材料用途の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "見たい対象",
+          "explanation": "物の有無、輪郭、文字など見分ける必要のあるものを尋ねます。",
+          "benefit": "必要な見え方を具体化できます。",
+          "caution": "実物の使用条件も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "見る距離",
+          "explanation": "使う人の目と窓との距離や向きを確かめます。",
+          "benefit": "評価場面を考えられます。",
+          "caution": "角度による違いもあります。"
+        },
+        {
+          "id": "option-3",
+          "label": "照明の条件",
+          "explanation": "照明が窓に映り込む位置や、使う時間帯を聞きます。",
+          "benefit": "反射の影響を検討できます。",
+          "caution": "全ての環境を再現はできません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "試験片を比べる",
+      "situation": "候補材の厚みをそろえた試験片と、実製品に近い厚みの試料を用意しました。安全な手順で比較します。",
+      "question": "比較の軸は？",
+      "contextExplanation": "同じ条件で測ることと、用途に近い条件で見ることを組み合わせます。",
+      "insight": "数値と窓越しの見え方を結ぶ",
+      "perspective": "同じ厚みで材質を比べた結果と、製品に近い厚みで対象を見た結果を書き分けると、用途に戻って考えられます。",
+      "reflectionResponse": "「数値が近い窓でも、小さい文字を通して見ると違うのかな。」",
+      "workConnection": "材料研究者（高分子）の光学的性質の評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "厚みごとの比較",
+          "explanation": "同じ厚みの候補を比べ、製品に近い厚みでの結果も別に記録します。",
+          "benefit": "厚みと材質の影響を分けて考えられます。",
+          "caution": "製品の使用条件でも確認が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "測定値を比べる",
+          "explanation": "合意した光の指標を同じ条件で測ります。",
+          "benefit": "数値で共有できます。",
+          "caution": "数値だけでは見え方を説明しきれません。"
+        },
+        {
+          "id": "option-3",
+          "label": "対象を通して見る",
+          "explanation": "同じ対象を同じ照明・距離から試料越しに見比べます。",
+          "benefit": "用途との関係が見えます。",
+          "caution": "観察者の違いも考えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "採用判断へ渡す",
+      "situation": "透明性の良い候補がありますが、強さや成形のしやすさも別に検討する必要があります。",
+      "question": "どう報告する？",
+      "contextExplanation": "透明性の結果を製品全体の適合性と混同しません。",
+      "insight": "見え方と製品の使いやすさを分ける",
+      "perspective": "よく見えた材料も、必要な強さや形に加工できるかは別の評価です。採用に必要で未確認の点を残します。",
+      "reflectionResponse": "「中身が見えるだけで、その窓が使えるとはまだ言えない。」",
+      "workConnection": "材料研究者（高分子）の材料選定への情報提供を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "性能の一覧",
+          "explanation": "見え方、強さ、作りやすさごとに確認状況を示します。",
+          "benefit": "判断の抜けを探せます。",
+          "caution": "未確認を良好扱いしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "用途別の結果",
+          "explanation": "何をどの条件で見分けられたかを組み合わせて報告します。",
+          "benefit": "使う場面を検討できます。",
+          "caution": "用途外の性能は別に必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "次の検証項目",
+          "explanation": "未確認の性能のうち、使うために先に確かめたいものを示します。",
+          "benefit": "開発の見通しを持てます。",
+          "caution": "追加結果で候補が変わる場合があります。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-supply-order",
+  "order": 171,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "診療を支える備品を、確かにそろえる。",
+  "description": "院内で使う印刷用紙や受付用品の購入事務を考える。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療機関の運営には、窓口だけでなく物品を支える事務もあります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "備品・資材の購入事務を参照。架空施設の受付用紙で薬剤選定や医療器材の仕様決定はしない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "いつもの用紙が足りない",
+      "situation": "あなたは医療事務。受付で使う案内用紙の在庫が少なくなりました。院内の購入手順に沿って必要数を確認します。",
+      "question": "発注前に何を照らす？",
+      "contextExplanation": "少ないと感じただけで大量に買うと、置き場所や様式の改定で余る場合があります。在庫、使用量、納期を整理します。医療に関わる仕様は担当部署の承認を前提にします。",
+      "insight": "物の数を使う予定へつなぐ",
+      "reflectionResponse": "受付を動かす紙一つにも、見えない準備がある。その事務の役割が気になったのかもしれません。",
+      "perspective": "物の数を使う予定へつなぐ",
+      "workConnection": "備品購入事務。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "残数と各部署の保管分を数える",
+          "explanation": "同じ用紙がどこにあるか確認します。",
+          "benefit": "二重発注や見落としを防ぎやすい。",
+          "caution": "数える間の使用も記録します。"
+        },
+        {
+          "id": "option-2",
+          "label": "使用実績と今後の予定を見る",
+          "explanation": "直近の使用量と予定された配布を調べます。",
+          "benefit": "必要量の見通しを立てられる。",
+          "caution": "過去の量がそのまま続くとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "納期と最低発注量を確かめる",
+          "explanation": "取引先の条件を院内手順で照会します。",
+          "benefit": "不足する時期を検討できる。",
+          "caution": "照会だけで注文したことにはしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "似た商品でも同じ？",
+      "situation": "現在の用紙がすぐには届かず、別商品が候補に挙がりました。担当部署で使用できる仕様を確認します。",
+      "question": "比較表には何を載せる？",
+      "contextExplanation": "見た目が似ていても印刷機との適合や必要な欄が違う場合があります。使用部署の確認と承認を経て購入します。価格だけで勝手に置き換えません。",
+      "insight": "用途に合う条件を確認する",
+      "reflectionResponse": "安く早く買うだけでなく、実際に使えるかを確かめる。その責任が気になったのかもしれません。",
+      "perspective": "用途に合う条件を確認する",
+      "workConnection": "仕様照合と購入承認。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "使用機器と寸法を照合する",
+          "explanation": "担当部署と印刷・保管の条件を確認します。",
+          "benefit": "届いても使えない事態を避けやすい。",
+          "caution": "カタログ値だけで適合を決めず必要なら試します。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な印刷内容を確認する",
+          "explanation": "様式と用紙の使い方が合うか確認します。",
+          "benefit": "必要な案内の欠落を探せる。",
+          "caution": "内容の変更は所定の承認が必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "費用と納入時期を並べる",
+          "explanation": "送料等を含む見積もりと納期を比較します。",
+          "benefit": "予算と供給の両面で相談できる。",
+          "caution": "安さで必要条件を削りません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "届いた物を使える在庫へ",
+      "situation": "承認された商品が届きました。あなたは検収と院内の記録を担当します。",
+      "question": "引渡しまで何を確かめる？",
+      "contextExplanation": "注文した内容、実際に届いた物、記録がつながって初めて管理できます。届いた箱を置くだけで完了にせず、使用部署への連絡まで行います。",
+      "insight": "注文から現場まで情報をつなぐ",
+      "reflectionResponse": "買う事務が、現場で使える状態まで続く。その流れが気になったのかもしれません。",
+      "perspective": "注文から現場まで情報をつなぐ",
+      "workConnection": "納品照合・物品管理の事務。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "注文書と現物を照合する",
+          "explanation": "品名、数量、状態を所定の方法で確認します。",
+          "benefit": "違う物や不足に気づきやすい。",
+          "caution": "不一致を独断で受け入れません。"
+        },
+        {
+          "id": "option-2",
+          "label": "保管場所と在庫記録をそろえる",
+          "explanation": "受入数と配置場所を記録します。",
+          "benefit": "必要な時に物を探しやすい。",
+          "caution": "記録後の払い出しも管理します。"
+        },
+        {
+          "id": "option-3",
+          "label": "使用部署へ到着を知らせる",
+          "explanation": "承認された用紙と扱いを共有します。",
+          "benefit": "古い案内との混在を相談できる。",
+          "caution": "不要な用紙の扱いは院内手順で決めます。"
+        }
+      ]
+    }
+  ]
+}

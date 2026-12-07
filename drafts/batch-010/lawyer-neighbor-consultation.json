@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-neighbor-consultation",
+  "order": 298,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "暮らしの困り事を、相談できる形に。",
+  "description": "近隣トラブルの事情と希望を整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "弁護士の仕事を参考にした架空の職場設定です。架空の相談で事実・伝聞・推測を整理する。証拠や発言の誘導をせず、秘密を守る。具体的な法的結論・法定期限・勝敗は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "困っている場面",
+      "situation": "弁護士として近隣の音に関する相談を受けます。依頼の条件等を確認し、危険や緊急の事情があれば適切な機関と連携します。",
+      "question": "聞き取りの軸は？",
+      "contextExplanation": "相手が違法だと即断せず、出来事と生活への影響、本人の希望を分けます。",
+      "insight": "困りごとと望む解決を別々に聞く",
+      "perspective": "聞こえた音、暮らしへの影響、今後も続く近隣関係への希望を分けると、何を確かめるべきかを依頼者と相談できます。",
+      "reflectionResponse": "「音を止めたい気持ちと、今後の関係を大事にしたい気持ちは両方ありそう。」",
+      "workConnection": "弁護士の法律相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "起きる時と場所",
+          "explanation": "状況を具体化します。",
+          "benefit": "確認する範囲が見えます。",
+          "caution": "記憶の曖昧な所も分けます。"
+        },
+        {
+          "id": "option-2",
+          "label": "生活への影響",
+          "explanation": "困っている場面を聞きます。",
+          "benefit": "必要な対応を考えられます。",
+          "caution": "影響をこちらで誇張しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "望む解決",
+          "explanation": "静かさや関係などの希望を聞きます。",
+          "benefit": "方針を相談できます。",
+          "caution": "全て実現できると約束しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "確認の材料を考える",
+      "situation": "事実を整理するため、依頼者が無理なく適法に残せる資料を検討します。",
+      "question": "記録の重点は？",
+      "contextExplanation": "挑発や無断侵入はせず、記録の方法とプライバシーへの配慮を弁護士が確認します。",
+      "insight": "見聞きしたことと推測を記録で分ける",
+      "perspective": "いつどこで聞こえたかは記録できますが、誰が何のために出した音かは別の根拠が要ります。",
+      "reflectionResponse": "「聞こえた音と、音がどこから来たと思ったかを分けて書きたい。」",
+      "workConnection": "弁護士の事実確認の支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "日時と状況のメモ",
+          "explanation": "分かる範囲を継続して残します。",
+          "benefit": "経過を追えます。",
+          "caution": "推測を事実欄に混ぜません。"
+        },
+        {
+          "id": "option-2",
+          "label": "既存の連絡記録",
+          "explanation": "管理者等とのやり取りを整理します。",
+          "benefit": "対応の経緯が分かります。",
+          "caution": "全ての話を裏付けるとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "建物の規約や案内",
+          "explanation": "相談者が持っている管理規約や案内を確認し、音について定めがあるかを見ます。",
+          "benefit": "実際の出来事と、建物で共有している取り決めを照合できます。",
+          "caution": "規約の一文だけで相手の行為の適否を判断しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "進め方を説明する",
+      "situation": "事情を確かめ、相談者が望む暮らし方を聞きました。管理者を通じた連絡や相手との交渉など、状況に応じた進め方を相談します。",
+      "question": "比較の軸は？",
+      "contextExplanation": "費用・時間・関係への影響を説明し、依頼者の意思を確認します。",
+      "insight": "暮らしの希望を基準に進め方を比べる",
+      "perspective": "交渉などの選択肢は、何を求めるか、準備にかかる負担、近隣関係への影響で比較できます。本人の意思を確認します。",
+      "reflectionResponse": "「同じ困りごとでも、どんな関係を続けたいかで選ぶ方法が変わる。」",
+      "workConnection": "弁護士の解決方針の相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "希望との一致",
+          "explanation": "案が何を目指すか示します。",
+          "benefit": "納得を考えられます。",
+          "caution": "期待通りの結果は保証できません。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な準備",
+          "explanation": "資料や手続を説明します。",
+          "benefit": "負担を見通せます。",
+          "caution": "専門的な判断を本人へ丸投げしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "関係への影響",
+          "explanation": "今後の暮らしも含めて話します。",
+          "benefit": "選ぶ理由を整理できます。",
+          "caution": "我慢を一方的に求めません。"
+        }
+      ]
+    }
+  ]
+}

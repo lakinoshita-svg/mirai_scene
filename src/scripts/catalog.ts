@@ -2,6 +2,7 @@ import { sitePath, careerPath } from '../lib/paths';
 import { registerTools } from './webmcp';
 import { filterCatalog } from '../lib/catalogFilter.mjs';
 import { createAsyncCache } from '../lib/asyncCache.mjs';
+import { createTaskQueue } from '../lib/taskQueue.mjs';
 interface Entry { slug: string; name: string; category: string; cardTheme: string; entryTitle: string; description: string; learningIds: string[] }
 document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
   const grid = root.querySelector<HTMLElement>('#career-grid')!;
@@ -36,6 +37,8 @@ document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
   let failed = false;
   let composing = false;
   let searchTimer: ReturnType<typeof setTimeout> | undefined;
+  // 検索し直した場合も同じ取得枠を共有する。復帰時に数百件を同時要求しない。
+  const requestCard = createTaskQueue(6);
   // 最初の9枚以外は必要時に取得。SSRと追加分は同じCareerCardで生成する。
   const cardFor = createAsyncCache(async (slug: string) => {
     const response = await fetch(`${root.dataset.cardBase}${encodeURIComponent(slug)}/`, { cache: 'no-cache', signal: AbortSignal.timeout(10000) });
@@ -54,7 +57,11 @@ document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
     status.textContent = '読み込み中…';
     grid.setAttribute('aria-busy', 'true');
     try {
-      const results = await Promise.allSettled(visible.map(entry => cardFor(entry.slug)));
+      const results = await Promise.allSettled(visible.map(entry => requestCard(() => {
+        // まだ開始していない古い検索の取得は省く。表示中の条件を優先する。
+        if (current !== revision) throw new Error('Catalog render superseded');
+        return cardFor(entry.slug);
+      })));
       const cards = results.flatMap(result => result.status === 'fulfilled' ? [result.value] : []);
       // 古い検索応答で、新しい検索結果を上書きしない。
       if (current !== revision) return;
@@ -105,7 +112,7 @@ document.querySelectorAll<HTMLElement>('[data-catalog]').forEach(root => {
     countLabel.textContent = interest !== 'all' ? `${selectedTheme}につながるひと場面` : category !== 'すべて' ? category : root.dataset.learning ? 'この学びにつながる仕事のひと場面' : 'いろいろな仕事のひと場面';
     void render();
   }
-  // 興味と分野は従来通り排他的。キーワードは選択中の分類と組み合わせる。
+  // 興味と分野は排他的。キーワードは選択中の分類と組み合わせる。
   interestButtons.forEach(button => button.addEventListener('click', () => { interest = button.dataset.interest!; category = defaultCategory; reset(); }));
   categoryButtons.forEach(button => button.addEventListener('click', () => { category = button.dataset.categoryFilter!; interest = 'all'; reset(); }));
   // 日本語変換中は検索を確定せず、確定後に一度だけ更新する。

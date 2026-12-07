@@ -1,0 +1,435 @@
+{
+  "maximumBytes": 409600,
+  "assetCount": 61,
+  "totalBytes": 2644915,
+  "oversized": [],
+  "entries": [
+    {
+      "path": "assets/posterB.webp",
+      "bytes": 375918,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/garmentSeamPattern.webp",
+      "bytes": 255550,
+      "width": 1200,
+      "height": 800,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/architectEntrance.webp",
+      "bytes": 215456,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/pastrySpread.webp",
+      "bytes": 206202,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/cookieBakingVariation.webp",
+      "bytes": 199878,
+      "width": 1200,
+      "height": 800,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/logisticsBox.webp",
+      "bytes": 152858,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/posterA.webp",
+      "bytes": 150792,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/designWorkspace.webp",
+      "bytes": 135014,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/brand/miraiSceneLogo.webp",
+      "bytes": 128876,
+      "width": 2069,
+      "height": 523,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/museumReplicaWashboard.webp",
+      "bytes": 103986,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/peachCakeShape.webp",
+      "bytes": 99356,
+      "width": 1200,
+      "height": 800,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/beautyReference.webp",
+      "bytes": 85810,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/hero/make.webp",
+      "bytes": 82354,
+      "width": 720,
+      "height": 540,
+      "format": "webp"
+    },
+    {
+      "path": "assets/hero/support.webp",
+      "bytes": 79586,
+      "width": 720,
+      "height": 540,
+      "format": "webp"
+    },
+    {
+      "path": "assets/soupServingComparison.webp",
+      "bytes": 74106,
+      "width": 1200,
+      "height": 800,
+      "format": "webp"
+    },
+    {
+      "path": "assets/hero/convey.webp",
+      "bytes": 59988,
+      "width": 720,
+      "height": 405,
+      "format": "webp"
+    },
+    {
+      "path": "assets/scenes/apparelJacketLength.webp",
+      "bytes": 36626,
+      "width": 1536,
+      "height": 1024,
+      "format": "webp"
+    },
+    {
+      "path": "assets/brand/shinronaviLogo.png",
+      "bytes": 23020,
+      "width": 1200,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "assets/interests/discover.svg",
+      "bytes": 23011,
+      "width": 480,
+      "height": 320,
+      "format": "svg"
+    },
+    {
+      "path": "assets/interests/solve.svg",
+      "bytes": 19241,
+      "width": 480,
+      "height": 320,
+      "format": "svg"
+    },
+    {
+      "path": "assets/interests/make.svg",
+      "bytes": 17588,
+      "width": 480,
+      "height": 320,
+      "format": "svg"
+    },
+    {
+      "path": "assets/brand/miraiSceneFavicon.png",
+      "bytes": 14987,
+      "width": 256,
+      "height": 256,
+      "format": "png"
+    },
+    {
+      "path": "assets/interests/support.svg",
+      "bytes": 12665,
+      "width": 480,
+      "height": 320,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/backgroundPc.webp",
+      "bytes": 12190,
+      "width": 1440,
+      "height": 720,
+      "format": "webp"
+    },
+    {
+      "path": "assets/brand/miraiSceneLogo.svg",
+      "bytes": 11582,
+      "width": 2069,
+      "height": 523,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/backgroundSp.webp",
+      "bytes": 11260,
+      "width": 720,
+      "height": 1279,
+      "format": "webp"
+    },
+    {
+      "path": "assets/brand/miraiSceneWordmark.svg",
+      "bytes": 7574,
+      "width": 175,
+      "height": 27,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/note.png",
+      "bytes": 6400,
+      "width": 175,
+      "height": 117,
+      "format": "png"
+    },
+    {
+      "path": "assets/scenes/mobileGuideDetails.svg",
+      "bytes": 2567,
+      "width": 640,
+      "height": 960,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/mobileGuideAtmosphere.svg",
+      "bytes": 2564,
+      "width": 640,
+      "height": 960,
+      "format": "svg"
+    },
+    {
+      "path": "assets/waitingTimeRecords.svg",
+      "bytes": 1796,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/exhibitionSuggestedRoute.svg",
+      "bytes": 1770,
+      "width": 640,
+      "height": 432,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/cartHandleConcepts.svg",
+      "bytes": 1653,
+      "width": 640,
+      "height": 440,
+      "format": "svg"
+    },
+    {
+      "path": "assets/transitConnectionTime.svg",
+      "bytes": 1613,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/physicalTherapyHomeRoute.svg",
+      "bytes": 1587,
+      "width": 960,
+      "height": 576,
+      "format": "svg"
+    },
+    {
+      "path": "assets/materialResultSpread.svg",
+      "bytes": 1586,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/videoCupContinuity.svg",
+      "bytes": 1572,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/networkAccessGroups.svg",
+      "bytes": 1521,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/exhibitionLocationMap.svg",
+      "bytes": 1476,
+      "width": 640,
+      "height": 432,
+      "format": "svg"
+    },
+    {
+      "path": "assets/entryStorageDoor.svg",
+      "bytes": 1453,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/warehouseSimilarCases.svg",
+      "bytes": 1419,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/supermarketShelfLabels.svg",
+      "bytes": 1406,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/surveyorObservationPoints.svg",
+      "bytes": 1399,
+      "width": 960,
+      "height": 576,
+      "format": "svg"
+    },
+    {
+      "path": "assets/windTurbineParts.svg",
+      "bytes": 1368,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/materialsTestConditions.svg",
+      "bytes": 1342,
+      "width": 640,
+      "height": 416,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/emptyResultsConditions.svg",
+      "bytes": 1340,
+      "width": 640,
+      "height": 432,
+      "format": "svg"
+    },
+    {
+      "path": "assets/maintenanceCoverSpace.svg",
+      "bytes": 1307,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/gameRestartDistance.svg",
+      "bytes": 1298,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/shopCardIllustrationFocus.svg",
+      "bytes": 1256,
+      "width": 1200,
+      "height": 760,
+      "format": "svg"
+    },
+    {
+      "path": "assets/cleaningSharedCorridor.svg",
+      "bytes": 1238,
+      "width": 960,
+      "height": 640,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/emptyResultsAllCourses.svg",
+      "bytes": 1222,
+      "width": 640,
+      "height": 432,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/leafletFoldLayout.svg",
+      "bytes": 1208,
+      "width": 640,
+      "height": 400,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/shopCardNameFocus.svg",
+      "bytes": 1198,
+      "width": 1200,
+      "height": 760,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/fractionPaperStrips.svg",
+      "bytes": 1157,
+      "width": 640,
+      "height": 376,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/apronPocketSides.svg",
+      "bytes": 931,
+      "width": 480,
+      "height": 480,
+      "format": "svg"
+    },
+    {
+      "path": "assets/scenes/apronPocketCenter.svg",
+      "bytes": 899,
+      "width": 480,
+      "height": 480,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/button.svg",
+      "bytes": 611,
+      "width": 286,
+      "height": 64,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/circle.svg",
+      "bytes": 326,
+      "width": 36,
+      "height": 36,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/check-background.svg",
+      "bytes": 321,
+      "width": 16,
+      "height": 16,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/check.svg",
+      "bytes": 319,
+      "width": 10,
+      "height": 8,
+      "format": "svg"
+    },
+    {
+      "path": "assets/hero/arrow.svg",
+      "bytes": 318,
+      "width": 10,
+      "height": 17,
+      "format": "svg"
+    }
+  ]
+}

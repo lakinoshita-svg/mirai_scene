@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-story-reading",
+  "order": 196,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "物語の読み方が、いくつもある。",
+  "description": "国語の授業で、登場人物への異なる読みを本文から考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では教科の理解と、子どもの考えを引き出す授業づくりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-18",
+    "background": "授業計画・教材準備・学習状況に応じた指導を参照。物語と発言は架空。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "うれしい？困っている？",
+      "situation": "あなたは小学校教諭。短い物語の「贈り物を受け取り、返事をせず窓を見た」という場面で、子どもの読みが分かれました。",
+      "question": "どう本文へ戻す？",
+      "contextExplanation": "気持ちの読みは一つに限られませんが、どの言葉から考えたかが大切です。すぐ正解を示さず、前後の文章も含めて理由を確かめます。話すのが得意な子だけを扱いません。",
+      "insight": "違う読みの根拠を聞く",
+      "reflectionResponse": "同じ場面から違う気持ちを考えられる。その理由を聞く授業が気になったのかもしれません。",
+      "perspective": "違う読みの根拠を聞く",
+      "workConnection": "国語の読解指導。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "根拠にした言葉を探してもらう",
+          "explanation": "気になった箇所に印を付けてもらいます。",
+          "benefit": "考えと本文を結び付けやすい。",
+          "caution": "印の数で理解を評価しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "前後の場面を読み返す",
+          "explanation": "直前の出来事と後の行動を一緒に見ます。",
+          "benefit": "一文だけで決めない読みにつながる。",
+          "caution": "教師の解釈へ誘導しすぎません。"
+        },
+        {
+          "id": "option-3",
+          "label": "考えを短く書く時間を取る",
+          "explanation": "発言前に自分の理由を整理してもらいます。",
+          "benefit": "声に出しにくい子も考えを持ちやすい。",
+          "caution": "書くことが難しい子には別の表し方も用意します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "意見を聞いて読みが変わる",
+      "situation": "子どもから「友達の理由を聞いて、困っているとも思った」と声が出ました。",
+      "question": "読みの変化をどう扱う？",
+      "contextExplanation": "考えを変えることは、最初が間違いだったという意味ではありません。別の根拠に触れた過程を言葉にします。全員が同じ読みになることだけを目標にしません。",
+      "insight": "考えが動く過程を大切にする",
+      "reflectionResponse": "意見が変わることも学びとして見られる。その捉え方が面白かったのかもしれません。",
+      "perspective": "考えが動く過程を大切にする",
+      "workConnection": "対話を通じた読解の深まり。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "新しく気づいた言葉を聞く",
+          "explanation": "何を聞いて読みが変わったか尋ねます。",
+          "benefit": "変化の理由を共有できる。",
+          "caution": "変わらなかった子を停滞と見なしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "二つの読みを本文と並べる",
+          "explanation": "それぞれの根拠を整理します。",
+          "benefit": "読みの違いを比較できる。",
+          "caution": "根拠のない解釈まで同じ重みで扱いません。"
+        },
+        {
+          "id": "option-3",
+          "label": "今の読みを自分でまとめる",
+          "explanation": "納得した考えを短く表してもらいます。",
+          "benefit": "対話後の理解を確かめられる。",
+          "caution": "教師と同じ答えを求める問いにしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の授業へ何を見る？",
+      "situation": "授業後、話し合いの前と後に子どもが書いた短いメモを読みます。同じ結論にたどり着いても、理由にした本文の言葉や説明の仕方が違います。",
+      "question": "どの視点で次を考える？",
+      "contextExplanation": "結論の一致だけでは、どのように読んだか分かりません。本文との対応や理由の伝え方を見て、次に必要な支援を考えます。一回の記述で能力を固定しません。",
+      "insight": "答えより考え方を見取る",
+      "reflectionResponse": "同じ答えの中にも違う理解がある。その見取りが気になったのかもしれません。",
+      "perspective": "答えより考え方を見取る",
+      "workConnection": "学習状況の把握と授業準備。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "本文とのつながりを見る",
+          "explanation": "理由にどの言葉を使ったか確認します。",
+          "benefit": "根拠を探す支援が必要か考えられる。",
+          "caution": "引用できたことだけで理解済みとはしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "説明が途中になる箇所を見る",
+          "explanation": "考えをつなぐ言葉が必要か検討します。",
+          "benefit": "表現を助ける教材を考えられる。",
+          "caution": "文章の長さだけで評価しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "読みが変わった記録を見る",
+          "explanation": "対話前後の気づきを比べます。",
+          "benefit": "授業のどこが学びにつながったか考えられる。",
+          "caution": "変化だけを高評価にしません。"
+        }
+      ]
+    }
+  ]
+}

@@ -3,14 +3,14 @@
   "reviewType": "twoPassSelfReview",
   "passes": {
     "occupational": {
-      "reviewer": "Codex（自己確認）",
-      "checkedAt": "2026-11-10",
-      "method": "自社原文の該当職種とjob tagの本文を確認し、全60シーンで役割・権限・隣接職種との分担と架空の設定を照合。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "各体験の役割、担当範囲、連携する相手を原稿の参照資料に照合。隣接する職種の分担も確認。"
     },
     "editorial": {
-      "reviewer": "Codex（同一担当の二巡目の自己確認）",
-      "checkedAt": "2026-11-10",
-      "method": "全20体験を通読し、60シーンのつながり、180案の説明・利点・懸念、共通解説と振り返りの対応を再読。画像の条件・比率・説明との対応も確認。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "全3場面を順に精読し、問い、各案の行動・説明・期待できる点・懸念点、振り返りが場面の条件に対応するか確認。"
     }
   },
   "limitations": [
@@ -41,7 +41,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "経過・生活・心配という異なる入口で、いずれも必要な問診を省略しない。"
+            "reason": "緊急性の確認後に時系列・生活上の支障・心配を聞き、問診だけで病名を決めない。"
           },
           "optionChecks": [
             {
@@ -74,7 +74,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案で目的と負担を説明する条件を明記し、入口だけを選ばせる。"
+            "reason": "追加検査の目的・負担・結果説明の予定は全案で扱い、説明の入口を選べる。"
           },
           "optionChecks": [
             {
@@ -107,7 +107,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の選択と独立した説明後の共通場面。受診目安そのものは出題しない。"
+            "reason": "教え返し・生活上の障害・メモで患者が帰宅後の行動を把握できるか確かめる。"
           },
           "optionChecks": [
             {
@@ -131,7 +131,7 @@
     },
     {
       "slug": "nurse-rest-environment",
-      "sha256": "f1a80d6f83463575dfc2f01fd6af0caa9840f28d869574595a3b6696b71d57cb",
+      "sha256": "a26bcfd5048af63544f9cefad8a92773e39d9f43d07305dbb879e7ae087ccd9c",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/156",
         "docs/editorial/company-career-material.txt：12 看護師：療養上の支援・診療の補助に直接対応。",
@@ -151,7 +151,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は原因の断定ではなく情報収集の入口。"
+            "reason": "痛みや状態の確認に加え、休めなかった時間・習慣・不安を聞く。"
           },
           "optionChecks": [
             {
@@ -184,7 +184,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "照明・カーテン・訪室説明という異なる工夫に共通の安全条件を設定。"
+            "reason": "本人の希望、観察、他の患者の安全の範囲で光や夜間訪室について相談する。"
           },
           "optionChecks": [
             {
@@ -217,13 +217,13 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "各案は記録の重点であり、必須記録を省く選択ではない。"
+            "reason": "本人の発言と観察を分けて記録し、一晩の反応を介入の効果と断定しない。"
           },
           "optionChecks": [
             {
               "optionId": "option-1",
               "status": "pass",
-              "reason": "見ていない時間を睡眠と推定しない。"
+              "reason": "「本人の言葉と観察を分けて書く」で扱う行動：本人の発言と、訪室時に確認できた様子を区別します。 期待できる点：患者がどう感じたかと、看護師がその場で見たことを、次の看護師に引き継げます。 確認が残る点：観察できなかった時間の様子まで書き足しません。"
             },
             {
               "optionId": "option-2",
@@ -261,7 +261,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "不明な併用薬の確認を全案で継続し、危険な自己判断を選択肢にしない。"
+            "reason": "薬名が不明な間は確認を進め、手帳・包装・入手先を手掛かりに併用薬を照合する。"
           },
           "optionChecks": [
             {
@@ -294,7 +294,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "照会完了を全ルート共通の場面として明記。"
+            "reason": "処方内容を変えず資料・生活の予定・本人の言葉で服薬説明を確認する。"
           },
           "optionChecks": [
             {
@@ -327,7 +327,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "案ごとに連絡経路・相談材料・疑問の言語化を分ける。"
+            "reason": "相談方法・伝える内容・疑問を整理し、情報が不十分でも相談できることを保つ。"
           },
           "optionChecks": [
             {
@@ -371,7 +371,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "体調・時間・服の準備を状況で提示し、全案が実行できる。"
+            "reason": "選べる服を示す、予定や気分を聞くという本人中心の介護になっている。"
           },
           "optionChecks": [
             {
@@ -404,7 +404,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "選ぶ対象を活動の成果でなく本人の過ごし方に置く。"
+            "reason": "活動を見たいという意思を尊重し、見学の場所・会話・別の過ごし方を選べる。"
           },
           "optionChecks": [
             {
@@ -437,7 +437,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "朝と午後の出来事をどの案でも起こり得る形で接続。"
+            "reason": "一日の服と活動の選び方を本人の恒常的な好みと決めず記録する。"
           },
           "optionChecks": [
             {
@@ -481,7 +481,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "必要な事務確認を共通前提にし、伝達方法を選ぶ。"
+            "reason": "初診の受付・健康保険の資格・院内案内を扱い、体調相談は看護師につなぐ。"
           },
           "optionChecks": [
             {
@@ -514,7 +514,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "照会用情報の整理で、診療内容や算定ルールの正解当てにしない。"
+            "reason": "診療と会計の不一致箇所・反映時点・質問を整理し、医療職へ確認する。"
           },
           "optionChecks": [
             {
@@ -547,7 +547,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "第二シーンのどの照会方法でも成立する確認中の場面。"
+            "reason": "会計終了を約束せず、待機場所・呼出方法・次の連絡を示す。"
           },
           "optionChecks": [
             {
@@ -571,7 +571,7 @@
     },
     {
       "slug": "materials-research-test-conditions",
-      "sha256": "3b3116467524549eb8ed9d89ae2d0eabf18b121d4a4d9a141b000c46aa5382c5",
+      "sha256": "d21f20ea46cd45e78f7633e3290793a780dee9f6b04eab202b33d299c58f3193",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/308",
         "docs/editorial/company-career-material.txt：直接の項目なし。11 スポーツ用品研究者は用途が限定された関連職であり、高分子材料研究全般の根拠にはしない。",
@@ -591,7 +591,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "厚さ・反復・記録の異なる入口で、材料の優劣を問わない。"
+            "reason": "XとYでは厚さと材料が異なり各一枚のため、同じ厚さと複数試料を計画する。"
           },
           "optionChecks": [
             {
@@ -624,7 +624,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "条件統一はチーム共通の進展として明記し、第一シーンの選択に依存させない。"
+            "reason": "離れた測定値を残して試料と測定の記録を照合し、事前に条件を決めて追試する。"
           },
           "optionChecks": [
             {
@@ -657,7 +657,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案が同じ研究結果を異なる順序で報告し、優位性の断定を避ける。"
+            "reason": "確かめた温度での曲がりにくさを報告し、強度や長期耐久性まで広げない。"
           },
           "optionChecks": [
             {
@@ -701,7 +701,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は要件調査の重点で、必要な荷重条件の確認を共通にする。"
+            "reason": "カートの通路・荷物・作業者を調べ、寸法や用途を設計条件にする。"
           },
           "optionChecks": [
             {
@@ -734,7 +734,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同条件の比較と事前安全確認を前提に、形の好みの正解当てを避ける。"
+            "reason": "同じ経路・荷重で横棒と縦棒を試し、姿勢・旋回・作業者の感想を見る。"
           },
           "optionChecks": [
             {
@@ -767,7 +767,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "二案の採用結果を固定せず、どの前の選択でも成立。"
+            "reason": "二案の試験範囲と製作・耐久の未確認点を分けて製造側と協議する。"
           },
           "optionChecks": [
             {
@@ -811,7 +811,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案は記憶からの聴取で、安全確保の遅延を選ばせない。"
+            "reason": "異音を危険な走行で再現させず、場面・音・時期を聞く。"
           },
           "optionChecks": [
             {
@@ -844,7 +844,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "結果がない場面で独断の帰庫・部品交換を選択肢にしない。"
+            "reason": "再現しないことを正常とせず、利用者の条件と点検範囲を照らす。"
           },
           "optionChecks": [
             {
@@ -877,7 +877,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案で説明項目と了承を共通にし、強引な受注を正解にしない。"
+            "reason": "追加点検の理由、作業範囲、期間・費用の見通しを伝え承諾を得る。"
           },
           "optionChecks": [
             {
@@ -921,7 +921,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "棚不足に直接つながる三つの聞き取り軸を提示。"
+            "reason": "採用を決める店に棚の目的・客層・補充条件を聞く。"
           },
           "optionChecks": [
             {
@@ -954,7 +954,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全て会社が提供可能な条件として記載し、独断の値引きや納期確約をしない。"
+            "reason": "少量、味を一つ、一店舗の違いは負担と検証範囲の違いである。"
           },
           "optionChecks": [
             {
@@ -987,7 +987,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "導入方法を特定せず、合意した試行という共通の次場面にする。"
+            "reason": "販売数を欠品・陳列・在庫の条件と合わせ、需要や効果を断定しない。"
           },
           "optionChecks": [
             {
@@ -1011,7 +1011,7 @@
     },
     {
       "slug": "it-sales-workflow-proposal",
-      "sha256": "65fd09928bc40cac17746914bc94a2f99cf58b75d4a68753600024031bd790de",
+      "sha256": "95ed9d43c4e61a4ec8747e343319aeb442d3b9764b67443e133c2cb56b2b18e6",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/452",
         "docs/editorial/company-career-material.txt：直接の項目なし。1 システムエンジニアは協働する関連職であり、営業と開発の役割を分ける。",
@@ -1031,7 +1031,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案とも顧客業務理解であり、実装案の独断にならない。"
+            "reason": "自動化の相談を申請の実例・役割・例外から具体化する。"
           },
           "optionChecks": [
             {
@@ -1064,23 +1064,23 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "費用や実現性を状況でそろえ、各案の達成範囲を明確化。"
+            "reason": "通知・限定部署・既存設定は技術と予算を確認した案として比較する。"
           },
           "optionChecks": [
             {
               "optionId": "option-1",
               "status": "pass",
-              "reason": "通知導入を全面自動化としない。"
+              "reason": "「通知機能の先行導入を軸にする」で扱う行動：申請の見落としを早く減らす目的と、残る手作業を示します。 期待できる点：狙う課題と導入範囲を説明しやすくなります。 確認が残る点：通知が増えすぎない運用が必要で、承認の遅れ全ては解消しません。"
             },
             {
               "optionId": "option-2",
               "status": "pass",
-              "reason": "試行部署からの一般化を限定する。"
+              "reason": "「一部署での一連の試行を軸にする」で扱う行動：限られた部署で流れを試し、運用上の課題を確認する案を示します。 期待できる点：機能が組み合わさったときの使い方を確かめられます。 確認が残る点：別部署にもそのまま合うとは限らず、全社導入は別に検討します。"
             },
             {
               "optionId": "option-3",
               "status": "pass",
-              "reason": "既存機能で全課題を解決するとしない。"
+              "reason": "「既存ツールの設定整理を軸にする」で扱う行動：現在使える機能の活用と、必要なルール整理を提案します。 期待できる点：新しい製品へ移る負担を抑えられる可能性があります。 確認が残る点：既存ツールの制約が残るため、解決できない点も明示します。"
             }
           ]
         },
@@ -1097,7 +1097,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "第二シーンのどの提案でも成立する契約前の情報整理。"
+            "reason": "営業が開発を約束せず、対象・対象外・未決を双方に確かめる。"
           },
           "optionChecks": [
             {
@@ -1141,7 +1141,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は条件の背景を聞く方法で、希望を削る圧力にしない。"
+            "reason": "駅からの近さ・広さ・費用の背景を暮らしから聞く。"
           },
           "optionChecks": [
             {
@@ -1174,7 +1174,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "A/Bの優劣ではなく比較方法を問い、どの案も両方を扱う。"
+            "reason": "二物件を同じ観点で内見し、現地での観察と未確認条件を区別する。"
           },
           "optionChecks": [
             {
@@ -1207,7 +1207,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "本人の検討を支え、架空の締切や希少性を使わない。"
+            "reason": "募集状況を伝えて検討を支え、重要事項説明は宅地建物取引士の役割とする。"
           },
           "optionChecks": [
             {
@@ -1251,7 +1251,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "1万+2万=3万の計算は正しいが、それを照合の完了条件にしない。"
+            "reason": "一万円と二万円の合計と入金三万円の一致のみで消し込まず、名義と請求の内訳を確認する。"
           },
           "optionChecks": [
             {
@@ -1284,7 +1284,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "架空の残高差を扱い、調整用の架空仕訳を選択肢にしない。"
+            "reason": "月末の帳簿と明細の締め時点・未処理項目・照合済み記録を区別する。"
           },
           "optionChecks": [
             {
@@ -1317,7 +1317,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "確認完了を装わず、継続中の二件を全案に含める。"
+            "reason": "未確認二件の担当・期限と根拠の保存先を、権限のある経理担当へ渡す。"
           },
           "optionChecks": [
             {
@@ -1341,7 +1341,7 @@
     },
     {
       "slug": "hr-new-employee-orientation",
-      "sha256": "fb9324aa8040062aa1a6f039f29912455b9633131b6542cb75d6411fb3b87794",
+      "sha256": "928dc93b7b9b61ead6ad78f9fae78fc765eeca12aa1241618bc8045a30607676",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/432",
         "docs/editorial/company-career-material.txt：直接の項目なし。経理や秘書の原文で人事の職務全体を代用しない。",
@@ -1361,7 +1361,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は情報整理の軸で、必須説明を減らす選択ではない。"
+            "reason": "法令・社内の必須項目を確保し、使う時期・困る場面・相談先から案内を組む。"
           },
           "optionChecks": [
             {
@@ -1394,7 +1394,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "質問なしを理解不足とも理解済みとも決め付けない。"
+            "reason": "無質問を理解と決めず、架空事例・匿名の疑問・話し合いで研修を確かめる。"
           },
           "optionChecks": [
             {
@@ -1427,7 +1427,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "一か月の別場面でどの前の選択にも依存しない。"
+            "reason": "申請先の迷いを本人・窓口・配属先の運用から探る。"
           },
           "optionChecks": [
             {
@@ -1471,7 +1471,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "本人確認を共通前提とし、機密確認の具体的な回避方法は扱わない。"
+            "reason": "本人確認と規定に沿って引越しで必要な届出を特定する。"
           },
           "optionChecks": [
             {
@@ -1504,7 +1504,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "確認省略を選択肢にせず、適切な案内の違いを扱う。"
+            "reason": "追加確認で未完了の場合に、必要書類・利用可能な方法・次の受付を案内する。"
           },
           "optionChecks": [
             {
@@ -1537,7 +1537,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "案ごとに希望・情報・機会を分け、商品判断を出題しない。"
+            "reason": "預金相談は本人の同意と目的を引き継ぎ、申込みと扱わない。"
           },
           "optionChecks": [
             {
@@ -1561,7 +1561,7 @@
     },
     {
       "slug": "lawyer-consultation-facts",
-      "sha256": "1c8a9c703151da5980eea78ed51ecba223cbf9fb3e1332dd5bebe4f0816869d8",
+      "sha256": "146ffd96bb3e0973111aa4e4159c8c2c06573e598a9c35275bd4baa11fd73725",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
         "docs/editorial/company-career-material.txt：7 弁護士：相談・交渉・裁判による支援に直接対応。",
@@ -1581,7 +1581,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は聴取の重点。責任の結論を選ぶ問題にしない。"
+            "reason": "納品の遅れを聞き、注文経緯・文書・希望を区別して責任を断定しない。"
           },
           "optionChecks": [
             {
@@ -1614,7 +1614,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "相談者の希望を否定せず、根拠と認識を区別して検討する。"
+            "reason": "条件付きのメールを前後の記録・本人の認識と照合し、不明を残す。"
           },
           "optionChecks": [
             {
@@ -1647,23 +1647,23 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "法的検討は専門家が行う共通前提。利用者は説明方法だけを選ぶ。"
+            "reason": "検討済みの案を目的・負担・流れから説明する問いにそろえた。"
           },
           "optionChecks": [
             {
               "optionId": "option-1",
               "status": "pass",
-              "reason": "比較表で意思を代行しない。"
+              "reason": "「対応案の目的と負担を並べる」で扱う行動：各案で目指すことと、費用や時間など検討すべき条件をまとめます。 期待できる点：違いを比較しながら相談できます。 確認が残る点：数字にできない希望もあり、表だけで本人の意思を決めません。"
             },
             {
               "optionId": "option-2",
               "status": "pass",
-              "reason": "希望適合と成果保証を区別。"
+              "reason": "「本人の希望との関係を説明する」で扱う行動：早く区切りたいなどの希望に、各案がどう関係するかを伝えます。 期待できる点：自分の目的に沿って考えやすくなります。 確認が残る点：希望に近い案でも、不確実な点や負担を省きません。"
             },
             {
               "optionId": "option-3",
               "status": "pass",
-              "reason": "手順の見通しを相手行動の確約にしない。"
+              "reason": "「次に起こり得る流れを示す」で扱う行動：取り得る対応の流れと、状況により再検討する点を説明します。 期待できる点：進めた後に何を相談するか見通しを持てます。 確認が残る点：相手の対応や期間は確定していないことを伝えます。"
             }
           ]
         }
@@ -1671,7 +1671,7 @@
     },
     {
       "slug": "aircraft-mechanic-maintenance-handover",
-      "sha256": "b08b51c20b2c35a98f3a206cb8ff091bd0328ecd854b6408f0c6c7e03e09549c",
+      "sha256": "161e4eecab40c6d4e0589ecc1a81bbe7a9ff716efc1c3ce826acee2a9290e8f5",
       "sources": [
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
         "docs/editorial/company-career-material.txt：3 航空整備士：機体・装備の点検整備に直接対応。",
@@ -1691,7 +1691,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全て必須確認の整理軸。手順を自己流に最適化する教材にしない。"
+            "reason": "見た目が似た機体でも対象・指示・整備資料の適用を照合する。"
           },
           "optionChecks": [
             {
@@ -1724,7 +1724,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案を自由な代替手順でなく説明順序として定義。"
+            "reason": "交代時の必須事項を保ち、未完了・済・現物の状態を確認する。"
           },
           "optionChecks": [
             {
@@ -1757,7 +1757,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案で報告・規定遵守を前提にし、運航可否を選ばせない。"
+            "reason": "読めない記載を完了扱いせず、権限を持つ責任者へ確認材料を報告する。"
           },
           "optionChecks": [
             {
@@ -1801,7 +1801,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "使う人・印象・手入れの異なる調査軸を衣服設計へ結ぶ。"
+            "reason": "書店の働き方・印象・洗濯の条件をエプロンのデザインへつなぐ。"
           },
           "optionChecks": [
             {
@@ -1834,7 +1834,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同じ素材・道具など比較条件を明示し、画像だけで最適案を選ばせない。"
+            "reason": "試着する二案の中央と左右のポケットを同じ道具・動作で比較する。"
           },
           "optionChecks": [
             {
@@ -1867,7 +1867,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "採用案を固定せず、方向決定をチーム共通の進展にする。"
+            "reason": "デザインの意図と試着結果をパタンナー・縫製側に渡す。"
           },
           "optionChecks": [
             {
@@ -1911,7 +1911,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "数学の条件は同じ全体・等分で固定。教師の支援方法を選ぶ設問。"
+            "reason": "同じ全体の二等分と三等分を比べ、分母が大きいほど一つ分が短い条件が明確。"
           },
           "optionChecks": [
             {
@@ -1944,7 +1944,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全案で共通の教材と個別支援の余地を用意。"
+            "reason": "異なる手掛かりで児童が考えを示せるようにし固定的な能力班にしない。"
           },
           "optionChecks": [
             {
@@ -1977,7 +1977,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別の図でも全体の大きさと等分を明示して数学上の条件を保持。"
+            "reason": "正答だけで理由の理解を判断せず、図・説明・疑問を次の授業へ渡す。"
           },
           "optionChecks": [
             {
@@ -2021,7 +2021,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "住民の知識不足と決め付けず、正式ルールへ接続する。"
+            "reason": "ごみの品目・地区・案内を市の正式情報と照合する。"
           },
           "optionChecks": [
             {
@@ -2054,7 +2054,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "三案は正式情報の案内設計で、行政職員がルールを独断で変更しない。"
+            "reason": "回収ルールは所与として紙・Web・窓口を整える。"
           },
           "optionChecks": [
             {
@@ -2087,7 +2087,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の案の採用を固定せず、部署での試行を共通場面にする。"
+            "reason": "相談件数の減少と理解を区別し利用手段ごとの声を拾う。"
           },
           "optionChecks": [
             {
@@ -2131,7 +2131,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "体調確認を三択にせず共通前提にし、希望の聴取を扱う。"
+            "reason": "初心者の目的・経験・不安を体調確認と併せて聞く。"
           },
           "optionChecks": [
             {
@@ -2164,7 +2164,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全体を停止し安全確認済みの状況で、指導の伝達方法を問う。"
+            "reason": "見える位置・区切り・迷った順の違いを使って説明する。"
           },
           "optionChecks": [
             {
@@ -2197,7 +2197,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "どの前の指導方法でも成立する体験後の振り返り。"
+            "reason": "体調と感想を確かめ、継続申込みを急がせない。"
           },
           "optionChecks": [
             {

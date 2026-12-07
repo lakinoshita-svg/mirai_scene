@@ -24,11 +24,11 @@
   "learning": "物流管理や業務設計を学ぶと、通常の出荷だけでなく返品の流れも整理できます。",
   "reviewStatus": "editorial-draft",
   "reference": {
-    "title": "出荷・受荷事務",
-    "publisher": "厚生労働省 job tag",
-    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/542",
-    "checkedAt": "2026-11-10",
-    "background": "商品の受け入れ・保管・発送に関する情報や書類を管理します。物流に関わる事務業務を参考にしています。"
+    "title": "ロジスティクス分野 職業能力評価基準",
+    "publisher": "厚生労働省",
+    "url": "https://www.mhlw.go.jp/stf/newpage_08922.html",
+    "checkedAt": "2026-11-24",
+    "background": "倉庫内作業の計画・改善を扱う職業能力評価基準を参照。受入・返品の情報と在庫管理はjob tag『出荷・受荷事務』（542）で補完し、返品の流れを現場と整える物流プランナーの場面として構成。商品、管理表、試行条件は架空です。"
   },
   "scenes": [
     {

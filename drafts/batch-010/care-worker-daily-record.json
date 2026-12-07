@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-daily-record",
+  "order": 269,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "「いつもと違う」を、伝わる記録へ。",
+  "description": "生活の観察を介護チームへつなぐ。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "見たことを分ける",
+      "situation": "介護福祉士です。利用者がいつもより会話を短く切り上げました。急な体調異変は所定の手順で報告し、ここでは日常記録を整えます。",
+      "question": "何を残す？",
+      "contextExplanation": "『機嫌が悪い』などの解釈だけで書かず、観察した事実と本人の言葉を分けます。",
+      "insight": "言葉と観察を分けて記録する",
+      "perspective": "話が短かったことは観察できますが、機嫌はその行動だけでは分かりません。本人の発言があれば分けて残します。",
+      "reflectionResponse": "「「いつもと違った」と書くなら、何を見たのかまで伝えたい。」",
+      "workConnection": "介護福祉士の介護記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "本人の言葉",
+          "explanation": "話した内容を必要な範囲で残します。",
+          "benefit": "意向を共有できます。",
+          "caution": "一言を全体の気持ちとしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "時間と場面",
+          "explanation": "会話の状況を記します。",
+          "benefit": "前後を比べられます。",
+          "caution": "時刻だけでは理由は分かりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "普段との違い",
+          "explanation": "会話を終えたタイミングなど、比べられる行動で示します。",
+          "benefit": "変化を伝えやすいです。",
+          "caution": "普段という基準も確かめます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "別の記録と合わせる",
+      "situation": "チームでは食事や活動の記録もあります。必要な情報を権限内で共有します。",
+      "question": "確認の軸は？",
+      "contextExplanation": "介護福祉士だけで病気や気持ちを診断せず、必要な職種と連携します。",
+      "insight": "他の場面を並べて変化を見る",
+      "perspective": "会話、食事、活動の記録を時間や環境で並べると、次に確認したいことが見えます。同時に起きたことだけで原因は決まりません。",
+      "reflectionResponse": "「同じ日の別の記録に、聞き直すきっかけがあるかも。」",
+      "workConnection": "介護福祉士の多職種との情報共有を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "同じ時間帯",
+          "explanation": "同じ日の前後に、本人と周囲の状況がどう変わったかを並べます。",
+          "benefit": "状況の流れを追えます。",
+          "caution": "時刻が近いだけで因果関係は言えません。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人の希望",
+          "explanation": "各場面での意向を確認します。",
+          "benefit": "支援を合わせやすいです。",
+          "caution": "日による変化を認めます。"
+        },
+        {
+          "id": "option-3",
+          "label": "環境の違い",
+          "explanation": "人や場所の条件を見ます。",
+          "benefit": "負担の可能性を考えられます。",
+          "caution": "環境だけを原因にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の支援へ渡す",
+      "situation": "本人への確認とチームの検討を踏まえ、次に見る点を決めます。",
+      "question": "引き継ぐ内容は？",
+      "contextExplanation": "記録を増やすだけでなく、支援に必要な問いを明確にします。",
+      "insight": "次に誰が何を確かめるかを渡す",
+      "perspective": "本人の希望と次に見る具体的な場面を組にすると、次の職員が同じ思い込みを引き継がずに関われます。",
+      "reflectionResponse": "「自分の印象を残すより、次の人が本人に聞ける記録にしたい。」",
+      "workConnection": "介護福祉士の継続的な介護支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "本人が望む関わり",
+          "explanation": "確認した希望を伝えます。",
+          "benefit": "対応をそろえられます。",
+          "caution": "次の場面でも意思を確かめます。"
+        },
+        {
+          "id": "option-2",
+          "label": "観察する状況",
+          "explanation": "静かな場所で話す時など、何をどこで確かめるかを伝えます。",
+          "benefit": "記録を比較できます。",
+          "caution": "対象外の異変も見逃しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "相談が必要な条件",
+          "explanation": "チームの方針を共有します。",
+          "benefit": "迷った時に連携できます。",
+          "caution": "緊急対応を遅らせる基準にしません。"
+        }
+      ]
+    }
+  ]
+}

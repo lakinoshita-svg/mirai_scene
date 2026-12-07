@@ -4,14 +4,14 @@
   "compiledAt": "2026-11-10",
   "passes": {
     "occupational": {
-      "reviewer": "Codex（制作担当の記録を照合）",
-      "checkedAt": "2026-11-10",
-      "method": "制作担当が残した全30シーンの職種・業務の確認理由を集約し、原稿ハッシュと照合。日付は記録照合日。本文の新規閲覧日や実務監修日ではない。原資料の本文確認日は各出典記録の2026-11-05。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "各体験の役割、担当範囲、連携する相手を原稿の参照資料に照合。隣接する職種の分担も確認。"
     },
     "editorial": {
-      "reviewer": "Codex（制作担当の記録を照合）",
-      "checkedAt": "2026-11-10",
-      "method": "全30シーン・90案の原記録を省略せず集約し、対象原稿・シーン・回答IDと照合。判定理由は制作担当の記録を保持し、新たな独立レビューとは扱わない。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "全3場面を順に精読し、問い、各案の行動・説明・期待できる点・懸念点、振り返りが場面の条件に対応するか確認。"
     }
   },
   "limitations": [
@@ -75,8 +75,8 @@
     {
       "slug": "architect-site-verification",
       "sources": [
-        "docs/editorial/company-career-material.txt：第4章 建築士",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/20",
+        "docs/editorial/company-career-material.txt：第4章 建築士",
         "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr_000019.html",
         "https://www.mlit.go.jp/common/000048580.pdf"
       ],
@@ -89,7 +89,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "未施工、使用保留、現品ラベル・納品書・メーカー資料という共通条件がある。現品と納品書、設計の指定、品番の性質という三つの照合の入口があり、全案で必要資料を併用する。"
+            "reason": "現品納品書・設計指定の決定記録・メーカー仕様の三方向で床材を照合。使用停止を共有し、品番の違いを即不適合や代替承認としない工事監理の場面。"
           },
           "optionChecks": [
             {
@@ -122,7 +122,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "壁を閉じる前という確認時期を選択前に提示。日程、対象箇所、記録内容の三案は確認計画を具体化する同じ段階で、どれかだけで完了させない。"
+            "reason": "断熱材が隠れる前に時期・位置・記録を計画する。施工指揮とは分け、現場と書類の組合せで照合し、図面の印や写真だけを確認完了としない。"
           },
           "optionChecks": [
             {
@@ -155,7 +155,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の選択に依存しない共通例。位置が不明な写真を推測で確認済みにせず、根拠対応・項目別結果・追加確認計画という報告準備の入口を比較できる。"
+            "reason": "図面写真の位置対応・項目別結果・未確認の確認計画を整理する。途中報告で確認済みと未確認を区別し、予定を立てたことを実施済みとしない。"
           },
           "optionChecks": [
             {
@@ -187,8 +187,8 @@
     {
       "slug": "childcare-picture-book-voices",
       "sources": [
-        "docs/editorial/company-career-material.txt：第17章 保育士",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/131",
+        "docs/editorial/company-career-material.txt：第17章 保育士",
         "https://www.mhlw.go.jp/web/t_doc?dataId=00010450"
       ],
       "scenes": [
@@ -205,7 +205,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "もう一度読める時間と見える位置を選択前に示す。三案は言葉の間、絵への応答、物語の流れという読み方の違いで、全員への発言強制や感情の断定がない。"
+            "reason": "繰返しの言葉・小さな絵・物語の流れを楽しむ子の違いを受け止める。発声を参加条件にせず、保育指針の言葉の響きと絵本を楽しむ内容に対応。"
           },
           "optionChecks": [
             {
@@ -238,7 +238,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "本文が理由を明示しない設定を選択前に提示。別場面で前シーンの選択に依存しない。言葉の受容、注目箇所、続きの想像の三つを、解答を強制しない同じ関わり段階にそろえる。"
+            "reason": "本文に理由がないという共通条件の下で、二つの想像の受容・注目部分・続きの想像を聞く。読解の正答や想像の根拠を強制せず、保育士の関わりとして成立。"
           },
           "optionChecks": [
             {
@@ -271,7 +271,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "笑ったことと自分でページを開いたことは観察事実、楽しんだ内容は未確認と分離。ページ、活動形態、日をまたぐ継続という三軸で、記録と推測を混同しない。"
+            "reason": "発言のない子の笑顔と自発的なページ操作を観察事実として扱い、ページ・集団と個別・別日の三方向で継続観察する。気持ちや性格を断定せず、見ていない動作も補わない。"
           },
           "optionChecks": [
             {
@@ -298,8 +298,8 @@
     {
       "slug": "beauty-growing-hair-consultation",
       "sources": [
-        "docs/editorial/company-career-material.txt：第8章 美容師",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+        "docs/editorial/company-career-material.txt：第8章 美容師"
       ],
       "scenes": [
         {
@@ -315,7 +315,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "伸ばす希望と仕事で結ぶ条件を提示し、まだ切っていない段階に統一。今の困りごと、結ぶ機能、将来の長さの優先度という異なる聞き取りから、全案で実物の確認と合意へつなげる。"
+            "reason": "毛先の不満・結ぶ条件・伸ばす目標から希望を聞き、全案で実際の髪と切る位置を共有して施術前に合意する。少しだけという量を一律に決めない。"
           },
           "optionChecks": [
             {
@@ -348,7 +348,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別の相談例と明記し、乾いた髪と結ぶ様子を見られる条件を提示。結んで確認、下ろして確認、残す範囲を分ける提案で、合意前の切断や見た目の保証がない。"
+            "reason": "顔まわりを短くし全部まとめたいという希望を、結んだ状態・下ろした範囲・残す部分の三方向で具体化。仮の見え方と施術後を同一視せず、結果を保証しない。"
           },
           "optionChecks": [
             {
@@ -381,7 +381,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通の別例として、乾いた仕上がりと長さを保つ希望を先に提示。鏡の形、結ぶ状態、感覚の聞き分けを同じ確認段階にそろえ、すっきり＝短くするという飛躍を避ける。"
+            "reason": "追加のすっきりを鏡の位置・結んだ時・触感と見た目から確認する。元の結びたい希望を保持し、追加施術を当然としない。三案とも美容師の相談業務と一致。"
           },
           "optionChecks": [
             {
@@ -408,8 +408,8 @@
     {
       "slug": "tourism-transit-connections",
       "sources": [
-        "docs/editorial/source-mapping.md：旅行プランナーは自社原文に直接の項目なし",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/109"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/109",
+        "docs/editorial/source-mapping.md：旅行プランナーは自社原文に直接の項目なし"
       ],
       "scenes": [
         {
@@ -425,7 +425,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "架空の10時着・10時15分発と未確認情報を先に提示し、経路・利用者条件・手続きの三つを最初に詳しく見る入口として扱う。どれも必要な確認で、単独で完了とする案はない。"
+            "reason": "10時着と10時15分発の差は15分だが、経路・本人の移動条件・乗車手続きを未確認として調べる。時刻差だけで接続保証せず、公式情報を用いる旅行会社の旅程相談。"
           },
           "optionChecks": [
             {
@@ -443,7 +443,15 @@
               "status": "pass",
               "reason": "予約・受付・次便を確認するため、出発時刻だけでは不足する条件が分かる。次便があっても旅先の時間は変わるため旅行全体と照らす。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/transitConnectionTime.svg",
+            "purpose": "時刻差と移動手続きの違いを示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "時刻差と移動手続きの違いを示す。電車は10時着、バスは10時15分発。その間にホーム、改札・出口、バス乗り場の移動があり、必要時間は未確認。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-2",
@@ -458,7 +466,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通例の90分と体験60分、移動・休憩の必要性を明示。出発を早める、訪問先を絞る、帰宅を遅らせる三案の負担を区別。前の回答に依存せず、比較のための具体化であって即決ではない。"
+            "reason": "現地90分に体験60分の設定で移動休憩が別途必要。早発・訪問先を絞る・遅帰りを候補として相談し、利用可能便や時間を既成事実にしていない。"
           },
           "optionChecks": [
             {
@@ -491,7 +499,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "予約確認済みの共通例なので前の案への分岐依存がない。移動順、使う予約情報、確認先を三入口として示し、全案で公式情報照合と当日の再確認を共通条件とする。"
+            "reason": "移動順・きっぷと予約情報・予定外時の確認先を説明する三案。行程表作成とサービス利用方法の説明に対応し、遅延補償や便変更の権利を断定しない。"
           },
           "optionChecks": [
             {
@@ -512,15 +520,15 @@
           ]
         }
       ],
-      "sha256": "a5f5f606e4a7172e75e18732a0776d75512d80a42cfb6d1314a0485e143c98c9",
+      "sha256": "d1c39c8dc81a14bcad8faf133018a4eac0fd809e245a7b17875af1730863dd17",
       "sourceReport": "review/authorCareTravel.json"
     },
     {
       "slug": "chef-ingredient-yield",
       "sha256": "e62cc234658e28d6b8ac1fec9036ee350c22516901aa78a2216d61b33ed37e5e",
       "sources": [
-        "docs/editorial/company-career-material.txt：第10章 調理師（料理人の関連業務として扱う）",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/99"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/99",
+        "docs/editorial/company-career-material.txt：第10章 調理師（料理人の関連業務として扱う）"
       ],
       "scenes": [
         {
@@ -536,7 +544,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "500円と700円は購入重量当たりの架空の見積もり。使える量が不明なので価格の優劣を決めず、三案を料理長への相談材料を集める同段階に置く。"
+            "reason": "丸ごと1kg500円と下処理済み1kg700円だけで一皿原価を決めず、使用可能量・仕込み時間・調理後の味を確認する。下処理による歩留まりと作業負担を区別。"
           },
           "optionChecks": [
             {
@@ -569,7 +577,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全体量とかぼちゃを楽しむ条件を共通化。使用可能な三種の材料は状況文にあり、前の回答に依存しない共通試作品から検討する。安価化を保証しない。"
+            "reason": "全体量と主役のかぼちゃを保つ条件で、購入形態・別産地・じゃがいもとの比率を試作。安さや同じ味を保証せず、各案の懸念が変更する条件と対応。"
           },
           "optionChecks": [
             {
@@ -602,7 +610,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通候補の味と材料費は少量で確認済みと明記。三案は営業条件で未確認の量・同時進行・引継ぎを調べる入口で、全部できたと見なさない。"
+            "reason": "数量拡大・他料理との同時調理・別料理人の再現性を確認。味と原価が少量で成立しても営業提供可能とはせず、料理長や店長へ判断材料を渡す。"
           },
           "optionChecks": [
             {
@@ -629,8 +637,8 @@
       "slug": "pastry-gift-production",
       "sha256": "aafde5f6c088719580071d5ed8b8f6faa3d58801239e237d0d61411c942dc7d6",
       "sources": [
-        "docs/editorial/company-career-material.txt：第10章 パティシエ／和菓子職人／パン職人の洋菓子部分",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/3"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/3",
+        "docs/editorial/company-career-material.txt：第10章 パティシエ／和菓子職人／パン職人の洋菓子部分"
       ],
       "scenes": [
         {
@@ -646,7 +654,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "30箱×一種類二個＝各60個の条件が明示されている。設備、場所、人手を同じ計画段階で調べ、全案で原材料と資材も照合する。"
+            "reason": "30箱×各二個は三種類それぞれ60個、合計180個で整合。焼成設備・冷却包装場所・人の工程を別の計画入口とし、全工程の数量照合と品質条件を共通化。"
           },
           "optionChecks": [
             {
@@ -679,7 +687,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通予定表を使い前の回答に依存しない。調整できる範囲と省けない条件が選択前にあり、三案とも実行可能性を予定表で確認する案。"
+            "reason": "包装から逆算・通常品を含む設備順・製造後の包装応援は同日調整可能という設定に合う。冷却を時間だけで完了とせず、作業切替の衛生手順を省かない。"
           },
           "optionChecks": [
             {
@@ -712,7 +720,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "個包装済みの三種類と名称を示す見本を前提にし、原材料表示・数量・品質の確認は全案共通。選択肢は照合のしやすい作業方法の違い。"
+            "reason": "一箱六個と三種類各二個を区別し、トレー一式・少数箱への一種類ずつ・一箱ずつ順番の作業案を比較。全案の最終照合を保ち、取り違えや中断の懸念が具体的。"
           },
           "optionChecks": [
             {
@@ -739,8 +747,8 @@
       "slug": "event-planner-stage-schedule",
       "sha256": "9b132c2dcf0038629cb28f5cede7c3eb572e4365587074533530b99a2f7e23d9",
       "sources": [
-        "docs/editorial/company-career-material.txt：第5章 イベントプランナー",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/566"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/566",
+        "docs/editorial/company-career-material.txt：第5章 イベントプランナー"
       ],
       "scenes": [
         {
@@ -756,7 +764,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "90分枠と70分の出演案の差20分に、未計上の準備・開閉会が必要と提示。物、人、音の三入口から切替時間を調べる問いで、余白を十分と断言しない。"
+            "reason": "90分枠に演目70分、残り20分に開閉会・転換・音響確認が必要な計算と一致。物の出入れ・音響・出演者移動を専門担当者と調べる役割分担。"
           },
           "optionChecks": [
             {
@@ -789,7 +797,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通進行95分と90分枠の不足5分が明示され、調整可能な三項目も状況にある。一案だけで5分短くなる保証はなく、再計測と合意を必須にする。"
+            "reason": "95分案を90分へ収める5分の超過を正しく示す。質問数・重複紹介・感想の聞き方を関係者と調整し、安全確認を削らず各案の短縮効果を保証しない。"
           },
           "optionChecks": [
             {
@@ -822,7 +830,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "主催者確認済みの共通進行表を使い前の選択に依存しない。口頭の読み合わせ、役割の表記、遅れの想定という三手法で曖昧な判断・合図を具体化する。"
+            "reason": "切替の口頭確認・担当者を横並びにした進行表・準備遅延時の連絡確認を行う。準備完了前に時刻だけで開始しない共通条件が三案と整合。"
           },
           "optionChecks": [
             {
@@ -848,8 +856,8 @@
     {
       "slug": "engineer-image-delivery",
       "sources": [
-        "docs/editorial/company-career-material.txt：第1章 システムエンジニア（SE）・プログラマ",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/314",
+        "docs/editorial/company-career-material.txt：第1章 システムエンジニア（SE）・プログラマ",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Multimedia",
         "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images",
         "https://developer.mozilla.org/ja/docs/Web/Performance/Guides/Lazy_loading"
@@ -868,7 +876,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "20枚と文字が先に出る条件、通信記録を取れる環境を提示。三案は容量、開始時刻、初回と再訪という異なる調査の入口で、原因を断定せず実際の表示まで共通で確認する。"
+            "reason": "画像容量と受信時間、通信開始時刻、初回と再訪のキャッシュ条件は異なる性能調査。文字が見えることを画像受信完了と混同せず、各利点と確認限界が対応する。"
           },
           "optionChecks": [
             {
@@ -901,7 +909,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の回答に依存しない共通試作を置く。小さい画像が軽い点は当該試作の条件とし、一般的な保証にしない。幅、画素密度、途中の方向変化という別の比較が成立する。"
+            "reason": "表示幅・画素密度・縦横切替を検証する三案はMDNのレスポンシブ画像の説明と一致。小画像ほど軽いのは架空試作の測定条件として示し、ブラウザーの既取得画像再利用にも触れる。"
           },
           "optionChecks": [
             {
@@ -934,7 +942,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "上部と下部で異なる取得方法、および目次の直接移動を選択前に示す。速いスクロール、直接移動、通信失敗の三案が同じ公開前テスト段階にあり、初回の通信減少から快適さを推定しない。"
+            "reason": "スクロール速度・ページ内直接移動・画像通信失敗を検証。loadを全遅延画像の完了とみなさず、画像未表示時の文章と操作、表示位置の安定も含むWebエンジニアのテスト。"
           },
           "optionChecks": [
             {
@@ -961,8 +969,8 @@
     {
       "slug": "game-planner-action-feedback",
       "sources": [
-        "docs/editorial/company-career-material.txt：第1章 ゲームプランナー／ゲームデザイナー",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/330",
+        "docs/editorial/company-career-material.txt：第1章 ゲームプランナー／ゲームデザイナー",
         "https://www.nintendo-cube.co.jp/recruit/teams/game-designer/",
         "https://www.nintendo.co.jp/jobs/introduction/sound/sound-design.html"
       ],
@@ -980,7 +988,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "複数種類の果物、三個の所持上限、取得を認識しにくい試作が提示される。果物の移動、個数欄の変化、取得物の短文という異なる伝達方法を比較し、遊びの邪魔にならない検証を残す。"
+            "reason": "取得時の動き・個数欄への注意・名前と個数の短文はゲームの状態を伝える仕様案。絵と音の制作は専門職との協働で、音だけに必要情報を依存させない。"
           },
           "optionChecks": [
             {
@@ -1013,7 +1021,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通例で二個から三個への変化と四個目の不成立を先に示す。順に知らせる、まとめて知らせる、短い取得と持続表示へ分担する三案を置き、いずれも満杯の状態を後から確認可能にする。"
+            "reason": "二個から三個への取得成功と満杯が同時に成立し、四個目は地面に残る設定に全案が整合。演出の順序・専用表示・持続表示を分け、共通の3/3表示を維持する。"
           },
           "optionChecks": [
             {
@@ -1046,7 +1054,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別試作として回答非依存を保ち、箱に預ければかごが空くルールと同一の操作説明を明示。連続取得、満杯、音なしの三条件を比べ、観察と本人の理解を混同しない。"
+            "reason": "連続取得・四個目を拾えない時・音なし条件の試遊は計算の動作確認と理解の確認を区別する。job tag330の企画担当とモニター評価後の調整に対応。"
           },
           "optionChecks": [
             {
@@ -1073,8 +1081,8 @@
     {
       "slug": "editor-interview-structure",
       "sources": [
-        "docs/editorial/company-career-material.txt：第6章 編集者",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/210"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/210",
+        "docs/editorial/company-career-material.txt：第6章 編集者"
       ],
       "scenes": [
         {
@@ -1090,7 +1098,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "流れ・相談・きっかけの三素材が状況にあり、三案は読者の入口の違いとして成立。事実の範囲、因果の補作、紙面の制約を各案で扱う。"
+            "reason": "取材済みの仕事の流れ・相談・経歴から記事を構成し、未確認の因果を作らない。二ページ冊子を扱う編集者として図書編集の原稿整理・構成の範囲に合う。"
           },
           "optionChecks": [
             {
@@ -1123,7 +1131,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "読者の具体的な疑問と、確認できる三つの材料を提示。別の共通原稿で前案への依存はなく、いずれも原稿に加える前の裏付け確認として段階が一致する。"
+            "reason": "録音前後・メモとの対応・本人への追加質問は理由を裏付ける三つの入口。記録にない楽器修理の技術的理由を作文で補わないため、選択から解説への対応が明確。"
           },
           "optionChecks": [
             {
@@ -1156,7 +1164,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "確認済み本文と紙面見本という共通例を置く。見出しの範囲、写真と本文の関係、ページをまたぐ読み順は異なる重点項目で、基本の誤字・使用条件確認は全案に残る。"
+            "reason": "見出しの言い過ぎ・写真と隣接文の誤解・ページ間の主語を照合する。本文確認済みでも組合せの読み違いがあり得る状況と一致し、校正者の分担も維持。"
           },
           "optionChecks": [
             {

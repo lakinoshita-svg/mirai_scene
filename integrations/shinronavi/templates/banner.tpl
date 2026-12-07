@@ -18,7 +18,7 @@ $mirai_banner_compact = isset($mirai_banner_variant) && $mirai_banner_variant ==
     <span class="ms-entry-banner__spark">✦</span>
     <div class="ms-entry-banner__scene">
       <span class="ms-entry-banner__scene-label">MIRAI SCENE</span>
-      <img src="/mirai_scene/assets/brand/miraiSceneFavicon.png" alt="" width="1280" height="1280" loading="lazy">
+      <img src="/mirai_scene/assets/brand/miraiSceneFavicon.png" alt="" width="256" height="256" loading="lazy" decoding="async">
       <span class="ms-entry-banner__question">もし、あなたなら？</span>
       <span class="ms-entry-banner__choice"><b>A</b>まず、相手に聞く</span>
       <span class="ms-entry-banner__choice"><b>B</b>試して、確かめる</span>

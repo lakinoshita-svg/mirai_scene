@@ -2,6 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { filterCatalog } from '../src/lib/catalogFilter.mjs';
+
+test('occupation aliases preserve AND search and category boundaries', () => {
+ const items = ['電車運転士','路線バス運転士','トラック運転手','タクシー運転手','宅配便配達員','スーパー店員（売場担当）','スーパーレジ係','ネットワークエンジニア']
+  .map(name=>({name,category:name.includes('スーパー')?'販売・接客':'その他',entryTitle:'仕事の場面',description:'仕事体験',learningIds:['business'],cardTheme:'support'}));
+ assert.equal(filterCatalog(items,{query:'運転手'}).length,5);
+ assert.equal(filterCatalog(items,{query:'小売'}).length,2);
+ assert.equal(filterCatalog(items,{query:'小売 レジ打ち'})[0].name,'スーパーレジ係');
+ assert.equal(filterCatalog(items,{query:'運転手',category:'販売・接客'}).length,0);
+ assert.equal(filterCatalog(items,{query:'ＩＴインフラ 通信'})[0].name,'ネットワークエンジニア');
+ assert.equal(filterCatalog(items,{query:'林業'}).length,0);
+});
 test('300 entries preserve theme, learning and normalized AND search', () => {
  const items = Array.from({length:300},(_,i)=>({slug:`job-${i}`,name:`Web担当${i}`,category:'IT',cardTheme:i%2?'make':'solve',entryTitle:'仕組みを考える',description:'予約サイト',learningIds:i%3?['it']:['business']}));
  assert.equal(filterCatalog(items).length,300);

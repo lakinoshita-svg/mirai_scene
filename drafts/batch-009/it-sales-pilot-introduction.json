@@ -1,0 +1,137 @@
+{
+  "slug": "it-sales-pilot-introduction",
+  "order": 181,
+  "name": "IT営業",
+  "category": "営業",
+  "entryTitle": "小さく試して、導入の条件を探す。",
+  "description": "システム導入前の試行を、顧客と技術者の間で組み立てる。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経営学",
+    "情報工学"
+  ],
+  "learningIds": [
+    "business",
+    "it"
+  ],
+  "learning": "IT営業では業務理解と、導入時の支援・調整を学びにつなげられます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "コンサルティング営業（IT）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/452",
+    "checkedAt": "2026-11-18",
+    "background": "SEと協働する導入提案・支援を参照。設定は技術者、業務判断は顧客が担当。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "まず一部署で試したい",
+      "situation": "あなたはIT営業。顧客が文書共有システムを一部署で試したいと相談しています。データ利用と安全条件は関係者が確認します。",
+      "question": "試行の目的をどう決める？",
+      "contextExplanation": "試すだけでは成功か分かりません。どの業務の何を確かめるかを顧客と決めます。便利そうという印象だけで全社導入へ進めず、技術や運用の確認を含めます。",
+      "insight": "試す前に確かめたいことを決める",
+      "reflectionResponse": "体験するだけでなく、何を知るために試すかを考える。その準備が気になったのかもしれません。",
+      "perspective": "試す前に確かめたいことを決める",
+      "workConnection": "顧客と技術者の試行計画調整。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "探す時間を確かめる業務を選ぶ",
+          "explanation": "対象文書と検索の場面を限定します。",
+          "benefit": "比較する作業が具体化する。",
+          "caution": "時間が短いだけで正しく見つけたとは限りません。"
+        },
+        {
+          "id": "option-2",
+          "label": "共有の行き違いを確かめる",
+          "explanation": "版の確認など顧客が困る場面を選びます。",
+          "benefit": "課題と試行を結び付けられる。",
+          "caution": "権限やデータ保護は別途必須で確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "利用者が続けられるかを確かめる",
+          "explanation": "日常業務での負担や質問を集める計画にします。",
+          "benefit": "実際の運用課題を知れる。",
+          "caution": "少数の利用者だけで全社を代表させません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "使う人から質問が続く",
+      "situation": "試行開始後、技術的不具合は担当者へ連絡し、使い方の質問を営業が整理しています。",
+      "question": "質問をどう支援へつなぐ？",
+      "contextExplanation": "質問が多いことは利用者の理解不足とは限りません。説明、設定、業務ルールを分けると適切な担当へつなげられます。営業が管理設定を独断で変えません。",
+      "insight": "質問から導入の課題を見つける",
+      "reflectionResponse": "聞かれたことを一つずつ答えるだけでなく、共通の迷いを探す。その支援が面白かったのかもしれません。",
+      "perspective": "質問から導入の課題を見つける",
+      "workConnection": "導入中の問い合わせ整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "質問を業務場面で分類する",
+          "explanation": "探す、保存する、共有するなどに分けます。",
+          "benefit": "同じ場面のつまずきをまとめられる。",
+          "caution": "分類だけで原因を確定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "担当者ごとの確認事項に分ける",
+          "explanation": "技術、運用、説明の課題を整理します。",
+          "benefit": "適切な相手に相談できる。",
+          "caution": "責任の押し付けで回答が止まらないよう共有します。"
+        },
+        {
+          "id": "option-3",
+          "label": "利用者の操作を許可範囲で確認する",
+          "explanation": "機密を守り、どこで迷ったか本人と確かめます。",
+          "benefit": "説明資料の不足を見つけやすい。",
+          "caution": "本人を評価する観察にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "全社へ広げられる？",
+      "situation": "試行が終わり、一部署では利用できました。他部署の業務や人数は異なります。",
+      "question": "次の提案で何を示す？",
+      "contextExplanation": "一部署の結果を全社へそのまま広げることはできません。確認できた条件と、他部署で必要な準備を分けます。顧客が判断できるよう、費用と体制も説明します。",
+      "insight": "小さな成功の条件を見極める",
+      "reflectionResponse": "うまくいった理由を確かめてから広げる。その慎重な提案が気になったのかもしれません。",
+      "perspective": "小さな成功の条件を見極める",
+      "workConnection": "試行評価と導入範囲の相談。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "試行の目的と結果を照合する",
+          "explanation": "事前に決めた項目ごとに結果をまとめます。",
+          "benefit": "印象だけでない評価になる。",
+          "caution": "未達成の項目も省略しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "他部署との条件差を示す",
+          "explanation": "業務量や利用方法を顧客と確認します。",
+          "benefit": "追加検証が必要な範囲を探せる。",
+          "caution": "未調査の部署を問題なしとしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "段階的な導入案を作る",
+          "explanation": "SEと顧客で準備・支援体制を相談します。",
+          "benefit": "無理のない展開を検討できる。",
+          "caution": "予定した効果を確約しません。"
+        }
+      ]
+    }
+  ]
+}

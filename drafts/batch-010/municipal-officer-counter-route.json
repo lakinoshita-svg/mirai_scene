@@ -1,0 +1,137 @@
+{
+  "slug": "municipal-officer-counter-route",
+  "order": 284,
+  "name": "地方公務員（市区町村の行政事務）",
+  "category": "公務",
+  "entryTitle": "窓口が違っても、相談を途切れさせない。",
+  "description": "複数部署に関わる相談の案内を整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "行政",
+    "政治学",
+    "地域政策"
+  ],
+  "learningIds": [
+    "public-service"
+  ],
+  "learning": "公務では調査や資料作成を通じて、地域の事業を検討します。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "地方公務員（行政事務）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+    "checkedAt": "2026-11-19",
+    "background": "地方公務員（市区町村の行政事務）の仕事を参考にした架空の職場設定です。担当業務としての案内や企画資料を扱う。制度・予算・対応の可否を独断で決定せず、集計方法の差と未決定事項を明示する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "用件をほどく",
+      "situation": "市役所の行政事務職です。住民が引っ越しに伴う複数の手続を相談しています。各制度の判断は担当部署が行います。",
+      "question": "何を整理する？",
+      "contextExplanation": "住民に部署名の知識を求めず、したいことから用件を分けます。",
+      "insight": "部署名を知らなくても用件を分けられるようにする",
+      "perspective": "引っ越しに伴う生活の変化を聞き、関係する手続を担当部署に確認すると、住民が窓口名を調べる負担を減らせます。",
+      "reflectionResponse": "「市役所の組織を知らなくても、したいことを話せる窓口がいい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の住民相談の受付を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "必要な手続を聞く",
+          "explanation": "生活上の変化を必要な範囲で聞きます。",
+          "benefit": "関係する窓口を探せます。",
+          "caution": "関係のない個人情報は聞きません。"
+        },
+        {
+          "id": "option-2",
+          "label": "持参した案内を確認",
+          "explanation": "受け取った通知を見ます。",
+          "benefit": "相談の経緯を把握できます。",
+          "caution": "通知だけで対象を確定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "今日できることを確認",
+          "explanation": "受付条件を担当へ照会します。",
+          "benefit": "訪問の見通しが立ちます。",
+          "caution": "権限外の即答を避けます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "窓口の順を伝える",
+      "situation": "担当部署に確認し、先に行う手続があると分かりました。",
+      "question": "案内の形は？",
+      "contextExplanation": "移動先だけでなく、何をしてから進むかを伝えます。",
+      "insight": "次の窓口へ行く前の条件を伝える",
+      "perspective": "場所だけを案内しても、先に別の手続が必要なら引き返すことになります。順路とその窓口での用件を組にします。",
+      "reflectionResponse": "「フロアの番号より、なぜそこから回るのかが分かると動きやすい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の庁内の連絡調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "順路を示す",
+          "explanation": "番号と場所を整理します。",
+          "benefit": "次の場所が分かります。",
+          "caution": "場所の変更を反映します。"
+        },
+        {
+          "id": "option-2",
+          "label": "用件を短く記す",
+          "explanation": "本人が伝える内容を整理します。",
+          "benefit": "繰り返す負担を減らせます。",
+          "caution": "共有する情報は必要な範囲です。"
+        },
+        {
+          "id": "option-3",
+          "label": "担当へ事前連絡",
+          "explanation": "了承を得て相談をつなぎます。",
+          "benefit": "受け入れを準備できます。",
+          "caution": "待ち時間を無条件に保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "残る手続を確かめる",
+      "situation": "今日の対応が済み、後日に必要な手続もあります。",
+      "question": "何を渡す？",
+      "contextExplanation": "全部終わったという誤解を避け、完了と未完了を分けます。",
+      "insight": "帰宅後にすることが分かる形で渡す",
+      "perspective": "完了の記録と、後日準備する物や確認先を区別すると、住民は帰宅後も残る手続をたどれます。",
+      "reflectionResponse": "「全部終わったつもりで帰らないよう、残りが一目で分かるといい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の手続案内の整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "完了した一覧",
+          "explanation": "今日済んだことを示します。",
+          "benefit": "現状を理解できます。",
+          "caution": "正式な完了確認を基にします。"
+        },
+        {
+          "id": "option-2",
+          "label": "後日の準備",
+          "explanation": "必要な物と確認先を示します。",
+          "benefit": "次に動きやすいです。",
+          "caution": "条件は担当部署の案内に従います。"
+        },
+        {
+          "id": "option-3",
+          "label": "問い合わせ先",
+          "explanation": "用件ごとに整理します。",
+          "benefit": "疑問を相談できます。",
+          "caution": "受付時間も示します。"
+        }
+      ]
+    }
+  ]
+}

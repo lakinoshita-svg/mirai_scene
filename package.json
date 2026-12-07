@@ -8,6 +8,7 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "images:check": "node scripts/checkImages.mjs",
     "manual:build": "node scripts/buildManual.mjs",
     "release:package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/packageDelivery.ps1",
     "build:shinronavi": "node scripts/buildShinronavi.mjs",

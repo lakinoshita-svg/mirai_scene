@@ -30,6 +30,9 @@
 <p>職種・業務範囲と、設問・全回答・解説の整合を二段階で確認します。各回答の判断理由は <code>review/occupationChecks.json</code> に記録します。同じ担当者の二巡は自己確認として扱い、実務経験者の確認や公開承認と区別します。</p>
 <p>制作担当は <code>npm run content:export-drafts -- batch-NNN</code> で、原稿一覧HTML・回答確認表・職種確認表を生成します。確認記録と原稿が一致しない場合は停止します。原稿・確認記録が編集元で、閲覧用の確認表を直接編集しません。</p>
 <p>Windowsで <code>npm run content:package-drafts -- batch-NNN</code> を実行すると、原稿と確認資料のZIPとmanifest.jsonを <code>outputs/contentReview/&lt;batch-id&gt;/&lt;UTC日時&gt;/</code> に生成します。展開後は <code>drafts/&lt;batch-id&gt;/manuscript.html</code> を開いてください。全ファイルの内容を照合し、既存ZIPは上書きしません。進路ナビへ配置する導入用ZIPは「5．導入とZIPの受け渡し」の手順を使います。</p>
+<h3>画像の容量と読み込み</h3>
+<p>写真・イラストはWebP、図解と文字ロゴはSVGが基本です。1枚400KiB以内にし、拡大したときの文字・形・位置関係も確認します。制作担当は <code>npm run images:check</code> で容量を検査します。検査結果は <code>outputs/operations/imageDelivery.json</code>、詳細な基準は <code>docs/IMAGE-DELIVERY.md</code> です。</p>
+<p>制作・確認用ZIPには全原稿の素材が入っていますが、閲覧者がZIP全体を読み込むわけではありません。ページごとに必要な画像を使い、後続シーンと比較画像は遅延読み込みします。公開サイトへは、軽量化した画像と参照先がそろった配布物を配置します。</p>
 <h2 id="excel">3．Excelで原稿を確認する</h2>
 <ol><li>配布された確認用Excelを部署名付きで保存します。</li><li>「確認対象一覧」で担当コンテンツIDを選びます。同じ職業の別体験は別IDです。</li><li>「原稿確認」をIDで絞り込みます。1行がJSONの1項目です。「体験後の振り返り文」も確認対象です。</li><li>原文・ID・JSON内の位置は保持し、「確認状況」「修正希望・理由」「確認者」「確認日」を記入します。</li><li>「連携設定確認」で、テーマ・分野・教材・学校検索・広告・地域の対応を確認します。空配列 <code>[]</code> は登録なしです。</li><li>記入済みExcelを制作担当へ返します。ExcelからJSONへの自動取り込み機能はありません。制作担当が指摘と現行原稿を照合して反映します。</li></ol>
 <table><tr><th>確認状況</th><th>意味</th></tr><tr><td>未確認</td><td>未着手</td></tr><tr><td>確認中</td><td>資料や部署内で確認中</td></tr><tr><td>修正依頼</td><td>対象の文・希望する表現・理由を記入</td></tr><tr><td>確認済み</td><td>その項目を確認した人と日付を記入</td></tr></table>

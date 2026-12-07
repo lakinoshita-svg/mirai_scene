@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-familiar-activity",
+  "order": 169,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "昔の好きが、今も同じとは限らない。",
+  "description": "利用者の経験を聞き、今楽しめる活動を一緒に探す。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-18",
+    "background": "生活支援・活動援助を参照。認知機能や性格の診断をしない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "家族から聞いた趣味",
+      "situation": "あなたは介護福祉士。家族から「以前は園芸が好きだった」と聞きました。本人に施設での過ごし方を相談します。",
+      "question": "本人の関心を、どう確かめる？",
+      "contextExplanation": "生活の経験は手がかりですが、今の希望そのものではありません。家族の話と本人の反応を分け、参加しない選択も大切にします。楽しんでいたはずと押し付けません。",
+      "insight": "過去の経験と今の希望を分ける",
+      "reflectionResponse": "その人の歴史を知りながら、今どうしたいかを聞く。その尊重が気になったのかもしれません。",
+      "perspective": "過去の経験と今の希望を分ける",
+      "workConnection": "生活歴を生かした本人中心の支援。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "植物の話をしてよいか聞く",
+          "explanation": "話したい場合に、好きだったことを尋ねます。",
+          "benefit": "無理なく関心を確かめられる。",
+          "caution": "記憶を試す質問にはしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "今の過ごし方の希望を聞く",
+          "explanation": "園芸に限らず、今日したいことを尋ねます。",
+          "benefit": "現在の気分を活動に生かせる。",
+          "caution": "すぐに希望を言えなくても急がせません。"
+        },
+        {
+          "id": "option-3",
+          "label": "見て楽しむ機会を案内する",
+          "explanation": "安全を確認した場所で見るだけの参加も提案します。",
+          "benefit": "作業をしなくても関われる。",
+          "caution": "見れば必ず昔の興味が戻るとは考えません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "見るのは好き、作業は迷う",
+      "situation": "本人は「花を見るのはいいけれど、手入れは疲れそう」と話しました。健康と支援計画の範囲で活動を相談します。",
+      "question": "どんな関わり方を用意する？",
+      "contextExplanation": "活動への参加は作業量で測るものではありません。眺める、選ぶ、短く関わるなど本人が選べる形を考えます。断ることや途中でやめることも尊重します。",
+      "insight": "参加の形を一つにしない",
+      "reflectionResponse": "手を動かす以外にも、その人なりの楽しみ方がある。その発想が面白かったのかもしれません。",
+      "perspective": "参加の形を一つにしない",
+      "workConnection": "無理のない活動参加の援助。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "花を眺める時間を作る",
+          "explanation": "本人の希望する場所や時間を相談します。",
+          "benefit": "作業負担なしに楽しむ機会を作れる。",
+          "caution": "周囲の環境や体調も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "飾る花を一緒に選ぶ",
+          "explanation": "候補を示し、選びたいか本人へ聞きます。",
+          "benefit": "意思を活動へ反映できる。",
+          "caution": "選択を強制せず他の希望も受け止めます。"
+        },
+        {
+          "id": "option-3",
+          "label": "短い関わりから相談する",
+          "explanation": "計画内で可能な小さな作業を提案します。",
+          "benefit": "負担を確かめながら試せる。",
+          "caution": "疲れや不安があれば続行を求めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "感想は「まあまあ」",
+      "situation": "活動後、本人は「まあまあ」と答えました。笑顔の時も静かな時もありました。次の活動を考えます。",
+      "question": "何を手がかりにする？",
+      "contextExplanation": "笑顔だけで満足と決めたり、短い返事を不満と決めたりできません。本人の言葉と具体的な行動を合わせ、次の希望を改めて確かめます。",
+      "insight": "楽しさを決めつけずに確かめる",
+      "reflectionResponse": "反応を一つの評価にせず、その人の言葉を待つ。その見方が気になったのかもしれません。",
+      "perspective": "楽しさを決めつけずに確かめる",
+      "workConnection": "活動後の観察と本人の意思確認。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "どの時間がよかったか聞く",
+          "explanation": "話したい範囲で、印象に残った場面を尋ねます。",
+          "benefit": "次の活動の手がかりになる。",
+          "caution": "感想を詳しく言うことを求めすぎません。"
+        },
+        {
+          "id": "option-2",
+          "label": "具体的な行動を記録する",
+          "explanation": "花を見た時間や本人の発言を事実として残します。",
+          "benefit": "支援をチームで振り返れる。",
+          "caution": "表情から気持ちを断定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次回も希望するか後で確認する",
+          "explanation": "時間を置き、別の活動も含めて相談します。",
+          "benefit": "その時の希望に合わせられる。",
+          "caution": "一度参加したことを継続の同意にしません。"
+        }
+      ]
+    }
+  ]
+}

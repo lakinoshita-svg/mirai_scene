@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-garden-time",
+  "order": 270,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "外の空気を、どんなふうに楽しむ？",
+  "description": "庭で過ごす時間を本人の希望から組み立てる。",
+  "cardTheme": "discover",
+  "interests": [
+    "discover"
+  ],
+  "word": "DISCOVER",
+  "color": "#E7F3EB",
+  "ink": "#3D7C62",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "外に出たい気持ち",
+      "situation": "施設の介護福祉士です。利用者が庭を見たいと話しました。体調、天候、支援計画、必要な人員を確認して実施を検討します。",
+      "question": "希望をどう聞く？",
+      "contextExplanation": "歩くことだけを目的にせず、外で何をしたいかを確かめます。",
+      "insight": "庭で何を楽しみたいのか聞く",
+      "perspective": "「庭を見たい」は、歩きたいとは限りません。眺めたい景色や一緒にいたい人が分かると、行き先を選べます。",
+      "reflectionResponse": "「同じ庭でも、花を一つゆっくり見る時間が大事な人もいる。」",
+      "workConnection": "介護福祉士の外出・余暇の援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "見たいもの",
+          "explanation": "花や景色などを聞きます。",
+          "benefit": "行き先を考えられます。",
+          "caution": "今見られる物を確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "過ごしたい時間",
+          "explanation": "短時間かゆっくりかを聞きます。",
+          "benefit": "無理のない予定を考えられます。",
+          "caution": "体調に応じた調整も必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "一緒に過ごす相手",
+          "explanation": "希望する関わりを聞きます。",
+          "benefit": "落ち着く形を選べます。",
+          "caution": "相手の都合も確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "当日の過ごし方",
+      "situation": "安全に実施できる条件が整いました。本人は途中で座って景色を見たいと話します。",
+      "question": "どう支える？",
+      "contextExplanation": "予定の距離をこなすことより、本人の今の希望と状態を優先します。",
+      "insight": "距離より本人の今の希望を聞く",
+      "perspective": "庭に出てから座りたくなることもあります。安全に座れる場所、そこで過ごす時間、戻る選択を相談します。",
+      "reflectionResponse": "「途中で座りたいと言えて、予定も変えられる散歩がいい。」",
+      "workConnection": "介護福祉士の活動中の意思確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "座る場所を相談",
+          "explanation": "見たい景色が見え、無理なく移れる席を本人と選びます。",
+          "benefit": "見たい景色を選べます。",
+          "caution": "移動の負担も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "休む時間を取る",
+          "explanation": "急がず過ごします。",
+          "benefit": "気持ちに合わせられます。",
+          "caution": "天候と体調は継続して見ます。"
+        },
+        {
+          "id": "option-3",
+          "label": "戻る選択も示す",
+          "explanation": "続けるか本人に聞きます。",
+          "benefit": "無理を減らせます。",
+          "caution": "戻りたいと言いにくくしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の楽しみへ",
+      "situation": "部屋へ戻った後、本人が庭の話をしました。施設内で共有する内容は必要な範囲にします。",
+      "question": "何を受け取る？",
+      "contextExplanation": "行けた距離だけでなく、本人に意味のあった体験を残します。",
+      "insight": "心に残った景色を次に生かす",
+      "perspective": "移動距離は支援の一面です。どこで過ごせたことが本人にとってうれしかったかを聞くと、次に楽しみたいことが見えてきます。",
+      "reflectionResponse": "「ひと回りしたかより、どんな景色を覚えているか聞きたい。」",
+      "workConnection": "介護福祉士の生活の希望の把握を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "心に残った景色",
+          "explanation": "本人の言葉を聞きます。",
+          "benefit": "次の希望に気づけます。",
+          "caution": "気持ちをこちらで補いません。"
+        },
+        {
+          "id": "option-2",
+          "label": "過ごしやすかった条件",
+          "explanation": "場所や時間を記します。",
+          "benefit": "次回の支援に使えます。",
+          "caution": "同じ条件が毎回合うとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次にしたいこと",
+          "explanation": "「また行きたい」と言われたら、何をしたいかを本人の言葉で聞きます。",
+          "benefit": "暮らしの楽しみを考えられます。",
+          "caution": "実施を無条件に約束しません。"
+        }
+      ]
+    }
+  ]
+}

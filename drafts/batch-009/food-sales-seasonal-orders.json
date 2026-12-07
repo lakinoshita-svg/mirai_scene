@@ -1,0 +1,137 @@
+{
+  "slug": "food-sales-seasonal-orders",
+  "order": 178,
+  "name": "食品メーカー営業",
+  "category": "営業",
+  "entryTitle": "売れる時期に、届けられる提案を。",
+  "description": "季節商品の販売計画を、小売店と社内の供給条件から考える。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "商学",
+    "経営学",
+    "マーケティング"
+  ],
+  "learningIds": [
+    "business"
+  ],
+  "learning": "営業や流通では、相手の販売計画と供給の条件をつなぎます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "食品営業（食品メーカー）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/527",
+    "checkedAt": "2026-11-18",
+    "background": "食品メーカーの提案・見積もり・取引支援を参照。注文数と納期は架空。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "多めに置きたいと言われた",
+      "situation": "あなたは食品メーカー営業。小売店から季節商品の売場を広げたいと相談されました。製造量を確約する前に販売の条件を聞きます。",
+      "question": "何を確認して提案につなぐ？",
+      "contextExplanation": "期待される売上と実際に売れる量は同じではありません。期間、売場、過去の販売を聞き、供給担当と相談します。売れ残りや納入の条件を曖昧にしたまま受注しません。",
+      "insight": "販売と供給の予定を合わせる",
+      "reflectionResponse": "売りたい気持ちを、届けられる計画へ変える。その営業の調整が気になったのかもしれません。",
+      "perspective": "販売と供給の予定を合わせる",
+      "workConnection": "取引先の販売計画の聞き取り。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "販売期間と企画を聞く",
+          "explanation": "いつどんな売場で紹介するか確認します。",
+          "benefit": "必要な納入時期を検討できる。",
+          "caution": "企画があるだけで販売量を保証しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "似た商品の実績を見る",
+          "explanation": "条件の近い時期の販売と在庫を確認します。",
+          "benefit": "数量を相談する材料になる。",
+          "caution": "価格や客数の違いも考えます。"
+        },
+        {
+          "id": "option-3",
+          "label": "保管と補充の条件を聞く",
+          "explanation": "店舗の置き場所や納品頻度を確認します。",
+          "benefit": "扱える量に合う案を作れる。",
+          "caution": "製品ごとの保存条件を優先します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "供給に上限がある",
+      "situation": "社内で確認すると、希望日の供給量には上限がありました。確保できる範囲と代案を相談します。",
+      "question": "店舗へどう選択肢を示す？",
+      "contextExplanation": "不足を隠して受けると販売計画が崩れます。確認済みの数量と時期を分け、店舗の目的に合う案を相談します。別の商品を希望確認なしに置き換えません。",
+      "insight": "できる条件を具体的に示す",
+      "reflectionResponse": "何でも約束するのではなく、成立する案を一緒に探す。その提案が面白かったのかもしれません。",
+      "perspective": "できる条件を具体的に示す",
+      "workConnection": "供給担当と取引先の調整。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "初回と追加の納入を分ける",
+          "explanation": "確認できた時期ごとに数量を提示します。",
+          "benefit": "売場の立上げと補充を計画しやすい。",
+          "caution": "追加分の確定状況も明示します。"
+        },
+        {
+          "id": "option-2",
+          "label": "販売規模を相談する",
+          "explanation": "用意できる量で成立する売場案を検討します。",
+          "benefit": "企画を実行できる範囲へ整えられる。",
+          "caution": "店舗の準備費用や意向を軽視しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "別候補の条件を並べる",
+          "explanation": "同じ目的に合う商品があれば仕様と価格を説明します。",
+          "benefit": "選べる案を増やせる。",
+          "caution": "似た名称でも品質や条件を同じ扱いにしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "販売途中の相談",
+      "situation": "販売開始後、想定より早く在庫が減っています。店舗から追加相談がありました。",
+      "question": "何を確かめて返答する？",
+      "contextExplanation": "売れ行きがよくても、残り期間や納入条件で必要量は変わります。販売実績と供給を再確認し、未確定の約束をしません。",
+      "insight": "実績を次の提案へ使う",
+      "reflectionResponse": "一度納めて終わりでなく、売場の動きを見ながら相談する。その継続性が気になったのかもしれません。",
+      "perspective": "実績を次の提案へ使う",
+      "workConnection": "販売中の取引支援。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "残り期間と販売速度を確認する",
+          "explanation": "一日ごとの販売と手元在庫を整理します。",
+          "benefit": "追加量の相談を具体化できる。",
+          "caution": "直近の勢いが続くとは限りません。"
+        },
+        {
+          "id": "option-2",
+          "label": "社内の供給可能日を確かめる",
+          "explanation": "製造・物流担当と確定できる条件を確認します。",
+          "benefit": "届く時点を踏まえて案内できる。",
+          "caution": "見込みを確約として伝えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "追加後に残る場合も相談する",
+          "explanation": "残り期間を踏まえて量や納入回数を比較します。",
+          "benefit": "過剰在庫も考えた提案になる。",
+          "caution": "返品条件を勝手に約束しません。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "real-estate-sales-moving-schedule",
+  "order": 183,
+  "name": "不動産営業",
+  "category": "営業",
+  "entryTitle": "住み始める日から、逆算する。",
+  "description": "住まいの手続と引渡しの予定を、関係者と照らして案内する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "不動産",
+    "法律"
+  ],
+  "learningIds": [
+    "real-estate"
+  ],
+  "learning": "不動産の取引では、条件を確認して手続を進める調整力も学びになります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "住宅・不動産営業",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/59",
+    "checkedAt": "2026-11-19",
+    "background": "契約・引渡し・関係者との調整を参照。審査や法定手続の省略は選択肢にしない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "この日に引っ越したい",
+      "situation": "あなたは不動産営業。賃貸物件を検討する人に希望の引越日があります。審査や契約、室内準備の予定はまだ確定していません。",
+      "question": "何を確認して日程案を作る？",
+      "contextExplanation": "希望日と入居可能日は同じではありません。関係者の手続や準備を確認して、確定と見込みを分けます。契約前に鍵が必ず渡せると約束しません。",
+      "insight": "希望日と必要な準備をつなぐ",
+      "reflectionResponse": "物件を決めた後にも、暮らし始めるための段取りがある。その調整が気になったのかもしれません。",
+      "perspective": "希望日と必要な準備をつなぐ",
+      "workConnection": "入居希望と取引手順の整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "本人の予定の幅を聞く",
+          "explanation": "動かせない日と相談できる期間を確認します。",
+          "benefit": "候補の日程を考えやすい。",
+          "caution": "予定を変えることを一方的に求めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "管理側の準備予定を確認する",
+          "explanation": "室内確認等の予定と残件を照会します。",
+          "benefit": "引渡しの前提を把握できる。",
+          "caution": "見込み日を確定日として伝えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "必要な手続の順序を整理する",
+          "explanation": "担当者と所定の確認・契約手順を照合します。",
+          "benefit": "抜けなく予定を立てやすい。",
+          "caution": "急ぐために必要な手続を省きません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "鍵を渡せる日は、まだ見込み",
+      "situation": "管理側の準備に未確定の項目があります。本人は引越業者の手配を急いでいます。",
+      "question": "不確かな状況をどう伝える？",
+      "contextExplanation": "未定の内容を黙っていると、本人が確定した予定として動いてしまいます。確認待ちの理由と次の連絡を示し、本人が費用や予定を検討できる材料を渡します。",
+      "insight": "未定を未定のまま分かる形にする",
+      "reflectionResponse": "分からないことも、連絡の仕方で相手の判断を支えられる。その対応が面白かったのかもしれません。",
+      "perspective": "未定を未定のまま分かる形にする",
+      "workConnection": "日程見込みと確定事項の説明。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確定と未定を一覧にする",
+          "explanation": "各予定の状態と確認先を示します。",
+          "benefit": "どこに不確かさがあるか見渡せる。",
+          "caution": "一覧の状態を放置せず確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "次に連絡する時点を決める",
+          "explanation": "管理側への照会予定と本人への共有を調整します。",
+          "benefit": "待つ見通しを持ちやすい。",
+          "caution": "返答の内容まで保証しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "代替日程の可能性を聞く",
+          "explanation": "本人の希望と管理側の条件を再確認します。",
+          "benefit": "予定が変わる場合の選択肢を考えられる。",
+          "caution": "引越費用の補償などを独断で約束しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "引渡し前にそろえる",
+      "situation": "必要な手続を終え、引渡し日時が確定しました。本人へ最終案内を行います。",
+      "question": "何を対応させて確認する？",
+      "contextExplanation": "日付が決まっても、場所、受取方法、問い合わせ先が分からないと困ります。契約内容と所定の手続に沿って案内をまとめ、担当者ごとの食い違いを防ぎます。",
+      "insight": "確定した予定を使える案内にする",
+      "reflectionResponse": "細かな情報をそろえることが、新生活の一歩を支える。その仕事が気になったのかもしれません。",
+      "perspective": "確定した予定を使える案内にする",
+      "workConnection": "引渡しに必要な案内と担当者連携。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "日時と受取場所を確認する",
+          "explanation": "本人と案内を読み合わせます。",
+          "benefit": "当日の行き違いを減らせる。",
+          "caution": "本人確認などの所定手続は別途守ります。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な準備を一覧で伝える",
+          "explanation": "担当部署が確認した持参物や手順を案内します。",
+          "benefit": "当日に不足するものを防ぎやすい。",
+          "caution": "他物件の条件をそのまま流用しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "入居後の相談先を分ける",
+          "explanation": "設備や契約等の窓口を確認して伝えます。",
+          "benefit": "困った時に連絡しやすい。",
+          "caution": "営業が全て即時対応できるとは約束しません。"
+        }
+      ]
+    }
+  ]
+}

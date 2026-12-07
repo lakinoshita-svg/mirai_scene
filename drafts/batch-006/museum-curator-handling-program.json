@@ -36,7 +36,7 @@
       "title": "触れるものは複製品。",
       "situation": "博物館で昔の道具の学習会を企画します。本物は保存上の理由で触れず、取扱確認済みの複製品を使います。画像は木製の洗濯板を模した教材用イメージです。参加者は初めて見る人が中心で、体験は15分です。",
       "image": {
-        "src": "assets/scenes/museumReplicaWashboard.png",
+        "src": "assets/scenes/museumReplicaWashboard.webp",
         "alt": "木枠の内側に横向きの凹凸が並ぶ、木製の洗濯板の複製品イメージ。実在の収蔵資料の写真ではありません。"
       },
       "question": "最初の観察をどう始める？",

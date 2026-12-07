@@ -18,15 +18,15 @@
 
 ## 現在の状況
 
-2026-11-16の原稿・設定の集計です。実際の配信・導入完了を表す数字ではありません。最新件数の確認先は[運営一覧](outputs/operations/contentInventory.html)、制作担当の再集計は `npm run content:inventory` です。
+2026-11-19の原稿・設定の集計です。実際の配信・導入完了を表す数字ではありません。最新件数の確認先は[運営一覧](outputs/operations/contentInventory.html)、制作担当の再集計は `npm run content:inventory` です。
 
 | 区分 | 件数 | 意味 |
 |---|---:|---|
-| 原稿の合計 | 111体験 | 公開元19件＋下書き92件。40職種・29カテゴリー |
+| 原稿の合計 | 344体験 | 公開元19件＋下書き325件。84職種・41カテゴリー |
 | 公開元 | 19体験 | `src/content/careers/`。通常ビルド・導入ビルドの対象 |
-| 下書き | 92体験 | `drafts/batch-001〜007/`。公開判断と別に管理 |
-| GitHub確認サイトの設定対象 | 111体験 | 公開元19件＋batch-001〜007の92件。原稿の合計と同じ対象 |
-| 制作目標 | 約300体験 | 現在の111件をすべて採用する場合、残り189件。300職種ではない |
+| 下書き | 325体験 | `drafts/batch-001〜015/`。公開判断と別に管理 |
+| GitHub確認サイトの設定対象 | 111体験 | 公開元19件＋batch-001〜007の92件。batch-008〜015の233件は含まない |
+| 制作方針 | 上限なし | 未収録の職種を優先。数だけで網羅性や品質を判断しない |
 
 自社資料の18大分類それぞれに、下書きを含めて関連する職種があります。全職種の網羅ではありません。[大分類の対応と未収録の候補](drafts/batch-007/review/coverage.md)で確認してください。
 
@@ -45,8 +45,24 @@
 | batch-005 | 10 | [読む](drafts/batch-005/manuscript.html) | [確認範囲](drafts/batch-005/REVIEW.md) | 含む |
 | batch-006 | 30 | [読む](drafts/batch-006/manuscript.html) | [確認範囲](drafts/batch-006/REVIEW.md) | 含む |
 | batch-007 | 20 | [読む](drafts/batch-007/manuscript.html) | [確認範囲](drafts/batch-007/REVIEW.md) | 含む |
+| batch-008 | 30 | [読む](drafts/batch-008/manuscript.html) | [確認範囲](drafts/batch-008/REVIEW.md) | 含まない |
+| batch-009 | 60 | [読む](drafts/batch-009/manuscript.html) | [確認範囲](drafts/batch-009/REVIEW.md) | 含まない |
+| batch-010 | 99 | [読む](drafts/batch-010/manuscript.html) | [確認範囲](drafts/batch-010/REVIEW.md) | 含まない |
+| batch-011 | 24 | [読む](drafts/batch-011/manuscript.html) | [確認範囲](drafts/batch-011/REVIEW.md) | 含まない |
+| batch-012 | 5 | [読む](drafts/batch-012/manuscript.html) | [確認範囲](drafts/batch-012/REVIEW.md) | 含まない |
+| batch-013 | 5 | [読む](drafts/batch-013/manuscript.html) | [確認範囲](drafts/batch-013/REVIEW.md) | 含まない |
+| batch-014 | 5 | [読む](drafts/batch-014/manuscript.html) | [確認範囲](drafts/batch-014/REVIEW.md) | 含まない |
+| batch-015 | 5 | [読む](drafts/batch-015/manuscript.html) | [確認範囲](drafts/batch-015/REVIEW.md) | 含まない |
 
-職業・題材の一覧は[制作台帳](docs/CONTENT-BATCHES.md)。batch-007は未収録職種を優先する20件です。[シーン画像一覧](drafts/batch-007/review/imageAssets.md)に、batch-006・007で使う7点と使用箇所をまとめています。すべての画像資産の総数ではありません。
+batch-012〜015は小売・接客、林業・水産、環境・エネルギー、IT基盤、輸送・生活サービスの20件です。[画像一覧](outputs/operations/sceneVisualAudit.html)も確認できます。
+
+batch-011は未収録職種を扱う24件です。[必要数と懸念点](docs/editorial/contentExpansion.md)・[業務の根拠](drafts/batch-011/review/sourceEvidence.md)を確認してください。
+
+batch-010は22職種の99件です。[分野の配分](drafts/batch-010/review/coverage.md)・[根拠対照表](drafts/batch-010/review/sourceEvidence.md)で確認できます。
+
+batch-009は40職種の60件です。[題材とテーマ](drafts/batch-009/review/coverage.md)・[根拠対照表](drafts/batch-009/review/sourceEvidence.md)で確認できます。
+
+職業・題材の一覧は[制作台帳](docs/CONTENT-BATCHES.md)。batch-008は30職種の別の仕事場面を扱う30件です。[題材とテーマ](drafts/batch-008/review/coverage.md)・[4枚の比較図](drafts/batch-008/review/imageAssets.md)を参照してください。batch-007は未収録職種を優先する20件です。[シーン画像一覧](drafts/batch-007/review/imageAssets.md)に、batch-006・007で使う7点と使用箇所をまとめています。すべての画像資産の総数ではありません。
 
 ## 導入用データの扱い
 

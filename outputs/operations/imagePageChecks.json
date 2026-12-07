@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-11-24",
+  "experiences": 344,
+  "htmlPages": 749,
+  "uniqueImageFiles": 60,
+  "sceneAssets": 41,
+  "build": "pass",
+  "localImageReferences": "pass",
+  "reviewRecords": "15バッチの全原稿と確認記録が一致",
+  "pages": [
+    {
+      "page": "careers/designer/index.html",
+      "bytes": 707305,
+      "assets": [
+        "assets/brand/miraiSceneFavicon.png",
+        "assets/brand/shinronaviLogo.png",
+        "assets/brand/miraiSceneWordmark.svg",
+        "assets/designWorkspace.webp",
+        "assets/posterA.webp",
+        "assets/posterB.webp"
+      ]
+    },
+    {
+      "page": "careers/pastry/index.html",
+      "bytes": 251783,
+      "assets": [
+        "assets/brand/miraiSceneFavicon.png",
+        "assets/brand/shinronaviLogo.png",
+        "assets/brand/miraiSceneWordmark.svg",
+        "assets/scenes/pastrySpread.webp"
+      ]
+    },
+    {
+      "page": "careers/museum-curator-handling-program/index.html",
+      "bytes": 149567,
+      "assets": [
+        "assets/brand/miraiSceneFavicon.png",
+        "assets/brand/shinronaviLogo.png",
+        "assets/brand/miraiSceneWordmark.svg",
+        "assets/scenes/museumReplicaWashboard.webp"
+      ]
+    }
+  ],
+  "measurement": "各ページのHTMLが参照する画像とファビコンのファイルサイズを合計。遅延読込画像を含む。",
+  "browserInteraction": {
+    "instrument": "Microsoft Edge・ブラウザー自動操作",
+    "devices": "画面幅を指定して実施",
+    "completed": 344,
+    "byWidth": {
+      "390": 172,
+      "1440": 172
+    },
+    "sceneActions": 1032,
+    "reflectionButtons": 1032,
+    "catalog": [
+      {
+        "test": "desktop pagination",
+        "initial": 9,
+        "after": 18,
+        "status": "pass"
+      },
+      {
+        "test": "desktop alias search and width",
+        "status": "pass"
+      },
+      {
+        "test": "mobile pagination",
+        "initial": 8,
+        "after": 16,
+        "status": "pass"
+      },
+      {
+        "test": "mobile alias search and width",
+        "status": "pass"
+      }
+    ],
+    "runtimeErrors": 0,
+    "localResponseErrors": 0
+  },
+  "visualInspection": "原稿の写真と図を41点確認。シーン内で観察・比較する対象、画像の説明文、掲載先を照合。"
+}

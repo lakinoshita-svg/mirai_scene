@@ -1,0 +1,136 @@
+{
+  "slug": "materials-research-flexing",
+  "order": 249,
+  "name": "材料研究者（高分子）",
+  "category": "研究",
+  "entryTitle": "曲げられる、その先の使い方。",
+  "description": "柔らかさと繰り返し使用の条件を考える。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "材料工学",
+    "化学"
+  ],
+  "learningIds": [
+    "materials"
+  ],
+  "learning": "高分子材料の学びでは、物質の構造と性質、試験による評価を扱います。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "高分子化学技術者",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/308",
+    "checkedAt": "2026-11-19",
+    "background": "材料研究者（高分子）の仕事を参考にした架空の職場設定です。試験条件と試料をそろえ、複数の結果と未確認条件を分ける。危険な実験の手順や数値を出題せず、試験の結果を製品寿命や全用途に一般化しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "柔らかいの意味",
+      "situation": "高分子材料の研究者として、曲げて使う部材を検討します。依頼は『柔らかく長く使える』です。安全な試験計画を担当者と決めます。",
+      "question": "何を整理する？",
+      "contextExplanation": "曲げやすさと繰り返しに耐えることは別の性質です。",
+      "insight": "曲げやすさと戻りやすさを聞き分ける",
+      "perspective": "曲げる時に必要な力と、手を離した後にどう戻るかは別です。使う場面をもとに両方を考えます。",
+      "reflectionResponse": "「柔らかくても、戻らないと困る使い道がありそう。」",
+      "workConnection": "材料研究者（高分子）の材料要求の具体化を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "曲げる範囲",
+          "explanation": "普段の使い方で部材がどんな形になるかを尋ねます。",
+          "benefit": "必要な変形を定められます。",
+          "caution": "無理な使い方は別に扱います。"
+        },
+        {
+          "id": "option-2",
+          "label": "使う頻度",
+          "explanation": "一度曲がればよいのか、何度も動かすのかを聞きます。",
+          "benefit": "評価の計画に使えます。",
+          "caution": "頻度だけで寿命は決まりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "戻る形の希望",
+          "explanation": "使い終わった後にどの形を保つ必要があるかを確かめます。",
+          "benefit": "必要な復元性を考えられます。",
+          "caution": "環境条件も影響します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "比較の組み方",
+      "situation": "候補の樹脂を同じ形で試験します。承認された手順と保護措置のもと、変化を記録します。",
+      "question": "記録の重点は？",
+      "contextExplanation": "試験開始時だけでなく、途中の変化も見ると原因を考えやすくなります。",
+      "insight": "繰り返した途中の変化を記録する",
+      "perspective": "最初と最後だけでなく、必要な力や戻り方がいつから変わるかを追うと、候補間の違いを説明できます。",
+      "reflectionResponse": "「壊れた時だけでなく、その前から変わったところを見つけたい。」",
+      "workConnection": "材料研究者（高分子）の材料試験を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "曲げる力の変化",
+          "explanation": "同じ条件で曲げたときに必要な力を時点ごとに比べます。",
+          "benefit": "扱いの変化を追えます。",
+          "caution": "測定条件をそろえます。"
+        },
+        {
+          "id": "option-2",
+          "label": "表面の状態",
+          "explanation": "同じ場所の表面を追い、いつから見た目が変わったかを記します。",
+          "benefit": "外観の変化を見られます。",
+          "caution": "内部の状態は外観だけでは分かりません。"
+        },
+        {
+          "id": "option-3",
+          "label": "元へ戻る程度",
+          "explanation": "力を取り除いて同じ時間が経ったところで形を比べます。",
+          "benefit": "復元性を評価できます。",
+          "caution": "待つ時間によって結果が変わります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "試験と寿命を分ける",
+      "situation": "候補間で差が出ました。営業から『何年使えると言えるか』と質問があります。",
+      "question": "どう伝える？",
+      "contextExplanation": "試験回数をそのまま使用年数には換算しません。実際の環境との差を示します。",
+      "insight": "試験結果を言える範囲で伝える",
+      "perspective": "繰り返し試験で見えた材料間の差と、使用環境による寿命の見通しは、必要な根拠が異なります。",
+      "reflectionResponse": "「試験を何回したかと、何年使えるかの間には何があるんだろう。」",
+      "workConnection": "材料研究者（高分子）の評価結果の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認した条件",
+          "explanation": "どんな条件で何が確かめられたかを営業に説明します。",
+          "benefit": "結果の意味が伝わります。",
+          "caution": "用途の条件との対応も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "未確認の使い方",
+          "explanation": "使用時の温度など、試験と違う可能性のある条件を示します。",
+          "benefit": "追加評価を相談できます。",
+          "caution": "不確かさだけで話を終えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "比較としての結果",
+          "explanation": "基準材と候補材を同条件で比べた差として伝えます。",
+          "benefit": "選定の材料になります。",
+          "caution": "全条件で優れるとは言いません。"
+        }
+      ]
+    }
+  ]
+}

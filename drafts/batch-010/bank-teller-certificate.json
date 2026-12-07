@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-certificate",
+  "order": 277,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "必要な証明を、取り違えずに。",
+  "description": "証明書の依頼内容と交付条件を確認する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の学びは、取引の仕組みと正確な事務処理につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "銀行窓口担当者の仕事を参考にした架空の職場設定です。銀行ごとの本人確認・受付手順に従う。相続の権利判断は担当窓口等へつなぎ、一律の必要書類・手数料・発行期日を断定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "何を証明したいか",
+      "situation": "銀行窓口で証明書の相談です。本人・代理権の確認と個人情報管理は所定手順で行います。提出先の求める内容がまだ曖昧です。",
+      "question": "何を聞く？",
+      "contextExplanation": "銀行が作成する書類と提出先が受け付ける条件は別に確認します。",
+      "insight": "証明したい日と提出期限を聞き分ける",
+      "perspective": "何日時点の残高などを証明したいかと、何日までに提出したいかは別々の情報です。",
+      "reflectionResponse": "「同じ「日付」でも、証明する日と提出する日は違うんだ。」",
+      "workConnection": "銀行窓口担当者の証明書の受付を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "提出先の案内",
+          "explanation": "必要事項を一緒に確認します。",
+          "benefit": "書類の種類を絞れます。",
+          "caution": "提出先の判断を銀行が代行しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "対象の日付",
+          "explanation": "残高などの基準日か、取引の対象期間かを提出先の案内で確かめます。",
+          "benefit": "期間の取り違えを減らせます。",
+          "caution": "発行できる範囲も確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "必要な時期",
+          "explanation": "提出期限を聞きます。",
+          "benefit": "手続の見通しを相談できます。",
+          "caution": "発行日を即答しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "準備条件を伝える",
+      "situation": "担当部署で対応可能な書類と受付条件を確認しました。料金は現行の公式案内に従います。",
+      "question": "説明の重点は？",
+      "contextExplanation": "希望する内容、銀行が発行する内容、未確認事項を分けます。",
+      "insight": "発行できる範囲を明確にする",
+      "perspective": "銀行が記載できる事項を提出先の要求と並べ、合わない項目は提出先に確認できるように伝えます。",
+      "reflectionResponse": "「書類が発行されたら必ず受け付けてもらえる、とは限らない。」",
+      "workConnection": "銀行窓口担当者の書類発行の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "記載内容の確認",
+          "explanation": "証明する範囲を説明します。",
+          "benefit": "目的とのずれを探せます。",
+          "caution": "提出先での受理は保証しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "手続と所要の案内",
+          "explanation": "受付後の流れを示します。",
+          "benefit": "準備の予定を立てられます。",
+          "caution": "確認事項で時間が変わる場合があります。"
+        },
+        {
+          "id": "option-3",
+          "label": "交付方法の確認",
+          "explanation": "銀行が認める方法を示します。",
+          "benefit": "受け取りを計画できます。",
+          "caution": "代理受取には別の確認が必要です。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "受け渡しまで追う",
+      "situation": "書類が完成しました。本人・権限と対象の照合は必ず実施します。",
+      "question": "管理の重点は？",
+      "contextExplanation": "依頼と完成物を結び、未交付の物を不用意に見える所へ置きません。",
+      "insight": "書類の完成と受け渡しを区別する",
+      "perspective": "完成、連絡、交付を別々に記録すると、渡したつもりで書類が保管されたままになることを防ぎやすくなります。",
+      "reflectionResponse": "「連絡が済んでも、まだ本人には届いていないことがある。」",
+      "workConnection": "銀行窓口担当者の交付管理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "依頼番号と照合",
+          "explanation": "受付記録につなぎます。",
+          "benefit": "取り違えを探せます。",
+          "caution": "番号だけで本人確認を省きません。"
+        },
+        {
+          "id": "option-2",
+          "label": "未交付を区別",
+          "explanation": "処理の状態を記録します。",
+          "benefit": "渡し忘れを探せます。",
+          "caution": "保管期限など銀行のルールも守ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "連絡状況を残す",
+          "explanation": "連絡済みか共有します。",
+          "benefit": "重複連絡を減らせます。",
+          "caution": "連絡先の取扱いに注意します。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "hr-training-practice",
+  "order": 186,
+  "name": "人事担当者",
+  "category": "事務",
+  "entryTitle": "研修で学んだことを、仕事へつなぐ。",
+  "description": "研修後の様子を聞き、学びを実務で使える支援を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経営学",
+    "人材育成"
+  ],
+  "learningIds": [
+    "business"
+  ],
+  "learning": "人事や経営の学びでは、人が働き学ぶ環境を考えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "人事事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/432",
+    "checkedAt": "2026-11-18",
+    "background": "従業員の教育訓練を参照。研修評価を個人の能力判定と混同しない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "満足度は高かった",
+      "situation": "あなたは人事担当者。社内の業務研修は好評でしたが、現場で活用されたかは分かりません。",
+      "question": "研修後に何を確認する？",
+      "contextExplanation": "楽しかったという感想と、仕事で使えることは別です。学んだ内容を使う機会、難しかった点、職場の条件を聞きます。研修を生かせない理由を本人の努力だけに求めません。",
+      "insight": "学びと実務の間を見る",
+      "reflectionResponse": "教えて終わりではなく、仕事で使われるところまで見る。その人事の役割が気になったのかもしれません。",
+      "perspective": "学びと実務の間を見る",
+      "workConnection": "教育訓練の効果と運用確認。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "使った場面を聞く",
+          "explanation": "研修の内容をどの作業で試したか尋ねます。",
+          "benefit": "実務とのつながりを具体化できる。",
+          "caution": "使う機会がなかった人を低く評価しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "使いにくかった理由を聞く",
+          "explanation": "時間、道具、ルールなどの条件を確認します。",
+          "benefit": "職場側の課題も探せる。",
+          "caution": "個人の意見を部署全体の事実にはしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "職場でどんな支援があったか聞く",
+          "explanation": "学んだ手順を試す機会や、困ったときに上司へ相談できる場があったかを聞きます。",
+          "benefit": "周囲の支援を検討できる。",
+          "caution": "監視や責任追及の調査にしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "現場では少し違う",
+      "situation": "参加者から「練習例と実務の帳票が違う」と声が出ました。人事は現場担当と内容を検討します。",
+      "question": "どんな支援を考える？",
+      "contextExplanation": "研修の原則を仕事へ移すには、現場との違いを埋める必要があります。実務例、質問、短い試行を用意できますが、人事だけで現場の業務ルールを変えません。",
+      "insight": "学んだ原則を現場の形へ移す",
+      "reflectionResponse": "同じ説明を繰り返すより、実際の仕事へ近づける。その支援が面白かったのかもしれません。",
+      "perspective": "学んだ原則を現場の形へ移す",
+      "workConnection": "現場と協働した研修内容の検討。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "許可された実務例で補足する",
+          "explanation": "機密を除き、現場担当と例を作ります。",
+          "benefit": "学びを使う箇所が見えやすい。",
+          "caution": "例の都合で業務規程を変えません。"
+        },
+        {
+          "id": "option-2",
+          "label": "質問を集めて相談会を開く",
+          "explanation": "講師と現場担当が答えられる場を相談します。",
+          "benefit": "参加者の具体的な疑問を扱える。",
+          "caution": "勤務時間や参加負担も調整します。"
+        },
+        {
+          "id": "option-3",
+          "label": "短い試行課題を現場と決める",
+          "explanation": "業務に無理のない範囲で学びを試します。",
+          "benefit": "実際のつまずきを確かめられる。",
+          "caution": "失敗が重大影響を生む業務を無断で試させません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の研修へ何を残す？",
+      "situation": "補足の支援を行い、活用できた例と難しい例が集まりました。次の研修計画をまとめます。",
+      "question": "評価をどう整理する？",
+      "contextExplanation": "成果は研修だけでなく職場環境にも左右されます。例と条件を分け、説明内容、練習、現場支援のどこを整えるか考えます。参加者の順位付けを目的にしません。",
+      "insight": "学びが使われる条件を残す",
+      "reflectionResponse": "できた人の方法をそのまま押し付けず、条件まで見る。その改善が気になったのかもしれません。",
+      "perspective": "学びが使われる条件を残す",
+      "workConnection": "研修評価と次回計画。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "活用例と条件をまとめる",
+          "explanation": "どんな職場条件で使えたか併記します。",
+          "benefit": "他の部署で試す時の参考になる。",
+          "caution": "成功例を全員の義務にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "残る困難を種類で分ける",
+          "explanation": "知識、資料、業務環境などを整理します。",
+          "benefit": "必要な支援先を検討できる。",
+          "caution": "複数要因が重なることも考えます。"
+        },
+        {
+          "id": "option-3",
+          "label": "研修の目的と結果を照合する",
+          "explanation": "事前の狙いに対して確認できた範囲を示します。",
+          "benefit": "満足度だけでない評価になる。",
+          "caution": "測れていない効果を推測で埋めません。"
+        }
+      ]
+    }
+  ]
+}

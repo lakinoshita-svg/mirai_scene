@@ -1,0 +1,136 @@
+{
+  "slug": "real-estate-sales-listing",
+  "order": 182,
+  "name": "不動産営業",
+  "category": "営業",
+  "entryTitle": "物件の魅力を、確かな情報で。",
+  "description": "貸主から預かった物件情報を、借りたい人へ伝わる案内に整える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "不動産",
+    "法律"
+  ],
+  "learningIds": [
+    "real-estate"
+  ],
+  "learning": "不動産の学びは、物件・取引の知識と相手への説明につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "住宅・不動産営業",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/59",
+    "checkedAt": "2026-11-19",
+    "background": "物件調査・写真撮影・情報掲載を参照。広告規則の具体的解釈は担当者と確認する。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "「明るくて便利」と聞いた",
+      "situation": "あなたは不動産営業。貸主から賃貸物件の案内を依頼されました。魅力の話を聞きましたが、掲載前に事実を確認します。",
+      "question": "どの情報から裏付ける？",
+      "contextExplanation": "所有者の感想と物件の確認済み情報は分けます。設備や周辺状況を資料と現地で照合し、未確認の性能を宣伝しません。掲載は社内の確認手順に従います。",
+      "insight": "魅力を事実から伝える",
+      "reflectionResponse": "よく見せるための言葉より、確かな情報を集める。その営業の仕事が気になったのかもしれません。",
+      "perspective": "魅力を事実から伝える",
+      "workConnection": "物件調査と掲載資料の作成。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "設備の状態を確認する",
+          "explanation": "設備一覧と現地を照合し、使用条件も確認します。",
+          "benefit": "借りる人が比較する情報をそろえられる。",
+          "caution": "見ただけで故障がないと保証しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "周辺施設の情報を確かめる",
+          "explanation": "所在地や利用状況を信頼できる資料で確認します。",
+          "benefit": "生活を考える材料を伝えられる。",
+          "caution": "営業時間などの変動にも注意します。"
+        },
+        {
+          "id": "option-3",
+          "label": "写真の撮影条件を記録する",
+          "explanation": "撮影日と箇所を整理し、現況との対応を見ます。",
+          "benefit": "古い写真との取り違えを防ぎやすい。",
+          "caution": "写真だけで一日の明るさを保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "良い点と気になる点",
+      "situation": "調査すると収納は広い一方、入口に段差がありました。案内資料でどう伝えるか検討します。",
+      "question": "情報をどの形にまとめる？",
+      "contextExplanation": "魅力と利用上の条件は一緒に伝えます。目立たない所へ不便を隠すのでなく、相手が暮らし方を判断できるよう整理します。契約前の重要事項説明は、宅地建物取引士が行います。",
+      "insight": "判断に必要な条件を隠さない",
+      "reflectionResponse": "魅力だけではなく、使う時に気になる条件も伝える。その誠実な案内が面白かったのかもしれません。",
+      "perspective": "判断に必要な条件を隠さない",
+      "workConnection": "物件説明資料の整理。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "場所ごとに特徴と条件をまとめる",
+          "explanation": "入口、居室、収納の情報を対応させます。",
+          "benefit": "暮らしの動きを想像しやすい。",
+          "caution": "資料だけで利用可能性を断定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "現地で確認する点を示す",
+          "explanation": "段差や動線など見てもらう箇所を案内します。",
+          "benefit": "内見の目的を持ちやすい。",
+          "caution": "事前に伝えるべき情報を内見まで伏せません。"
+        },
+        {
+          "id": "option-3",
+          "label": "写真と説明の対応を整える",
+          "explanation": "段差等が分かる写真に確認済みの説明を添えます。",
+          "benefit": "言葉だけの誤解を減らせる。",
+          "caution": "広角等による印象の違いにも注意します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "掲載後に設備が変わる",
+      "situation": "貸主から設備の入替えが終わったと連絡がありました。管理担当と現況を確認し、案内を整えます。",
+      "question": "どこまで情報をそろえる？",
+      "contextExplanation": "一つのページを直しても、他の資料や案内担当が古い情報のままでは食い違います。確認した日と対象を残し、関係する媒体をそろえます。",
+      "insight": "情報を渡す先まで管理する",
+      "reflectionResponse": "物件の情報は作って終わりではない。その後も整合を保つ仕事が気になったのかもしれません。",
+      "perspective": "情報を渡す先まで管理する",
+      "workConnection": "物件情報の管理と共有。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "現況と掲載資料を照合する",
+          "explanation": "確認済みの仕様や写真へそろえます。",
+          "benefit": "問い合わせとの食い違いを減らせる。",
+          "caution": "連絡だけで完了とせず確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "案内担当へ対象箇所を共有する",
+          "explanation": "何が確認できたか記録とともに伝えます。",
+          "benefit": "口頭案内もそろえやすい。",
+          "caution": "個々の担当が受け取れたかも確かめます。"
+        },
+        {
+          "id": "option-3",
+          "label": "関連する媒体を一覧で点検する",
+          "explanation": "店頭資料や掲載先を照合します。",
+          "benefit": "残った古い情報を探せる。",
+          "caution": "外部媒体の反映状況も確認します。"
+        }
+      ]
+    }
+  ]
+}

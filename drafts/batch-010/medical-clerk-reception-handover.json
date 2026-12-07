@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-reception-handover",
+  "order": 274,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "途中の受付を、迷わず引き継ぐ。",
+  "description": "窓口業務の状態と確認待ちを整理する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務の学びには、受付状況を記録し、交代後も患者の手続が続くよう院内で連携する仕事があります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "医療事務の仕事を参考にした架空の職場設定です。文書内容の医学的判断、診療の順番・必要性は医療職へつなぐ。旧い保険証手順、診療報酬の具体的な金額や点数は転用しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "交代の時間",
+      "situation": "医療事務の受付で交代します。会計待ち、書類確認待ち、案内済みが混在しています。患者情報は院内の権限内で扱います。",
+      "question": "引き継ぎの軸は？",
+      "contextExplanation": "氏名の一覧だけでなく、どこまで済み、何を待つかを明確にします。",
+      "insight": "交代しても次にすることが見えるようにする",
+      "perspective": "受付の段階、返事を待つ部署、連絡を約束した時刻がそろうと、交代した人も次の対応を選べます。",
+      "reflectionResponse": "「人の名前だけでは、次に何をすればいいか分からない。」",
+      "workConnection": "医療事務の受付の連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "進行段階で分ける",
+          "explanation": "受付ごとの状態を示します。",
+          "benefit": "次の対応を選べます。",
+          "caution": "状態の更新漏れを防ぐ必要があります。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認先で分ける",
+          "explanation": "回答待ちの部署を整理します。",
+          "benefit": "照会を重複しにくいです。",
+          "caution": "患者ごとの対応関係も残します。"
+        },
+        {
+          "id": "option-3",
+          "label": "返答予定を並べる",
+          "explanation": "伝えた連絡予定を示します。",
+          "benefit": "約束を引き継げます。",
+          "caution": "診療の順序を事務で変えません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "情報が食い違う",
+      "situation": "引き継ぎメモには案内済みとありますが、本人はまだ説明を聞いていないと話します。",
+      "question": "確認の入口は？",
+      "contextExplanation": "記録だけで本人を否定せず、内容と相手、時点を確認します。",
+      "insight": "「案内済み」が何を指すか確かめる",
+      "perspective": "事務が記録した案内と、患者が待っている説明が同じとは限りません。内容、相手、時点から照合します。",
+      "reflectionResponse": "「同じ「説明」と言っていても、別の用件を思い浮かべているかも。」",
+      "workConnection": "医療事務の事務対応の照合を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "伝えた内容",
+          "explanation": "どの説明かを確かめます。",
+          "benefit": "別の案内との混同を探せます。",
+          "caution": "本人に同じ話を繰り返させすぎません。"
+        },
+        {
+          "id": "option-2",
+          "label": "対応した相手",
+          "explanation": "必要な範囲で確認します。",
+          "benefit": "伝達の経路が分かります。",
+          "caution": "家族への説明にも権限確認が必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "記録の時点",
+          "explanation": "処理の前後を確認します。",
+          "benefit": "更新のずれを探せます。",
+          "caution": "時刻だけで真偽を決めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "引き継ぎを整える",
+      "situation": "確認後、必要な案内を実施しました。交代時の抜けを減らす方法を検討します。",
+      "question": "改善の重点は？",
+      "contextExplanation": "記録量を増やすだけでなく、次の担当が行動できる情報を残します。",
+      "insight": "次の担当が動ける記録を作る",
+      "perspective": "「対応中」で止めず、次の行動と確認する人が分かると、交代の間に待ち続ける受付を見つけられます。",
+      "reflectionResponse": "「次に自分が読むつもりで、何を待っているか書きたい。」",
+      "workConnection": "医療事務の受付業務の整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "次の対応欄",
+          "explanation": "「担当部署からの返事を受けて本人へ案内」など、次に行うことを残します。",
+          "benefit": "手を付けやすいです。",
+          "caution": "完了後の反映も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "担当と期限",
+          "explanation": "確認責任を明確にします。",
+          "benefit": "待ち続ける状態を減らせます。",
+          "caution": "診療の判断は医療職が行います。"
+        },
+        {
+          "id": "option-3",
+          "label": "短い読み合わせ",
+          "explanation": "重要事項を口頭でも確認します。",
+          "benefit": "解釈のずれを探せます。",
+          "caution": "周囲に個人情報が聞こえない場所で行います。"
+        }
+      ]
+    }
+  ]
+}

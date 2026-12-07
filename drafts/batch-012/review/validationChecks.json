@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-11-19",
+  "reviewRecord": "pass",
+  "isolatedDraftBuild": "pass",
+  "allContentBuild": {
+    "experiences": 344,
+    "status": "pass"
+  },
+  "limitations": [
+    "構造と表示用データの検証であり、内容の実務監修や公開承認ではない。"
+  ]
+}

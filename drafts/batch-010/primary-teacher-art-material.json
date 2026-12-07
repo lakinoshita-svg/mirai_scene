@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-art-material",
+  "order": 244,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "材料の使い方に、正解は一つ？",
+  "description": "身近な素材で表現を広げる授業を考える。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-19",
+    "background": "小学校教諭の仕事を参考にした架空の職場設定です。学年ごとの到達基準を断定しない架空の授業。児童の言葉・操作・記録から理解を捉え、一つの発言や作品で能力を判定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "何を作るか迷う",
+      "situation": "図工の授業です。安全を確認した紙や布を用意しましたが、完成例がないと始めにくい児童がいます。",
+      "question": "どう支える？",
+      "contextExplanation": "全員を同じ作品へ導かず、素材に触れて考える入口を作ります。",
+      "insight": "素材から発想するきっかけを作る",
+      "perspective": "形が浮かばないときは、紙や布を折る、重ねる、触って選ぶなど、手を動かせる小さな入口が使えます。",
+      "reflectionResponse": "「作る物を最初に決めなくても、触っていたら思いつくかも。」",
+      "workConnection": "小学校教諭の図工の制作支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "触り方を試す",
+          "explanation": "一枚の紙を折った時と布を折った時の違いを試します。",
+          "benefit": "素材の特徴に気づけます。",
+          "caution": "技法の練習だけで終えません。"
+        },
+        {
+          "id": "option-2",
+          "label": "気になる素材を選ぶ",
+          "explanation": "気になった手触りや色を手がかりに一つ手に取ります。",
+          "benefit": "自分の入口を持てます。",
+          "caution": "選ぶのが難しい子も支えます。"
+        },
+        {
+          "id": "option-3",
+          "label": "小さな組み合わせ",
+          "explanation": "紙と布を一枚ずつ合わせて、見えた形から考えます。",
+          "benefit": "発想の負担を減らせます。",
+          "caution": "組み合わせの数を固定しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "予定と違う形になる",
+      "situation": "制作中、布が思った形で立たず困っています。道具の安全な使い方を守って試します。",
+      "question": "声かけの方向は？",
+      "contextExplanation": "教師が完成させず、意図と材料の性質を一緒に考えます。",
+      "insight": "うまくいかない形の続きを考える",
+      "perspective": "布を立たせたい理由を聞くと、支えを試すのか、垂れる形を作品に生かすのかを児童自身が選べます。",
+      "reflectionResponse": "「困っているときに、先生が作る前に自分の考えを聞いてほしい。」",
+      "workConnection": "小学校教諭の表現過程への援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "表したいことを聞く",
+          "explanation": "布で表したかった形を指や言葉で示してもらいます。",
+          "benefit": "工夫の方向を選べます。",
+          "caution": "教師の解釈を押し付けません。"
+        },
+        {
+          "id": "option-2",
+          "label": "支え方を一緒に試す",
+          "explanation": "小さな布で支えを試し、どの形を使いたいか本人に任せます。",
+          "benefit": "素材の扱いを学べます。",
+          "caution": "手伝いすぎないようにします。"
+        },
+        {
+          "id": "option-3",
+          "label": "今の形を見直す",
+          "explanation": "垂れた形が何に見えるかを聞き、元の案も選べるようにします。",
+          "benefit": "別の発想につながります。",
+          "caution": "元の思いを諦めさせません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "作品を見合う",
+      "situation": "完成した作品を見合います。速さや見栄えだけで比べないようにします。",
+      "question": "何を共有する？",
+      "contextExplanation": "表現したかったことと工夫の過程を聞き、感じ方の違いを尊重します。",
+      "insight": "作品に残った試行を見つける",
+      "perspective": "できあがった作品だけからは見えない試し方を聞くと、同じ材料で違う表し方ができることを共有できます。",
+      "reflectionResponse": "「友達の作品で、どこを試し直したか聞いてみたい。」",
+      "workConnection": "小学校教諭の鑑賞活動の構成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "試した工夫",
+          "explanation": "試す前と後で使い方が変わった部分を指してもらいます。",
+          "benefit": "過程を認め合えます。",
+          "caution": "話すのが苦手なら指し示す方法も使います。"
+        },
+        {
+          "id": "option-2",
+          "label": "見つけた特徴",
+          "explanation": "重なった布の見え方など、気づいた材料の特徴を伝え合います。",
+          "benefit": "別の見方に触れられます。",
+          "caution": "評価語だけで終えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次に試したいこと",
+          "explanation": "もう一度その材料に触れたら試したいことを聞きます。",
+          "benefit": "新しい表現につながります。",
+          "caution": "全員に追加制作を求めません。"
+        }
+      ]
+    }
+  ]
+}

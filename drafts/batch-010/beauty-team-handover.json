@@ -1,0 +1,136 @@
+{
+  "slug": "beauty-team-handover",
+  "order": 230,
+  "name": "美容師",
+  "category": "美容",
+  "entryTitle": "次の美容師にも、希望が伝わるように。",
+  "description": "施術を分担する店で希望と確認事項を共有する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "美容",
+    "接客・コミュニケーション"
+  ],
+  "learningIds": [
+    "beauty"
+  ],
+  "learning": "美容の学びでは技術に加え、髪の状態と希望に合った説明も大切です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "美容師",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+    "checkedAt": "2026-11-19",
+    "background": "美容師の仕事を参考にした架空の職場設定です。美容師として希望と仕上がりを確かめる。写真の完全な再現や次回も同じ希望とは断定しない。眼鏡の修理・疾病の判断とは区別する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "担当を引き継ぐ",
+      "situation": "美容師として、カット後のブローを別の美容師に引き継ぎます。衛生と施術の安全情報は店の手順で共有します。",
+      "question": "希望の伝え方は？",
+      "contextExplanation": "工程が変わっても、本人の希望が途切れないようにします。",
+      "insight": "次の美容師に希望を渡す",
+      "perspective": "伝える範囲は次の工程に必要なこと。丸みをどこに出したいかなど、仕上げに使える形で引き継ぎます。",
+      "reflectionResponse": "「同じ「丸く」でも、どの辺かまで伝えると引き継げそう。」",
+      "workConnection": "美容師の美容施術の分担を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "仕上がりの重点",
+          "explanation": "どの位置に丸みがほしいかを、本人と確認した言葉で伝えます。",
+          "benefit": "目指す印象を合わせられます。",
+          "caution": "抽象的な言葉だけでは不十分です。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人が気にする箇所",
+          "explanation": "顔まわりで特に確認してほしい位置を示します。",
+          "benefit": "確認の重点が分かります。",
+          "caution": "他の箇所の確認も省きません。"
+        },
+        {
+          "id": "option-3",
+          "label": "普段の整え方",
+          "explanation": "家で使う道具や朝にかけられる時間のうち、仕上げに関係する点を伝えます。",
+          "benefit": "再現しやすい案内にできます。",
+          "caution": "必要な範囲だけ共有します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "違う希望が出た",
+      "situation": "ブローの前に客が『今日は少し動きを出したい』と話しました。施術範囲内で可能か確認します。",
+      "question": "どう確認する？",
+      "contextExplanation": "以前の記録より今の希望を聞き、必要ならカットした美容師とも確認します。",
+      "insight": "今日の希望を聞き直す",
+      "perspective": "「動き」は毛先だけか全体かでも印象が違います。引き継いだ内容に、いま聞いた希望を重ねます。",
+      "reflectionResponse": "「さっきと違う希望でも、聞いてもらえたら言いやすい。」",
+      "workConnection": "美容師の施術中の要望確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "動きの程度を聞く",
+          "explanation": "どの辺りの毛先をどの程度動かしたいかを鏡で示してもらいます。",
+          "benefit": "希望の幅を合わせられます。",
+          "caution": "言葉だけなら鏡でも確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "今日の予定を聞く",
+          "explanation": "仕上がりを保ちたい時間など、施術に関係する範囲を聞きます。",
+          "benefit": "案を選びやすいです。",
+          "caution": "私生活を必要以上に聞きません。"
+        },
+        {
+          "id": "option-3",
+          "label": "普段との違いを聞く",
+          "explanation": "いつもの形のどこを今日は変えたいかを聞きます。",
+          "benefit": "一時的な希望を区別できます。",
+          "caution": "違いを大きくしすぎない確認が必要です。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "仕上がりを共有",
+      "situation": "本人の希望に沿って仕上げました。次回の相談にも使える記録を残します。",
+      "question": "何を分けて記録する？",
+      "contextExplanation": "今日だけの希望と普段の好みを混同しないようにします。",
+      "insight": "一日だけの希望を書き分ける",
+      "perspective": "その日の仕上げと、いつもの好みを分けると、次回の美容師が思い込みで同じ形を勧めずに済みます。",
+      "reflectionResponse": "「記録に「今日は」とあるだけで、次の人が聞き直せそう。」",
+      "workConnection": "美容師の顧客情報の記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "普段の希望と今回の希望",
+          "explanation": "普段の丸みと、今回だけ加えた毛先の動きを分けて残します。",
+          "benefit": "次回に確認しやすいです。",
+          "caution": "記録を本人の固定的な好みにしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "施術と本人の反応",
+          "explanation": "仕上げた箇所と、それを見た本人の言葉を別々に記します。",
+          "benefit": "結果を振り返れます。",
+          "caution": "美容師の印象と混ぜません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次回に聞きたい点",
+          "explanation": "次回来店した時に、家で扱いやすかった場所を聞けるようにします。",
+          "benefit": "相談をつなげられます。",
+          "caution": "不要な情報は集めません。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "aircraft-mechanic-parts-identity",
+  "order": 286,
+  "name": "航空整備士",
+  "category": "航空",
+  "entryTitle": "似ている部品でも、同じとは限らない。",
+  "description": "部品の適合確認を情報と記録から支える。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "航空整備",
+    "航空工学"
+  ],
+  "learningIds": [
+    "aviation"
+  ],
+  "learning": "航空整備では技術資料を読み、対象と手順を正確に確認する力を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "航空整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
+    "checkedAt": "2026-11-19",
+    "background": "航空整備士の仕事を参考にした架空の職場設定です。有効な技術資料・対象・適用範囲・作業権限を確認する。部品や工具の独自代用、未承認の手順変更、個人の運航可否判断は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "部品情報を照合",
+      "situation": "航空整備士です。交換予定の部品が届きました。承認された資料と所定手順で部品番号・適合・状態等を全て確認します。",
+      "question": "確認資料をどう整理する？",
+      "contextExplanation": "見た目や経験だけで代用しません。疑義があれば作業を保留し、担当へ照会します。",
+      "insight": "見た目が似た部品を記録で見分ける",
+      "perspective": "機体への適用、実物の識別、受け渡しの記録は別の確認です。そろって初めて使える部品かを所定の手順で確かめられます。",
+      "reflectionResponse": "「同じ形の部品を見て、どの機体に使えるかは何で確かめるんだろう。」",
+      "workConnection": "航空整備士の整備部品の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "対象機との対応",
+          "explanation": "機体と適用条件を並べます。",
+          "benefit": "照合の関係が見えます。",
+          "caution": "資料の有効性も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "部品の識別情報",
+          "explanation": "実物と書類を対応させます。",
+          "benefit": "取り違えを探せます。",
+          "caution": "番号以外の必要確認も省きません。"
+        },
+        {
+          "id": "option-3",
+          "label": "受け渡しの記録",
+          "explanation": "供給担当の情報を整理します。",
+          "benefit": "疑問の照会先が分かります。",
+          "caution": "受領しただけで使用可能としません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "疑義を伝える",
+      "situation": "実物表示と書類に食い違いがあり、使用を保留しました。所定の担当へ照会します。",
+      "question": "報告の重点は？",
+      "contextExplanation": "整備士が都合のよい記載を選びません。安全に保留状態を管理します。",
+      "insight": "不一致をそのまま照会できる形にする",
+      "perspective": "実物と書類のどこが食い違ったか、どの作業を止めたかを分けると、責任者が確認すべき範囲を絞れます。",
+      "reflectionResponse": "「片方を正しいと決めずに、違う二つの記載を渡したい。」",
+      "workConnection": "航空整備士の整備上の照会を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "食い違う箇所",
+          "explanation": "両方の記載を示します。",
+          "benefit": "疑問を共有しやすいです。",
+          "caution": "写し間違いにも注意します。"
+        },
+        {
+          "id": "option-2",
+          "label": "対象と作業段階",
+          "explanation": "どこで止めたか伝えます。",
+          "benefit": "影響範囲が分かります。",
+          "caution": "保留した部品の管理も必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "確認した資料",
+          "explanation": "参照情報を添えます。",
+          "benefit": "照会を進めやすいです。",
+          "caution": "回答前に作業を再開しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "確認結果を残す",
+      "situation": "責任者から所定の判断が伝えられました。承認された部品で整備を行い、必要な検査と確認を受けます。",
+      "question": "記録の重点は？",
+      "contextExplanation": "交換と確認を記録し、運航可否は権限を持つ者の判断に従います。",
+      "insight": "交換から確認まで追跡できるようにする",
+      "perspective": "取り付けた部品と確認結果を対象に結び、照会の判断を残しておくと、次の整備で経緯をたどれます。",
+      "reflectionResponse": "「後で別の人が同じ部品を見た時、判断の理由まで分かるといい。」",
+      "workConnection": "航空整備士の整備記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "取り付けた部品",
+          "explanation": "識別情報を対応させます。",
+          "benefit": "後から追跡できます。",
+          "caution": "取り外した物も所定どおり管理します。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認した結果",
+          "explanation": "検査の記録を残します。",
+          "benefit": "完了状態を共有できます。",
+          "caution": "記入だけで検査実施とはしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "照会の経緯",
+          "explanation": "判断根拠を結びます。",
+          "benefit": "同じ疑問を追えます。",
+          "caution": "別の機体へ無条件に適用しません。"
+        }
+      ]
+    }
+  ]
+}

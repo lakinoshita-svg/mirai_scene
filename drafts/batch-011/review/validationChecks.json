@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-11-19",
+  "batchId": "batch-011",
+  "experiences": 24,
+  "scenes": 72,
+  "options": 216,
+  "review": "同じAIによる二巡の自己確認。独立レビュー・実務者監修・高校生の試読・公開承認は未実施。",
+  "checks": {
+    "reviewRecord": {
+      "status": "pass",
+      "scope": "24原稿のハッシュ、72シーン、216案と確認記録が一致"
+    },
+    "schemaAndBuild": {
+      "status": "pass",
+      "scope": "公開元19件と新規24件を合わせた下書き検証。全324件の別環境でも705ページ生成"
+    },
+    "html": {
+      "status": "pass",
+      "checkedAt": "2026-11-19",
+      "experiences": 24,
+      "questions": 72,
+      "answers": 216,
+      "localReferences": 411,
+      "missing": [],
+      "buildSourceMatches": true,
+      "scope": "生成HTMLと内部参照の静的確認。ブラウザ操作・レイアウトの目視確認ではない。"
+    },
+    "http": {
+      "status": "pass",
+      "catalogCount": 324,
+      "requestCount": 30,
+      "previewNoindex": true
+    },
+    "automatedTests": {
+      "status": "pass",
+      "passed": 66,
+      "failed": 0,
+      "scope": "共通設定を含む通常ビルド後の既存テスト"
+    },
+    "browser": {
+      "status": "notCompleted",
+      "reason": "対象Chromeウィンドウの読み取りは可能だが、操作時に failed to activate captured window。再選択後の再試行も同じ結果。PC/SPの操作とページ上の目視確認は未完了。"
+    },
+    "sources": {
+      "status": "checked",
+      "scope": "24職種のjob tag本文、自社資料との対応、3件の補足一次資料。原稿の創作部分の実証ではない。"
+    },
+    "externalConnections": {
+      "status": "notCompleted",
+      "scope": "学校・教材IDは提供済みデータと一致。本番検索結果、広告配信、進路ナビ導入先での結合確認は未実施。"
+    }
+  }
+}

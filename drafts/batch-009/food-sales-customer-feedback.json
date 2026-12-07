@@ -1,0 +1,137 @@
+{
+  "slug": "food-sales-customer-feedback",
+  "order": 179,
+  "name": "食品メーカー営業",
+  "category": "営業",
+  "entryTitle": "店の声を、商品づくりへ渡す。",
+  "description": "取引先の使いにくさを具体化し、社内の商品担当へつなぐ。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "商学",
+    "経営学",
+    "マーケティング"
+  ],
+  "learningIds": [
+    "business"
+  ],
+  "learning": "営業の学びでは、相手の話を聞き、社内へ正確に伝える力も重要です。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "食品営業（食品メーカー）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/527",
+    "checkedAt": "2026-11-18",
+    "background": "取引支援と顧客ニーズの収集を参照。安全に関する申出は専用の対応へ分ける。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "「開けにくい」と届いた",
+      "situation": "あなたは食品メーカー営業。飲食店から業務用ソースの袋が開けにくいと相談されました。品質・安全に関わる申出は所定部署へ速やかに共有します。",
+      "question": "使いにくさを何から聞く？",
+      "contextExplanation": "短い感想だけでは、袋そのものか使用場面の問題か分かりません。安全な範囲で、いつどんな動作で困ったか聞きます。無理な開封や危険な再現を求めません。",
+      "insight": "短い声を具体的な場面にする",
+      "reflectionResponse": "不満の一言から、現場の動きを知ろうとする。その聞き方が気になったのかもしれません。",
+      "perspective": "短い声を具体的な場面にする",
+      "workConnection": "顧客の使用状況の把握。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "困った時の作業を聞く",
+          "explanation": "調理のどの段階で開けようとしたか尋ねます。",
+          "benefit": "忙しさや置き場所との関係を考えられる。",
+          "caution": "使う人の不注意と先に決めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "対象の商品と製造単位を確認する",
+          "explanation": "品名や表示を所定の方法で照合します。",
+          "benefit": "社内調査の対象を特定できる。",
+          "caution": "似た商品へ事象を広げて断定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "どこが扱いにくいか聞く",
+          "explanation": "つかむ、切る、注ぐなど困る動作を分けます。",
+          "benefit": "改良を検討する焦点が見える。",
+          "caution": "指定外の開け方を提案しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "社内へどう伝える？",
+      "situation": "聞き取った内容を商品担当と包装担当へ渡します。まだ原因は確定していません。",
+      "question": "報告をどう組み立てる？",
+      "contextExplanation": "現場の声、確認した事実、営業としての仮説を分けると検討しやすくなります。「お客さまが悪い」「包装が悪い」と原因を決めて渡しません。",
+      "insight": "現場の声を検討できる情報にする",
+      "reflectionResponse": "相手の困り事を社内へ翻訳するような役割。その橋渡しが面白かったのかもしれません。",
+      "perspective": "現場の声を検討できる情報にする",
+      "workConnection": "商品担当との連携。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "発言と確認済み情報を分ける",
+          "explanation": "原文の趣旨と品名・状況を区別して記します。",
+          "benefit": "事実と解釈を取り違えにくい。",
+          "caution": "個人情報は必要な範囲に留めます。"
+        },
+        {
+          "id": "option-2",
+          "label": "困る動作を順にまとめる",
+          "explanation": "開封から使用までの流れを示します。",
+          "benefit": "検討する工程を具体化できる。",
+          "caution": "聞いていない動作を創作しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "回答が必要な点を示す",
+          "explanation": "使い方の案内か改良検討か、確認したい点を整理します。",
+          "benefit": "担当部署が返答を準備しやすい。",
+          "caution": "改良の実施を営業だけで約束しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "確認中のことも伝える",
+      "situation": "社内から、現在案内できる扱い方と、検討を続ける事項が届きました。取引先へ返答します。",
+      "question": "調べた内容を、取引先の困り事への返答にどう生かす？",
+      "contextExplanation": "聞きっぱなしにせず返答することは大切ですが、未確定の改良を決定事項のように伝えません。確認済みの案内と検討中の事項を区別します。",
+      "insight": "約束できる範囲で返答する",
+      "reflectionResponse": "すぐ解決できない時も、調べたことを正確に返す。その対応が気になったのかもしれません。",
+      "perspective": "約束できる範囲で返答する",
+      "workConnection": "取引先への確認結果の説明。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "今案内できる方法を説明する",
+          "explanation": "製品担当が確認した取扱いを伝えます。",
+          "benefit": "現場で使える情報を返せる。",
+          "caution": "危険な代用方法を追加しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "検討中の項目と次の連絡を伝える",
+          "explanation": "進捗を共有する時点を社内と調整します。",
+          "benefit": "回答を待つ見通しを持てる。",
+          "caution": "改良完了日を未承認で約束しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "案内で困り事が解けたか聞く",
+          "explanation": "後日、実際の作業でどうだったか確認します。",
+          "benefit": "残る課題を再び社内へつなげられる。",
+          "caution": "一店での改善を全体の解決とはしません。"
+        }
+      ]
+    }
+  ]
+}

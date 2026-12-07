@@ -1,0 +1,135 @@
+{
+  "slug": "lawyer-prevention-seminar",
+  "order": 299,
+  "name": "弁護士",
+  "category": "法律",
+  "entryTitle": "困る前に知っておく、契約の読み方。",
+  "description": "法律の説明を身近な場面に置き換える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "法学"
+  ],
+  "learningIds": [
+    "law"
+  ],
+  "learning": "法律では事実の整理と、根拠に基づく説明を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "弁護士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/89",
+    "checkedAt": "2026-11-19",
+    "background": "弁護士の仕事を参考にした架空の職場設定です。架空の相談で事実・伝聞・推測を整理する。証拠や発言の誘導をせず、秘密を守る。具体的な法的結論・法定期限・勝敗は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "伝えたい問いを選ぶ",
+      "situation": "弁護士として事業者向けの予防法務の講座を準備します。実在の相談情報は使わず、架空の事例を作ります。",
+      "question": "入口の題材は？",
+      "contextExplanation": "条文の暗記だけでなく、仕事で確認する場面につなげます。一般論と個別判断を分けます。",
+      "insight": "契約の言葉が仕事に響く場面を選ぶ",
+      "perspective": "作業範囲、口頭の約束、途中の依頼など、身近な食い違いから始めると、契約の何を確認するかが具体的になります。",
+      "reflectionResponse": "「トラブルになる前に「ここを確かめよう」と気づける講座がいい。」",
+      "workConnection": "弁護士の紛争予防の説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "曖昧な依頼",
+          "explanation": "作業範囲の食い違いを扱います。",
+          "benefit": "合意の確認を考えられます。",
+          "caution": "一例を全契約へ広げません。"
+        },
+        {
+          "id": "option-2",
+          "label": "記録のない約束",
+          "explanation": "確認できる資料を考えます。",
+          "benefit": "記録の意味を学べます。",
+          "caution": "書面がなければ無効と断定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "変更時の連絡",
+          "explanation": "合意の確かめ方を扱います。",
+          "benefit": "途中の行き違いを考えられます。",
+          "caution": "法的効果は個別に確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "説明を分かる形に",
+      "situation": "専門用語が多く、受講者が自分の仕事と結び付けにくい原稿になっています。",
+      "question": "どう構成する？",
+      "contextExplanation": "分かりやすさのために法的条件や例外を消さず、段階を分けて説明します。",
+      "insight": "条件を残したまま専門語を伝える",
+      "perspective": "具体例を一つ使ってから、どんな条件のときにその説明が当てはまるかを示すと、他の取引へ安易に当てはめずに学べます。",
+      "reflectionResponse": "「言い換えたら大事な条件が消えていないか確かめたい。」",
+      "workConnection": "弁護士の法律知識の伝達を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "出来事から始める",
+          "explanation": "身近な場面を示します。",
+          "benefit": "問題を想像できます。",
+          "caution": "事例の条件を明示します。"
+        },
+        {
+          "id": "option-2",
+          "label": "確認する問いにする",
+          "explanation": "何を確かめるかを示します。",
+          "benefit": "実務とつなげられます。",
+          "caution": "答えを一律に決めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "専門語を言い換える",
+          "explanation": "意味を短く補います。",
+          "benefit": "説明を追いやすいです。",
+          "caution": "言い換えで意味を変えません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "質問を受ける",
+      "situation": "講座後に実際の取引について質問がありました。他の受講者もいる場です。",
+      "question": "対応の重点は？",
+      "contextExplanation": "個人情報や秘密を公開させず、一般的な説明と個別相談を区別します。",
+      "insight": "みんなの前で聞ける事柄を選ぶ",
+      "perspective": "講座では一般の考え方を伝え、実際の取引内容が必要な相談は秘密を守れる場につなぎます。",
+      "reflectionResponse": "「質問に答えたい時でも、他の人の前で聞かない方がいい話がある。」",
+      "workConnection": "弁護士の法律相談への接続を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "一般論の範囲を示す",
+          "explanation": "条件付きで考え方を説明します。",
+          "benefit": "講座の理解を深められます。",
+          "caution": "個別の結論とはしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "個別相談を案内",
+          "explanation": "適切な場で聞く方法を示します。",
+          "benefit": "秘密を守って相談できます。",
+          "caution": "受任の確認は別に行います。"
+        },
+        {
+          "id": "option-3",
+          "label": "準備する情報を示す",
+          "explanation": "相談時の資料を案内します。",
+          "benefit": "次の相談を進めやすいです。",
+          "caution": "その場で秘密資料を集めません。"
+        }
+      ]
+    }
+  ]
+}

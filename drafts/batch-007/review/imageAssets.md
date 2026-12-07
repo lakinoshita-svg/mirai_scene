@@ -12,7 +12,7 @@
 | [apronPocketCenter.svg](../../../public/assets/scenes/apronPocketCenter.svg) | batch-007／服飾／scene-2 | 中央のポケット案 | SVG |
 | [apronPocketSides.svg](../../../public/assets/scenes/apronPocketSides.svg) | batch-007／服飾／scene-2 | 左右のポケット案 | SVG |
 | [leafletFoldLayout.svg](../../../public/assets/scenes/leafletFoldLayout.svg) | batch-006／デザイナー／scene-2 | 文字と折り目が重なる内側の配置 | SVG |
-| [museumReplicaWashboard.png](../../../public/assets/scenes/museumReplicaWashboard.png) | batch-006／博物館／scene-1 | 木枠と溝を観察する複製洗濯板のイメージ | 画像生成 |
+| [museumReplicaWashboard.webp](../../../public/assets/scenes/museumReplicaWashboard.webp) | batch-006／博物館／scene-1 | 木枠と溝を観察する複製洗濯板のイメージ | 画像生成 |
 
 確認日：2026-11-10。7点すべてを画像として表示し、切れ・図と本文の対応を目視確認しています。比較図は設計・製作図ではありません。分数図の全体の長さは同じで、1/2と1/3を正しい比率で表示します。洗濯板は生成した教材用イメージで、実物の資料写真とは表示しません。画像だけで機能・安全性や性能を断定する問いにはしません。
 

@@ -1,11 +1,11 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import ActionArrow from './actionArrow.astro';
-import makeImage from '../../public/assets/hero/make.png';
-import supportImage from '../../public/assets/hero/support.png';
-import conveyImage from '../../public/assets/hero/convey.png';
-import backgroundPc from '../../public/assets/hero/background-pc.png';
-import backgroundSp from '../../public/assets/hero/background-sp.png';
+import makeImage from '../../public/assets/hero/make.webp';
+import supportImage from '../../public/assets/hero/support.webp';
+import conveyImage from '../../public/assets/hero/convey.webp';
+import backgroundPc from '../../public/assets/hero/backgroundPc.webp';
+import backgroundSp from '../../public/assets/hero/backgroundSp.webp';
 const [pcBackground, spBackground] = await Promise.all([getImage({src:backgroundPc,format:'webp',width:1440,quality:75}),getImage({src:backgroundSp,format:'webp',width:720,quality:75})]);
 import { sitePath } from '../lib/paths';
 const asset = (name: string) => sitePath(`assets/hero/${name}`);

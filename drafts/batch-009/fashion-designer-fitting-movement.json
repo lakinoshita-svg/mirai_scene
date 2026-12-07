@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-fitting-movement",
+  "order": 194,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "立った姿と、動いた時の着心地。",
+  "description": "ジャケットの試着で、見え方と動きやすさを確かめる。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾では形・素材・型紙と、着る人の動きを結び付けて学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "デザイン・試作・試着・パタンナーとの協働を参照。体形を評価しない。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "鏡ではよいけれど",
+      "situation": "あなたはファッションデザイナー。日常用ジャケットの試作で、立った姿は意図どおりですが、試着者が「腕を動かすと気になる」と話しました。",
+      "question": "何を確かめる？",
+      "contextExplanation": "静止した見え方と動いた時の着心地は別です。どの動作で、どこに負担を感じるかを聞き、型紙担当と検討します。服に合わない体形だと試着者を評価しません。",
+      "insight": "服を動く身体に合わせて考える",
+      "reflectionResponse": "見た目の完成だけでは分からない着心地がある。その確かめ方が気になったのかもしれません。",
+      "perspective": "服を動く身体に合わせて考える",
+      "workConnection": "試着による形と動作の評価。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "気になる動きをゆっくり確認する",
+          "explanation": "無理のない範囲で、どの動作か尋ねます。",
+          "benefit": "調べる箇所を具体化できる。",
+          "caution": "痛みがある動きを繰り返させません。"
+        },
+        {
+          "id": "option-2",
+          "label": "服の引かれ方を観察する",
+          "explanation": "本人の感想としわの位置を合わせて見ます。",
+          "benefit": "型紙を検討する手がかりになる。",
+          "caution": "しわだけで原因を決めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "中に着る服の条件を見る",
+          "explanation": "想定した重ね着と試着時の条件を確認します。",
+          "benefit": "使う場面との差を考えられる。",
+          "caution": "想定外の着方を一方的に否定しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "ゆとりを増やせば解決？",
+      "situation": "型紙担当と複数の調整案を検討します。腕の動きとシルエットの両立が目標です。",
+      "question": "どんな比較をする？",
+      "contextExplanation": "全体を大きくすれば必ず着やすくなるわけではありません。動作に必要な箇所と見せたい線を分け、試作で確かめます。調整はパタンナーと相談します。",
+      "insight": "着心地と形を同時に整える",
+      "reflectionResponse": "どこも大きくするのでなく、必要な場所を探す。その服づくりが面白かったのかもしれません。",
+      "perspective": "着心地と形を同時に整える",
+      "workConnection": "パタンナーとの形状検討。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "動きに関わる箇所を調整する",
+          "explanation": "担当者と候補を絞って試作します。",
+          "benefit": "変更箇所と着心地の関係を見やすい。",
+          "caution": "他の動作への影響も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "素材の伸びや厚みも比べる",
+          "explanation": "形をそろえた条件で素材の違いを試します。",
+          "benefit": "形以外の要因を検討できる。",
+          "caution": "素材を変えると表情や手入れも変わります。"
+        },
+        {
+          "id": "option-3",
+          "label": "動作と静止の両方を記録する",
+          "explanation": "試着者の感想と見え方を同じ条件で残します。",
+          "benefit": "一方だけを良くする判断を避けやすい。",
+          "caution": "一人の試着で全員の着心地は分かりません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "別のサイズでも同じ印象？",
+      "situation": "基準の試作を整え、複数サイズの確認に進みます。サイズ展開は型紙担当と協働します。",
+      "question": "試着で何をそろえて見る？",
+      "contextExplanation": "基準サイズを整えただけでは、他サイズで同じバランスになるとは限りません。想定する着用条件で形と動作を確認します。体格の違いを良し悪しで扱いません。",
+      "insight": "サイズごとの着用を確かめる",
+      "reflectionResponse": "一着の良さを、違うサイズにも届ける。その調整が気になったのかもしれません。",
+      "perspective": "サイズごとの着用を確かめる",
+      "workConnection": "サイズ展開の試着評価。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "同じ動作で感想を聞く",
+          "explanation": "各サイズの試着者へ同じ確認軸で尋ねます。",
+          "benefit": "動きやすさの違いを比較できる。",
+          "caution": "体格や感じ方の個人差を考慮します。"
+        },
+        {
+          "id": "option-2",
+          "label": "丈や見え方を確認する",
+          "explanation": "着用時に意図したバランスか見ます。",
+          "benefit": "単純な拡大縮小ではない差を探せる。",
+          "caution": "見た目だけで適合を決めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "試着条件を記録する",
+          "explanation": "中に着た物や対象サイズを残します。",
+          "benefit": "次の検討で比較しやすい。",
+          "caution": "個人情報は必要な範囲で管理します。"
+        }
+      ]
+    }
+  ]
+}

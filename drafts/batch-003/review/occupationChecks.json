@@ -3,14 +3,14 @@
   "reviewType": "twoPassSelfReview",
   "passes": {
     "occupational": {
-      "reviewer": "Codex（同一担当による自己確認）",
-      "checkedAt": "2026-10-23",
-      "method": "自社原文とjob tagの10職業の本文を照合し、Adobe・W3C・総務省統計局・USDA・日本ヘアカラー協会の一次資料を補完。短い引用と該当節をsourceEvidence.mdに残し、全30シーンの職業上の事実・教材設定・判断の見通しを区別。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "各体験の役割、担当範囲、連携する相手を原稿の参照資料に照合。隣接する職種の分担も確認。"
     },
     "editorial": {
-      "reviewer": "Codex（同一担当による二巡目の自己確認）",
-      "checkedAt": "2026-10-23",
-      "method": "全30シーン・90案の状況、問い、共通解説、説明、良い点、懸念点、振り返りを再読。数値と単位、選択肢の違い、前提の記載、集団と個人・因果の区別、前の選択への非依存を照合。passは教材条件での編集整合を示し、実務効果の実証を意味しない。"
+      "reviewer": "Codex（同一担当による編集上の自己確認）",
+      "checkedAt": "2026-11-24",
+      "method": "全3場面を順に精読し、問い、各案の行動・説明・期待できる点・懸念点、振り返りが場面の条件に対応するか確認。"
     }
   },
   "limitations": [
@@ -23,8 +23,8 @@
     {
       "slug": "designer-shop-card",
       "sources": [
-        "docs/editorial/company-career-material.txt：第6章 グラフィックデザイナー",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/334",
+        "docs/editorial/company-career-material.txt：第6章 グラフィックデザイナー",
         "https://helpx.adobe.com/jp/creative-cloud/apps/colors/understand-color-modes.html",
         "https://helpx.adobe.com/jp/photoshop/using/color-managing-documents--printing.html"
       ],
@@ -42,7 +42,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "再訪の案内と店の印象という二つの目的を先に提示。全案で店名・営業時間・定休日・場所を保持し、配置の違いだけを比較する。"
+            "reason": "店名・営業時間・定休日・場所を全案で保持し、印象と案内を表裏へ分ける。"
           },
           "optionChecks": [
             {
@@ -75,7 +75,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の選択と独立する比較用案と明記。二枚の情報・配色・寸法は同じで、重点と配置が異なる。記憶・情報探索・店の印象の三軸は別々の判断材料になる。"
+            "reason": "短時間の記憶・実寸で情報探索・店らしさの理由を区別する。店主の既知情報と初見の差も記載。画像の内容は別途照合。"
           },
           "optionChecks": [
             {
@@ -108,7 +108,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "暗く感じたという観察は架空の条件。画面と印刷の仕組みの違いを共通解説に示し、変える要素以外の条件をそろえて三つの確認の入口を比べる。各案の効果を実証したとはしない。"
+            "reason": "用紙・色指定・見る場所の違いを切り分ける。画面と印刷の色域や用紙条件の差はAdobe一次資料で確認し、完全一致を保証しない。"
           },
           "optionChecks": [
             {
@@ -134,8 +134,8 @@
     {
       "slug": "architect-entry-storage",
       "sources": [
-        "docs/editorial/company-career-material.txt：第4章 建築士",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/20"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/20",
+        "docs/editorial/company-career-material.txt：第4章 建築士"
       ],
       "scenes": [
         {
@@ -151,7 +151,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "現況調査は共通条件。帰宅・物・朝の同時利用の三方向を図面の条件へ結び付ける。振り返りの引用は状況の「朝は出入りしにくい」と対応し、狭さの原因を断定しない。"
+            "reason": "帰宅の動き・収納物の寸法と頻度・朝の重なりを空間条件へ反映する設計者の調査。"
           },
           "optionChecks": [
             {
@@ -184,7 +184,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "扉方式・壁面・室内収納を検討可能と提示。通路との重なりがある設定であり、全く通れなくなると誇張しない。全案で構造・設備・安全性と実際の動きを確認する。"
+            "reason": "扉方式・奥行きと物の置き分け・壁面配置を比較。必要通路、構造、設備と安全性は共通条件。"
           },
           "optionChecks": [
             {
@@ -202,7 +202,15 @@
               "status": "pass",
               "reason": "別壁面を検討できるため、扉前に立つ場所の移動が通路との関係を変える。照明・コンセント・別の扉との干渉を追加確認し、単なる位置変更で解決とはしない。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/entryStorageDoor.svg",
+            "purpose": "扉の可動範囲と通路の重なりを示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "扉の可動範囲と通路の重なりを示す。収納棚の前に開く扉が、人の通り道に重なる配置の模式図。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-3",
@@ -217,7 +225,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前の回答とは別の比較用計画を扱うため分岐を仮定しない。予算超過と見積の内訳を提示し、収納量・通路を保つ条件、再見積と家族の了承は全案共通とした。"
+            "reason": "仕上げ材・既製品・コンセント移設の減少を工事全体の見積で照合し、価格低下を保証しない。"
           },
           "optionChecks": [
             {
@@ -238,13 +246,13 @@
           ]
         }
       ],
-      "sha256": "fa98f38d6c65e9ba99e29731840a93f82fae03aa37b21d44eefc9ba3bafbeb9c"
+      "sha256": "8683ed86d8a17162e089abd9e82ec3aa59ab97fa3fda3ff0fae65268c5f2fcdc"
     },
     {
       "slug": "chef-consistent-service",
       "sources": [
-        "docs/editorial/company-career-material.txt：第10章 調理師（関連業務）",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/99",
+        "docs/editorial/company-career-material.txt：第10章 調理師（関連業務）",
         "https://foodbuyingguide.fns.usda.gov/Home/ResourceCenter"
       ],
       "scenes": [
@@ -261,7 +269,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "ひと口大・お玉一杯という曖昧さと、切り方・具の量の二つの観察を提示。写真・計量・工程観察は同じ仕上がりを共有する異なる入口で、単独で全差をなくすとはしない。"
+            "reason": "野菜寸法・具と汁の重量・作業観察で曖昧なレシピを共有できる目安にする。料理長の承認が前提。"
           },
           "optionChecks": [
             {
@@ -294,7 +302,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "料理長の共通基準と衛生手順に合う道具・はかりを先に提示。鍋内を整える、具と汁を別々に扱う、途中計量で調整する三つの入口を区別し、営業前の試作で確かめる。"
+            "reason": "混ぜ方・具と汁の別盛り・途中の計量で偏りを比較。お玉の容量と重量を区別し、重量にははかりを使う。"
           },
           "optionChecks": [
             {
@@ -312,7 +320,15 @@
               "status": "pass",
               "reason": "最初・途中・最後の量を計り、差の出る段階ですくい方を調整して再試作する案。具と汁を別取りする案とは判断の入口が異なる。一部計量で全杯を保証せず、営業中の手間も残す。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/soupServingComparison.webp",
+            "purpose": "盛り付けた一杯ごとの中身を比較する",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "盛り付けた一杯ごとの中身を比較する。左は具が多く、右は具が少ない、同じ器に盛ったスープのイメージ。汁の量だけでは具の量はそろいません。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-3",
@@ -327,7 +343,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通レシピを使う場面と明記し、前の選択を採用した設定にしない。工程写真・口頭での判断共有・資料による試作という違いがあり、全案で受け手の理解を確かめる。"
+            "reason": "途中写真・相互説明・資料からの試作で伝達不足を確かめ、一人の成功を全員の再現性としない。"
           },
           "optionChecks": [
             {
@@ -348,13 +364,13 @@
           ]
         }
       ],
-      "sha256": "5be8b306e04f955fa8c7c785cff4d9dcdf1dc5d598b633c5e26e6fbe58cfd77c"
+      "sha256": "928a9294296623f3431c2078423854e25ee01ca0374b7548b92d5ae90897e2bf"
     },
     {
       "slug": "web-designer-mobile-guide",
       "sources": [
-        "docs/editorial/company-career-material.txt：第6章 Webデザイナー",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/326",
+        "docs/editorial/company-career-material.txt：第6章 Webデザイナー",
         "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels.html",
         "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html"
       ],
@@ -372,7 +388,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "同じ文字・図・寸法の二案を用意。探索、第一印象、操作の三つの確認方法を同じ段階で比較し、操作できる試作の用意も状況に提示。"
+            "reason": "情報探索・第一印象・試作での操作を確認し、デザイン案の好き嫌いだけで評価しない。"
           },
           "optionChecks": [
             {
@@ -405,7 +421,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "移動先は参加条件、その先が申込フォームという共通の動作を明記。文言、近くの補足、手順の表示は併用可能で、どこから試すかを問う。"
+            "reason": "ボタン文言・近接補足・手順の提示で参加条件への移動を説明。申込確定の機能設計はエンジニアと分担。"
           },
           "optionChecks": [
             {
@@ -438,7 +454,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "小画面での単純縮小を問題とし、並び方、長い文字、実機操作という異なる確認対象を設定。長い教室名の例と相談相手を選択前に提示。"
+            "reason": "積む順序・長文の折返し・実機でのタップを画面仕様へまとめる。サイト全体の進行管理者と混同しない。"
           },
           "optionChecks": [
             {
@@ -464,8 +480,8 @@
     {
       "slug": "editor-source-numbers",
       "sources": [
-        "docs/editorial/company-career-material.txt：第6章 編集者",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/210",
+        "docs/editorial/company-career-material.txt：第6章 編集者",
         "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html"
       ],
       "scenes": [
@@ -482,7 +498,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "40÷50＝80％の計算と対象を照合。誤った地域全体の表現は全案で直し、人数、割合、活動内容のどこを主に伝えるかを比較する。"
+            "reason": "40÷50＝80％の計算は合うが地域全体ではない。人数・割合・活動に添える数値の全案で対象を限定する。"
           },
           "optionChecks": [
             {
@@ -515,7 +531,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "この80％は満足と回答した人の割合で、満足の強さの得点ではない。全案で対象と結果を伝え、人数・年を近くに置く。一般に満足度という語が常に誤りとは主張しない。"
+            "reason": "見出し・人数中心・活動と小見出しで伝える案。満足の強さと満足と答えた人数の割合を区別する。"
           },
           "optionChecks": [
             {
@@ -548,7 +564,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "元資料、著者確認済み原稿、確認用紙面を手元に置く条件を提示。出典との照合、同一ページ内の統一、読む大きさの確認を区別し、併用を前提にする。"
+            "reason": "出典照合・紙面内の統一・実寸の注記確認は相補的で、校正だけで調査の妥当性を保証しない。"
           },
           "optionChecks": [
             {
@@ -574,8 +590,8 @@
     {
       "slug": "tourism-budget-breakdown",
       "sources": [
-        "docs/editorial/company-career-material.txt：旅行プランナーの直接項目なし",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/109"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/109",
+        "docs/editorial/company-career-material.txt：旅行プランナーの直接項目なし"
       ],
       "scenes": [
         {
@@ -591,7 +607,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全額一人分、一泊二日、朝食付き宿泊・昼食2回・夕食1回・現地交通を比較範囲として明記。A28000円、B26000円、予算との差2000円・4000円を照合。実売価格の証拠とはしない。"
+            "reason": "一人分でAは20000＋8000＝28000、Bは26000。残額2000と4000も一致し、内訳・残額・支払場面の全案で総額を伝える。"
           },
           "optionChecks": [
             {
@@ -624,7 +640,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別の相談例とし、前の二案を採用した分岐ではない。候補があることを先に提示し、希望を勝手に削らない条件を全案で守る。"
+            "reason": "希望の優先順位・一項目ずつ替えた案・旅程へ費用を重ねる案で、無断で希望を削らず組合せを相談する。"
           },
           "optionChecks": [
             {
@@ -657,7 +673,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "全て未予約で、交通・宿の見積確認と体験の返答待ちを区別。全案で未予約を伝え、状態、予算への影響、経過連絡の異なる整理を比較する。"
+            "reason": "未予約を全案共通に明示。項目の状態・仮の体験料・経過連絡を区別し、返答予定と予約枠確保を混同しない。"
           },
           "optionChecks": [
             {
@@ -683,8 +699,8 @@
     {
       "slug": "event-planner-participation-guide",
       "sources": [
-        "docs/editorial/company-career-material.txt：第5章 イベントプランナー",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/566"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/566",
+        "docs/editorial/company-career-material.txt：第5章 イベントプランナー"
       ],
       "scenes": [
         {
@@ -700,7 +716,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "対象年齢、費用、受付方法の確認は全案共通。比較一覧、参加の流れ、質問形式は、同じ確定情報へ入る三つの入口として成立する。"
+            "reason": "参加条件の一覧・予約別の流れ・質問形式で広報内容を構成。条件の確認自体は全案共通。"
           },
           "optionChecks": [
             {
@@ -733,7 +749,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "必要な全連絡・会場対応は共通で行い、一つの手段だけを選ばせない。13時から13時30分の決定は全案共通で、文、場所、実施確認の整備を比較する。"
+            "reason": "全ての対象へ案内する前提で、共通文・人の移動と表示場所・実施報告を整える。担当の完了を全員の理解としない。"
           },
           "optionChecks": [
             {
@@ -766,7 +782,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "回答できる窓口を用意済みとし、推測で答えないことは全案共通。参照表、引き継ぎの流れ、練習の順序の違いを比べる。"
+            "reason": "参照表・窓口への流れ・練習で案内係を支援。参加例外の判断権限を案内係に付加しない。"
           },
           "optionChecks": [
             {
@@ -792,8 +808,8 @@
     {
       "slug": "pastry-seasonal-fruit",
       "sources": [
-        "docs/editorial/company-career-material.txt：第10章 パティシエ／和菓子職人／パン職人（洋菓子部分）",
-        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/3"
+        "https://shigoto.mhlw.go.jp/User/Occupation/Detail/3",
+        "docs/editorial/company-career-material.txt：第10章 パティシエ／和菓子職人／パン職人（洋菓子部分）"
       ],
       "scenes": [
         {
@@ -809,7 +825,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "桃だけと組み合わせの試食の違いを観察として提示。甘さ、割合、生地を一度に全部変えず比較する。安全・原材料の確認は共通の前提。"
+            "reason": "クリームの甘さ・桃と生地の割合・生地の風味を一要素ずつ比較し、桃が必ず引き立つとは教えない。"
           },
           "optionChecks": [
             {
@@ -842,7 +858,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通の比較用試作品であり前の回答に依存しない。店内用フォークという条件を置き、果物総量をそろえた切り方・層・配置を比較する。"
+            "reason": "小片・生地の間・低い配置で同じフォークによる食べやすさを試す。食感を画像から断定させない。"
           },
           "optionChecks": [
             {
@@ -860,7 +876,15 @@
               "status": "pass",
               "reason": "大きさ・量を固定して高さと配置を変え、フォークでの取り方を比較する。広げる面積や器の条件を追加確認し、配置で解決とは断定しない。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/peachCakeShape.webp",
+            "purpose": "果物の大きさとフォークの関係を示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "果物の大きさとフォークの関係を示す。スポンジとクリームの上に大きな桃を高く載せたケーキ。隣のフォークと比べ、一片が大きい様子のイメージ。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-3",
@@ -875,7 +899,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通試作品の課題で分岐の採用を仮定しない。少数試作で、順番・目安・飾り構成を比べる。作業時間短縮より品質や衛生を劣後させない。"
+            "reason": "工程観察・見本・重ね方の簡潔化で製造時間を考える。衛生と保管を全案共通で守り、速度だけで判断しない。"
           },
           "optionChecks": [
             {
@@ -896,13 +920,13 @@
           ]
         }
       ],
-      "sha256": "05b73c48b3d7f625e7f2a3fa5faf0ef7c15b37572e0738ca2e106605d2eabf27"
+      "sha256": "14a663bd40345a384e8e53b18328b4ab2a820f643b1fdf86255d675eaf3ca577"
     },
     {
       "slug": "data-scientist-survey-scope",
       "sources": [
-        "docs/editorial/company-career-material.txt：直接項目なし。第1章 SE・プログラマは関連職のみ",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/323",
+        "docs/editorial/company-career-material.txt：直接項目なし。第1章 SE・プログラマは関連職のみ",
         "https://www.stat.go.jp/naruhodo/7_shurui/zensu.html",
         "https://www.stat.go.jp/naruhodo/5_tokucho/index.html",
         "https://www.stat.go.jp/dstart/point/keyword/index.html"
@@ -921,7 +945,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "曜日・時間帯も記録されていること、元回答と質問文を確認できることを状況で提示。範囲・測定区間・未回答を三方向から整理し、一案だけで分析準備が完結するとはしない。"
+            "reason": "回答範囲・待ち時間の定義・欠測や文字回答の扱いを分析前に整理。未回答を0とせず、除外による偏りも扱う。"
           },
           "optionChecks": [
             {
@@ -954,7 +978,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "5＋5＋5＋5＋30＝50、50÷5＝10、5分の人4人と照合。小さな説明用例で全体代表でないと明記。原因の推定と記録の観察を区別する。"
+            "reason": "5,5,5,5,30の合計50・平均10を照合。分布・時間帯・30の原記録から見る方法は五人の結果の範囲に限る。"
           },
           "optionChecks": [
             {
@@ -972,7 +996,15 @@
               "status": "pass",
               "reason": "長い記録を元記録と照合し、入力誤りと実際の出来事を分ける。大きいから除外するのを認めず、一件を全体へ広げない。"
             }
-          ]
+          ],
+          "visualReview": {
+            "checkedAt": "2026-11-19",
+            "reviewer": "Codex（画像と本文の自己確認）",
+            "asset": "assets/waitingTimeRecords.svg",
+            "purpose": "本文の5件の数値と平均の関係を示す",
+            "scope": "対象場面の状況・問い・3案・共通解説・画像・代替文を照合。本文の職業出典の再照会や実務監修ではない。",
+            "reason": "本文の5件の数値と平均の関係を示す。5人の待ち時間は順に5分、5分、5分、5分、30分。平均10分の線より4人は短く1人は長い。 図や写真は選択結果や原因を保証せず、比較対象の理解に使う。"
+          }
         },
         {
           "sceneId": "scene-3",
@@ -987,7 +1019,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "前後で利用者数とメニューが違い、回答者も同一と仮定しない。20分以上は教材用の比較基準。近い条件、分布と割合、収集方法を区別し、個人の変化や施策の因果を断定しない。"
+            "reason": "条件を近づける・20分以上の割合・収集方法を比較。単純な前後差を因果や個人の改善と扱わない。"
           },
           "optionChecks": [
             {
@@ -1008,13 +1040,13 @@
           ]
         }
       ],
-      "sha256": "ae4346d3548ab2a3896fc5221139f6463acae140229daedfc418b2278029cd61"
+      "sha256": "d462b520e4471b10f14108626297b9ecedc0e114202db41b51157244f467ffdd"
     },
     {
       "slug": "beauty-color-consultation",
       "sources": [
-        "docs/editorial/company-career-material.txt：第8章 美容師",
         "https://shigoto.mhlw.go.jp/User/Occupation/Detail/116",
+        "docs/editorial/company-career-material.txt：第8章 美容師",
         "https://jhca.ne.jp/levelscale/"
       ],
       "scenes": [
@@ -1031,7 +1063,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "必要な施術前確認は共通条件で任意案にしない。見本、避けたい印象、日常場面を相談の入口にする。画像の色を評価する問題でないため比較画像は必須でない。"
+            "reason": "毛束見本・避けたい要素・普段の場面で希望を具体化。見本の完全再現を約束しない。"
           },
           "optionChecks": [
             {
@@ -1064,7 +1096,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "別の相談例と明示し、一回では目指しにくいという共通前提を置く。今日の範囲、段階的相談、見送りを安全な案として並べ、了承は全案必須。"
+            "reason": "当日の範囲・段階的な相談・施術見送りを本人が選ぶ。安全確認や施術適否の専門判断は美容師が担う。"
           },
           "optionChecks": [
             {
@@ -1097,7 +1129,7 @@
           },
           "editorial": {
             "status": "pass",
-            "reason": "共通の確認場面で前の選択に依存しない。鏡と安全に移れる店内の確認場所を用意し、全案で追加施術を即決せず気になる点を聞く。"
+            "reason": "角度・見る場所・明るさと色味の聞き分けで仕上がりを共有。追加施術を安易に約束しない。"
           },
           "optionChecks": [
             {

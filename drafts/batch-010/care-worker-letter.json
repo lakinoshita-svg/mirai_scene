@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-letter",
+  "order": 265,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "伝えたい言葉を、本人の言葉で。",
+  "description": "手紙を書きたい人の意思を支える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "どこを手伝うか",
+      "situation": "施設の介護福祉士です。利用者が友人へ手紙を書きたいと話しました。本人の希望と支援計画を確認し、プライバシーを守ります。",
+      "question": "援助の入口は？",
+      "contextExplanation": "内容を代わりに決めず、本人がしたいことと必要な手助けを分けます。",
+      "insight": "手紙のどこを自分で書きたいか聞く",
+      "perspective": "道具を整えるだけでよい人も、言葉は自分で考えて一部の代筆を頼みたい人もいます。まず希望を確かめます。",
+      "reflectionResponse": "「手伝ってあげたい時ほど、自分で書きたいところを聞きたい。」",
+      "workConnection": "介護福祉士の日常生活の援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "書きたい内容を聞く",
+          "explanation": "話したい範囲で聞きます。",
+          "benefit": "必要な支援を考えられます。",
+          "caution": "私的な内容を無理に聞きません。"
+        },
+        {
+          "id": "option-2",
+          "label": "書く道具を選ぶ",
+          "explanation": "使いやすい物を一緒に探します。",
+          "benefit": "自分で書く機会を保てます。",
+          "caution": "道具だけで難しさは解消しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "代筆の希望を聞く",
+          "explanation": "どの部分を本人が書き、どの部分の代筆を頼みたいかを聞きます。",
+          "benefit": "本人の選択を守れます。",
+          "caution": "代筆を当然としません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "言葉を確かめる",
+      "situation": "本人が一部の代筆を希望しました。伝えたい言葉を聞いて書きます。",
+      "question": "どう確認する？",
+      "contextExplanation": "介護福祉士の解釈で気持ちを付け足しません。確認方法も本人に合わせます。",
+      "insight": "代筆した言葉を本人に戻す",
+      "perspective": "一文ずつ、全体を通して、自分のペースで読むという確認の方法を本人と選べます。最後に本人の言葉になっているかを確かめます。",
+      "reflectionResponse": "「代わりに書くのは手だけで、自分の言い方は残しておきたい。」",
+      "workConnection": "介護福祉士の意思表現の支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "一文ずつ読み返す",
+          "explanation": "短く区切って確認します。",
+          "benefit": "違いを伝えやすいです。",
+          "caution": "細かすぎると負担になります。"
+        },
+        {
+          "id": "option-2",
+          "label": "全体を読み返す",
+          "explanation": "文章の流れを確かめます。",
+          "benefit": "伝えたい内容を見渡せます。",
+          "caution": "長い文は補助が必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "本人が読む時間を取る",
+          "explanation": "見やすくして渡します。",
+          "benefit": "自分のペースで確認できます。",
+          "caution": "読みにくさがあれば方法を変えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "届ける前の確認",
+      "situation": "手紙ができました。宛先や送付の希望を本人と確認し、施設の手順で扱います。",
+      "question": "何を整える？",
+      "contextExplanation": "完成したからといって勝手に送らず、見せる範囲や保管も本人の意思を確かめます。",
+      "insight": "書き上げた後のことも本人に聞く",
+      "perspective": "書けたことと送ることは別の意思決定です。いつ送るか、何を手元に置きたいかまで本人が選べます。",
+      "reflectionResponse": "「手紙を書き終えても、今すぐ送りたいとは限らない。」",
+      "workConnection": "介護福祉士の生活上の意思決定支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "送る時期",
+          "explanation": "今送るか、もう少し手元に置くかを尋ねます。",
+          "benefit": "本人のペースを守れます。",
+          "caution": "希望を忘れない記録が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "封をする前の確認",
+          "explanation": "内容と宛先を確かめます。",
+          "benefit": "取り違えを減らせます。",
+          "caution": "不要な人に内容を見せません。"
+        },
+        {
+          "id": "option-3",
+          "label": "保管の希望",
+          "explanation": "手元に残す物を聞きます。",
+          "benefit": "大切な物の扱いを考えられます。",
+          "caution": "共有スペースに放置しません。"
+        }
+      ]
+    }
+  ]
+}

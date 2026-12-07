@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-visit-questions",
+  "order": 246,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "見学先で、何を聞こう。",
+  "description": "施設見学の問いと振り返りを準備する。",
+  "cardTheme": "discover",
+  "interests": [
+    "discover"
+  ],
+  "word": "DISCOVER",
+  "color": "#E7F3EB",
+  "ink": "#3D7C62",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-19",
+    "background": "小学校教諭の仕事を参考にした架空の職場設定です。学年ごとの到達基準を断定しない架空の授業。児童の言葉・操作・記録から理解を捉え、一つの発言や作品で能力を判定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "聞きたいことを選ぶ",
+      "situation": "小学校の施設見学を計画しています。安全計画と受入先の許可は学校で確認します。質問できる時間が限られています。",
+      "question": "問いをどう整理する？",
+      "contextExplanation": "資料で分かることと、現地で聞く意味のあることを分けます。",
+      "insight": "現地で聞く価値のある問いを選ぶ",
+      "perspective": "資料で読めることと、現場で働く人に経験を尋ねたいことを分けると、限られた質問時間を使いやすくなります。",
+      "reflectionResponse": "「「どんなときに工夫したの？」なら、現地でしか聞けない話が出そう。」",
+      "workConnection": "小学校教諭の校外学習の準備を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "疑問を種類でまとめる",
+          "explanation": "似た問いを束ね、少人数から出た違う問いも残します。",
+          "benefit": "重複を減らせます。",
+          "caution": "少数の疑問も消しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "事前資料と比べる",
+          "explanation": "資料にある答えを読み、その先でまだ分からない点を見つけます。",
+          "benefit": "さらに聞くことが見えます。",
+          "caution": "資料の分からなさも質問にできます。"
+        },
+        {
+          "id": "option-3",
+          "label": "仕事の工夫に注目",
+          "explanation": "仕事で判断が必要だった場面を、答えを決めずに尋ねます。",
+          "benefit": "現地ならではの話を聞けます。",
+          "caution": "答えを誘導しない問いにします。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "見学中の記録",
+      "situation": "現地では話を聞くことと記録することを両立させます。撮影や立入りは許可された範囲のみです。",
+      "question": "記録の工夫は？",
+      "contextExplanation": "全てを書かせるより、問いに関係する情報を残せるようにします。",
+      "insight": "聞きながら残せる記録を選ぶ",
+      "perspective": "言葉を覚えておきたい時は短いメモ、配置や物の動きを残す時は図のように、問いに合わせて形を選べます。",
+      "reflectionResponse": "「全部書こうとして、いちばん聞きたい話を聞き逃したくない。」",
+      "workConnection": "小学校教諭の校外での学習支援を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "短いキーワード",
+          "explanation": "あとから説明を思い出せる短い言葉を選びます。",
+          "benefit": "説明を聞く時間を保てます。",
+          "caution": "後で意味を補う時間が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "役割を分ける",
+          "explanation": "班の中で観察点を分け、帰校後に持ち寄る約束をします。",
+          "benefit": "情報を集めやすいです。",
+          "caution": "全員が自分の疑問も持てるようにします。"
+        },
+        {
+          "id": "option-3",
+          "label": "図で残す",
+          "explanation": "順序や位置関係が分かるよう、矢印や簡単な形で表します。",
+          "benefit": "関係を記録できます。",
+          "caution": "正確さが必要な点は確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "分かったことを比べる",
+      "situation": "帰校後、同じ話でも記録の内容が違うと分かりました。",
+      "question": "振り返りの軸は？",
+      "contextExplanation": "記録の違いは誤りとは限りません。事実の確認と見方の違いを分けます。",
+      "insight": "見学の記録と新しい疑問を分ける",
+      "perspective": "班でメモが違えば見た場所が違うのか、聞いた説明が違うのかを確かめます。まだ答えが出ない問いも残せます。",
+      "reflectionResponse": "「同じ話を聞いた友達のメモに、自分が見逃したことがありそう。」",
+      "workConnection": "小学校教諭の見学後の学習を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "問いへの答え",
+          "explanation": "最初に持っていった問いと、実際に得た答えを結びます。",
+          "benefit": "学んだことが見えます。",
+          "caution": "答えのない問いも残します。"
+        },
+        {
+          "id": "option-2",
+          "label": "記録の共通点と差",
+          "explanation": "食い違った点は数の多い意見に合わせず、資料などで確かめます。",
+          "benefit": "聞き落としを補えます。",
+          "caution": "多数の記録が必ず正しいとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "新しい疑問",
+          "explanation": "分かったことから新たに生まれた疑問を別にまとめます。",
+          "benefit": "次の学習につながります。",
+          "caution": "未確認を事実としてまとめません。"
+        }
+      ]
+    }
+  ]
+}

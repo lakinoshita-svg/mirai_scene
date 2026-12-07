@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-layering",
+  "order": 259,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "重ねた時まで、服を考える。",
+  "description": "重ね着する衣服の形と使い方を検討する。",
+  "cardTheme": "make",
+  "interests": [
+    "make"
+  ],
+  "word": "MAKE",
+  "color": "#F0E9FF",
+  "ink": "#7144B8",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "ファッションデザイナーの仕事を参考にした架空の職場設定です。型紙を作るパタンナー、縫製・生地・品質担当と協働する。衣服の印象と着用感を分け、体形を評価する言葉や未検証の性能保証を使わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "何と重ねる服か",
+      "situation": "ファッションデザイナーです。軽い羽織り物を企画します。下に着る服は人によって違います。",
+      "question": "何を整理する？",
+      "contextExplanation": "単体の見た目だけでなく、重ねる相手と使う季節を考えます。",
+      "insight": "羽織りの下の一着を考える",
+      "perspective": "下に着る服の厚みは動きやすさに、丈や色は重ねた時の見え方に関わります。",
+      "reflectionResponse": "「羽織りを作るとき、中の服から考えるのが面白い。」",
+      "workConnection": "ファッションデザイナーの衣服のコンセプト整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "下に着る服",
+          "explanation": "薄いシャツと厚いニットで、袖に必要なゆとりを比べます。",
+          "benefit": "必要なゆとりを考えられます。",
+          "caution": "一種類だけを前提にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "脱ぎ着する場面",
+          "explanation": "通勤や室内などを聞きます。",
+          "benefit": "扱いやすい形を考えられます。",
+          "caution": "生活の違いもあります。"
+        },
+        {
+          "id": "option-3",
+          "label": "見せたい組合せ",
+          "explanation": "裾や襟からどの色を見せたいかを考えます。",
+          "benefit": "企画の方向が明確になります。",
+          "caution": "着心地も別に確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "試着の条件",
+      "situation": "パタンナー（型紙を作る担当）と試作品を作り、複数の重ね方で確認します。身体を評価する場にはしません。",
+      "question": "比較の重点は？",
+      "contextExplanation": "同じ服でも下に着る物で印象と動きやすさが変わります。",
+      "insight": "重ねて動いた時を確かめる",
+      "perspective": "試着では、見た目の窮屈さと本人が感じる動きにくさを分けて聞きます。",
+      "reflectionResponse": "「見た目はきれいでも、腕を通しにくいことがありそう。」",
+      "workConnection": "ファッションデザイナーの試作と試着評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "袖の重なり",
+          "explanation": "袖を通した際の重なりを見て、窮屈に感じた場所を聞きます。",
+          "benefit": "窮屈さを探せます。",
+          "caution": "見た目だけで本人の感覚を決めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "裾の見え方",
+          "explanation": "丈の関係を比べます。",
+          "benefit": "組合せの印象を考えられます。",
+          "caution": "好みを一つに決めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "脱ぎ着の流れ",
+          "explanation": "着る時と脱ぐ時のどちらで下の服が引っ掛かるかを確かめます。",
+          "benefit": "引っ掛かりを探せます。",
+          "caution": "試す人の条件を広げます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "企画として伝える",
+      "situation": "形の方向が決まりました。販売担当へ、提案する重ね方と未確認の条件を共有します。",
+      "question": "何を示す？",
+      "contextExplanation": "全ての服に合うと保証せず、検討した条件を説明します。",
+      "insight": "売り場で説明できる重ね方を示す",
+      "perspective": "試した組み合わせを具体的に伝えると、売り場でもお客さんが手持ちの服で想像できます。",
+      "reflectionResponse": "「自分のパーカーを中に着たい時、何を見ればいいか知りたい。」",
+      "workConnection": "ファッションデザイナーの製造販売との連携を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "組合せの例",
+          "explanation": "試した下の服の厚みや丈が分かるように例を示します。",
+          "benefit": "使う姿を想像できます。",
+          "caution": "例以外を否定する見せ方にしません。"
+        },
+        {
+          "id": "option-2",
+          "label": "試着で確認した点",
+          "explanation": "重なりや動きを説明します。",
+          "benefit": "特徴を伝えやすいです。",
+          "caution": "全ての体形に一般化しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "選ぶ時の確認点",
+          "explanation": "袖幅や丈など、自分の服と比べられる箇所を示します。",
+          "benefit": "本人の試着を支えられます。",
+          "caution": "専門的な性能を未検証でうたいません。"
+        }
+      ]
+    }
+  ]
+}

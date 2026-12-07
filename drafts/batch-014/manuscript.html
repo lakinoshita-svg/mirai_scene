@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ミライシーン batch-014 原稿一覧</title>
+  <style>:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#fcfbfd;color:#292337;font-family:system-ui,sans-serif;line-height:1.9}
+main{max-width:960px;margin:auto;padding:32px 24px}
+a{color:#7144b8}
+h1{font-size:28px}
+h2{font-size:24px}
+h3{font-size:22px}
+h4{font-size:18px}
+article{background:#fff;padding:32px;border:1px solid #e8e1ee;border-radius:16px;margin:32px 0}
+section{border-top:1px solid #e8e1ee;padding-top:24px;margin-top:32px}
+.eyebrow{color:#655d70;font-size:14px;overflow-wrap:anywhere}
+aside,.reflection{padding:16px 24px;background:#f5effb;border-left:4px solid #7144b8}
+.option{padding:16px 0;border-bottom:1px solid #e8e1ee}
+figure{margin:16px 0;min-width:0}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+dt{font-weight:bold}
+dd{margin:0 0 8px}
+nav li{margin:8px 0}
+@media(max-width:600px){main{padding:16px}
+.comparison{grid-template-columns:1fr}
+article{padding:16px}
+h1{font-size:24px}
+}
+@media print{body{background:white}
+main{max-width:none;padding:0}
+article{border:0;padding:0;break-before:page}
+.option,aside,.reflection{break-inside:avoid}
+nav{break-after:page}
+a{color:inherit}
+}
+</style>
+</head>
+<body><main>
+  <h1>ミライシーン：5体験の原稿一覧</h1>
+  <p>batch-014 ／ 二段階の確認記録あり ／ 15シーン・45選択肢</p>
+  <p>JSONから作成した閲覧用資料です。利用者向けの公開ページではありません。各案に正解・不正解を付けず、期待できることと残る課題を比較します。資料確認・自己レビューと、実務経験者の確認・公開承認は別です。</p>
+  <p><a href="./REVIEW.md">出典と確認記録</a> ／ <a href="./review/occupationChecks.md">職種と内容の二段階チェック</a> ／ <a href="./review/answerChecks.md">回答ごとの確認理由</a></p>
+  <nav id="contents" aria-label="原稿一覧"><ol><li><a href="#solar-maintenance-generation">太陽光発電メンテナンス技術者：発電量の違いを、条件から読む。</a></li>
+<li><a href="#wind-maintenance-inspection">風力発電メンテナンス技術者：大きな風車の、記録をつなぐ。</a></li>
+<li><a href="#network-engineer-office-connection">ネットワークエンジニア：つながる仕組みを、使う人から考える。</a></li>
+<li><a href="#security-engineer-alert-triage">セキュリティエンジニア（監視・対応）：気になる記録を、確かな報告へ。</a></li>
+<li><a href="#system-operations-service-monitoring">システム運用管理者：いつも使える、その裏側を支える。</a></li></ol></nav>
+  <article id="solar-maintenance-generation">
+    <p class="eyebrow">エネルギー ／ 太陽光発電メンテナンス技術者 ／ solar-maintenance-generation</p>
+    <h2>発電量の違いを、条件から読む。</h2>
+    <p>監視の記録と設備の状態を合わせ、点検へつなぐ。</p>
+
+
+
+    <section>
+    <p class="eyebrow">SCENE 1 / 3 · scene-1</p>
+    <h3>昨日より少ないのは、故障？</h3>
+    <p>太陽光発電設備の保守チームです。監視画面で昨日より発電量が少ないと分かりました。故障と決めず、天候と設備の記録を確かめます。電気設備の操作は資格・権限と所定の手順に従います。</p>
+    <h4>最初の整理で何を比べる？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>太陽光発電の量は日射などの条件でも変わります。日ごとの合計だけで設備の良否を判定せず、同じ時間帯の状況や警報を合わせて点検の必要を検討します。</p></aside>
+    <div class="option">
+    <h4>A．天候と時間帯別の量を並べる</h4>
+    <p>日射の情報と発電の変化を照らします。</p>
+    <p><strong>期待できること：</strong>環境条件による違いを検討できます。</p>
+    <p><strong>懸念点・確認すること：</strong>天候だけで異常なしと判断せず機器情報も見ます。</p>
+  </div>
+<div class="option">
+    <h4>B．同じ設備の過去の記録を見る</h4>
+    <p>似た条件の日と比べる材料を集めます。</p>
+    <p><strong>期待できること：</strong>普段の動きとの違いに気づけます。</p>
+    <p><strong>懸念点・確認すること：</strong>季節や設備の条件が違う記録をそのまま比較しません。</p>
+  </div>
+<div class="option">
+    <h4>C．警報と機器ごとの記録を確認する</h4>
+    <p>どこで何が記録されたかを時刻と結びます。</p>
+    <p><strong>期待できること：</strong>点検で確認する対象を絞る手がかりになります。</p>
+    <p><strong>懸念点・確認すること：</strong>警報がないことだけで正常と断定しません。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>日ごとの発電量だけでは、天候による差と設備の状態を区別できません。日射、時間帯、機器の記録を重ねて見ます。</p>
+    <p><strong>仕事とのつながり：</strong>発電設備の監視データ確認と保守点検に対応。</p>
+    <div class="reflection"><strong>感想ボタン：数字と天候を合わせて見る</strong><p>「昨日より少ないだけで故障だと思わず、日の当たり方も見たい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 2 / 3 · scene-2</p>
+    <h3>影がかかる時間がある。</h3>
+    <p>安全な位置からの現地確認で、パネルの一部に周辺の木の影がかかる時間がありました。発電の低下との関係を調べ、責任者へ報告します。木や設備を独断で扱いません。</p>
+    <h4>報告の材料をどうそろえる？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>影の存在と発電への影響は分けて確認します。時間、範囲、監視記録を対応させ、対応は所有者や関係者との調整を経て検討します。</p></aside>
+    <div class="option">
+    <h4>A．影の範囲と時刻を記録する</h4>
+    <p>位置が分かる写真と確認時刻を残します。</p>
+    <p><strong>期待できること：</strong>監視データと照合しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>写真の一時点を一日の状態とみなしません。</p>
+  </div>
+<div class="option">
+    <h4>B．機器ごとの発電推移を照らす</h4>
+    <p>影の位置に関係する記録を担当者と確認します。</p>
+    <p><strong>期待できること：</strong>現地の条件と数値の関係を検討できます。</p>
+    <p><strong>懸念点・確認すること：</strong>機器構成を確認せず因果関係を断定しません。</p>
+  </div>
+<div class="option">
+    <h4>C．過去の現地点検記録を見る</h4>
+    <p>周囲の状態の変化を記録から探します。</p>
+    <p><strong>期待できること：</strong>影が以前からあったか考える材料になります。</p>
+    <p><strong>懸念点・確認すること：</strong>記録のない期間の変化は推測として区別します。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>影が見えた時刻・範囲と対応する設備の記録を照らすと関係を検討できます。一枚の写真だけで低下の原因は決まりません。</p>
+    <p><strong>仕事とのつながり：</strong>設備周辺の状況確認と発電状態の点検に対応。</p>
+    <div class="reflection"><strong>感想ボタン：現地の見え方を記録に結ぶ</strong><p>「木の影の写真と同じ時刻の記録を並べたら、何が分かるだろう。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 3 / 3 · scene-3</p>
+    <h3>点検の結果を使う人へ。</h3>
+    <p>点検結果を設備の所有者に伝えます。確認できた事実と、追加で確かめたい箇所があります。追加点検の範囲と日程は責任者と調整中です。</p>
+    <h4>説明でどこを軸にする？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>点検の結果は専門用語の羅列では伝わりません。設備の状態と今後の確認を区別し、保証できない発電量や復旧日を約束しないようにします。</p></aside>
+    <div class="option">
+    <h4>A．設備ごとの確認結果を図で示す</h4>
+    <p>場所と点検した内容を対応させます。</p>
+    <p><strong>期待できること：</strong>専門知識がない人も対象を把握しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>図の簡略化で未確認の箇所まで確認済みに見せません。</p>
+  </div>
+<div class="option">
+    <h4>B．分かったことと確認中を分ける</h4>
+    <p>判断の根拠と不足する情報を整理します。</p>
+    <p><strong>期待できること：</strong>現状を過大にも過小にも説明しにくくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>不確定なまま放置せず次の確認の担当も示します。</p>
+  </div>
+<div class="option">
+    <h4>C．次の確認と連絡の予定を示す</h4>
+    <p>調整中の工程と連絡するタイミングを説明します。</p>
+    <p><strong>期待できること：</strong>所有者が次の情報を待つ見通しを持てます。</p>
+    <p><strong>懸念点・確認すること：</strong>天候や作業条件による予定の変動は明確にします。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>所有者に伝える時は、確認済みの状態と要調査の箇所、次の連絡を区別すると、故障や復旧を早合点させずに済みます。</p>
+    <p><strong>仕事とのつながり：</strong>保守点検報告と対応計画の連携に対応。</p>
+    <div class="reflection"><strong>感想ボタン：点検結果を見通しに変える</strong><p>「調べている段階なら、何が分かったかと次の連絡だけでも知りたい。」</p></div>
+  </section>
+    <p><strong>学びとのつながり：</strong>電気・設備の学びでは、発電や設備の仕組み、保守に必要な知識を学びます。</p>
+    <p><a href="https://shigoto.mhlw.go.jp/User/Occupation/Detail/236">厚生労働省「job tag「太陽光発電のメンテナンス」」</a>（本文確認：2026-11-19）</p>
+    <p><a href="#contents">原稿一覧へ戻る</a></p>
+  </article>
+<article id="wind-maintenance-inspection">
+    <p class="eyebrow">エネルギー ／ 風力発電メンテナンス技術者 ／ wind-maintenance-inspection</p>
+    <h2>大きな風車の、記録をつなぐ。</h2>
+    <p>監視記録、点検準備、報告を通して風車の保守を考える。</p>
+
+
+
+    <section>
+    <p class="eyebrow">SCENE 1 / 3 · scene-1</p>
+    <h3>監視の記録が、いつもと違う。</h3>
+    <p>風力発電設備の保守チームです。ある風車で振動に関する警報が記録されました。所定の連絡と設備の安全管理を行い、担当者が点検内容を検討します。</p>
+    <h4>点検準備に役立つ整理は？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>警報一つで故障箇所を決められません。記録と運転条件、点検履歴を合わせます。停止や再起動、高所への立入りは有資格者等が所定の権限・安全手順で行います。</p></aside>
+    <div class="option">
+    <h4>A．警報の時刻と運転状態を並べる</h4>
+    <p>その時にどんな記録があるか整理します。</p>
+    <p><strong>期待できること：</strong>点検対象を検討する手がかりになります。</p>
+    <p><strong>懸念点・確認すること：</strong>相関する記録があっても原因と断定しません。</p>
+  </div>
+<div class="option">
+    <h4>B．過去の点検・整備履歴を見る</h4>
+    <p>同じ設備の記録をたどります。</p>
+    <p><strong>期待できること：</strong>継続して確認すべき箇所を探せます。</p>
+    <p><strong>懸念点・確認すること：</strong>過去と同じ原因と思い込まないようにします。</p>
+  </div>
+<div class="option">
+    <h4>C．ほかの監視項目を照合する</h4>
+    <p>関連する機器の記録を担当者と確認します。</p>
+    <p><strong>期待できること：</strong>警報だけでは見えない条件を整理できます。</p>
+    <p><strong>懸念点・確認すること：</strong>見るべき項目は機種と保守手順に従います。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>振動の警報とその時の運転状態、同じ風車の整備履歴を比べると、警報だけで故障箇所を断定せずに点検の準備ができます。</p>
+    <p><strong>仕事とのつながり：</strong>風力発電設備の監視と点検計画に対応。</p>
+    <div class="reflection"><strong>感想ボタン：警報を点検の手がかりにする</strong><p>「警報を見たら、何の故障かより先に、いつどんな状況だったかを知りたい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 2 / 3 · scene-2</p>
+    <h3>風車のどの部分の話？</h3>
+    <p>点検の打合せで、羽根、上部の機械を収める部分、支柱の記録を共有します。設備名と部品名がそろっていないと、違う箇所の話をしてしまいます。</p>
+    <h4>共通の資料をどう作る？</h4>
+    <figure><a href="../../public/assets/windTurbineParts.svg" target="_blank" rel="noopener"><img src="../../public/assets/windTurbineParts.svg" alt="風車の羽根はブレード、上部の機械を収める部分はナセル、支柱はタワーと示す模式図。" loading="lazy"></a></figure>
+
+    <aside><strong>共通解説・状況の整理</strong><p>風車の羽根はブレード、上部の機械を収める部分はナセル、支柱はタワーと呼ばれます。図は場所の共有に使い、内部構造や作業手順を説明するものではありません。</p></aside>
+    <div class="option">
+    <h4>A．設備番号と部位を図で対応させる</h4>
+    <p>どの風車のどの部分かを一覧にします。</p>
+    <p><strong>期待できること：</strong>複数の設備の記録を混同しにくくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>簡略図だけで作業箇所を確定せず正式図面を確認します。</p>
+  </div>
+<div class="option">
+    <h4>B．写真に撮影位置を添える</h4>
+    <p>設備番号と、どこから何を撮ったかを記録します。</p>
+    <p><strong>期待できること：</strong>近接写真でも全体の位置をたどれます。</p>
+    <p><strong>懸念点・確認すること：</strong>撮影は安全管理の範囲で行い、確認のための無断立入りはしません。</p>
+  </div>
+<div class="option">
+    <h4>C．機種の正式な部品名を併記する</h4>
+    <p>通称と保守資料の名称を照合します。</p>
+    <p><strong>期待できること：</strong>外部の保守担当とも話を合わせやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>似た名称でも別機種の部品と混同しないようにします。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>ブレード、ナセル、タワーといった部位名に設備番号や写真の位置を添えると、複数の風車でも同じ箇所を指して話せます。</p>
+    <p><strong>仕事とのつながり：</strong>風車の各部位の保守点検と情報共有に対応。</p>
+    <div class="reflection"><strong>感想ボタン：大きな設備を場所で伝える</strong><p>「大きくても小さくても、同じ場所を指せる名前があると話が通じる。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 3 / 3 · scene-3</p>
+    <h3>予定どおりに行けない日。</h3>
+    <p>現地作業は天候と安全条件を満たすことが前提です。予定日に条件が整わず、責任者が日程を調整します。技術者として必要な準備情報を整理します。</p>
+    <h4>調整に向けて何をまとめる？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>予定を守るために安全条件を緩める選択はしません。現地に行く前にできる確認と、必要な人員や部材、設備の状態をそろえます。</p></aside>
+    <div class="option">
+    <h4>A．必要な担当と部材を確認する</h4>
+    <p>点検内容に応じた手配状況を整理します。</p>
+    <p><strong>期待できること：</strong>日程が整ったときに不足を減らせます。</p>
+    <p><strong>懸念点・確認すること：</strong>必要な資格や人員は所定の基準で責任者が確認します。</p>
+  </div>
+<div class="option">
+    <h4>B．遠隔で確認できる情報を整理する</h4>
+    <p>監視や記録から調べられる点をまとめます。</p>
+    <p><strong>期待できること：</strong>現地点検前の検討を進められます。</p>
+    <p><strong>懸念点・確認すること：</strong>遠隔の情報で現地の安全確認を代用しません。</p>
+  </div>
+<div class="option">
+    <h4>C．設備の状態と次の連絡を共有する</h4>
+    <p>確認済みの状態、調整事項、連絡先をまとめます。</p>
+    <p><strong>期待できること：</strong>関係者が同じ見通しを持ちやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>復旧時期を条件未確認のまま確約しません。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>天候で現地の作業を延期する日も、人員や部材を確かめ、遠隔で分かることと現場で確かめることを分けて準備できます。</p>
+    <p><strong>仕事とのつながり：</strong>天候や作業体制を踏まえた保守の準備に対応。</p>
+    <div class="reflection"><strong>感想ボタン：条件の中で段取りを組む</strong><p>「作業に行けない日にできる準備にも、技術者の役割がある。」</p></div>
+  </section>
+    <p><strong>学びとのつながり：</strong>電気や機械の知識を組み合わせ、設備の状態を確かめる方法を学びます。</p>
+    <p><a href="https://shigoto.mhlw.go.jp/User/Occupation/Detail/535">厚生労働省「job tag「風力発電のメンテナンス」」</a>（本文確認：2026-11-19）</p>
+    <p><a href="#contents">原稿一覧へ戻る</a></p>
+  </article>
+<article id="network-engineer-office-connection">
+    <p class="eyebrow">IT ／ ネットワークエンジニア ／ network-engineer-office-connection</p>
+    <h2>つながる仕組みを、使う人から考える。</h2>
+    <p>通信の要件、構成、確認方法を考えるネットワークの仕事。</p>
+
+
+
+    <section>
+    <p class="eyebrow">SCENE 1 / 3 · scene-1</p>
+    <h3>新しい事務所で、何を使う？</h3>
+    <p>会社が事務所を開きます。ネットワーク設計を担当し、利用者から通信の要件を聞きます。人数は分かりますが、使う機器やサービスはまだ一覧になっていません。</p>
+    <h4>設計前に何を聞きたい？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>人数だけでは必要なネットワークは決まりません。使う場所、同時に行う作業、守る情報を合わせ、予算や運用条件の中で設計します。</p></aside>
+    <div class="option">
+    <h4>A．使う機器と場所を一覧にする</h4>
+    <p>端末やプリンターなどの接続先と利用場所を整理します。</p>
+    <p><strong>期待できること：</strong>構成を考えるための対象を把握できます。</p>
+    <p><strong>懸念点・確認すること：</strong>一覧の機器数だけで通信量を見積もらず用途も確認します。</p>
+  </div>
+<div class="option">
+    <h4>B．同時に使う作業を聞く</h4>
+    <p>会議やファイル共有など、重なる利用を確かめます。</p>
+    <p><strong>期待できること：</strong>混みやすい使い方を想定できます。</p>
+    <p><strong>懸念点・確認すること：</strong>想定と実際は異なるため検証も計画します。</p>
+  </div>
+<div class="option">
+    <h4>C．接続できる人と範囲を確認する</h4>
+    <p>社員と来客など、利用者ごとの条件を整理します。</p>
+    <p><strong>期待できること：</strong>情報の扱いに合った構成を検討できます。</p>
+    <p><strong>懸念点・確認すること：</strong>便利さだけで権限を広げず会社の方針と照合します。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>人数のほか、どこで何を同時に使うか、社員と来客にどの範囲が必要かを聞くと、利用場面から通信の要件を組み立てられます。</p>
+    <p><strong>仕事とのつながり：</strong>基盤システムの要件整理とネットワーク設計に対応。</p>
+    <div class="reflection"><strong>感想ボタン：通信を使う場面から考える</strong><p>「同じ人数でも、何に使うかで必要な仕組みが変わる。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 2 / 3 · scene-2</p>
+    <h3>来客用の通信をどう分ける？</h3>
+    <p>社員用の機器と来客用の接続を扱う構成図を作ります。会社の方針では、来客が社内の機器へ接続できないことが必要です。構成と設定は専門担当のレビューを経ます。</p>
+    <h4>レビュー資料で何を見えるようにする？</h4>
+    <figure><a href="../../public/assets/networkAccessGroups.svg" target="_blank" rel="noopener"><img src="../../public/assets/networkAccessGroups.svg" alt="社員用と来客用が区別され、来客から社内機器へ接続しない条件を示す論理図。実機の構成ではありません。" loading="lazy"></a></figure>
+
+    <aside><strong>共通解説・状況の整理</strong><p>線でつなぐだけでは、許可する通信と許可しない通信は伝わりません。図は論理的な区分の説明用で、図の線だけで安全性が保証されるわけではありません。</p></aside>
+    <div class="option">
+    <h4>A．利用者と接続先を図で分ける</h4>
+    <p>社員用と来客用の対象を区別して示します。</p>
+    <p><strong>期待できること：</strong>関係者が必要な区分を共有しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>図の区分を実際の設定と検証へつなぐ必要があります。</p>
+  </div>
+<div class="option">
+    <h4>B．許可する通信を一覧にする</h4>
+    <p>誰が何へ接続する必要があるか整理します。</p>
+    <p><strong>期待できること：</strong>不要な接続が混ざっていないか確認できます。</p>
+    <p><strong>懸念点・確認すること：</strong>一覧だけで実装を決めず機器や運用の条件も検討します。</p>
+  </div>
+<div class="option">
+    <h4>C．確認する通信の組合せを決める</h4>
+    <p>接続できることと、できないことの両方を試験項目にします。</p>
+    <p><strong>期待できること：</strong>設計の条件を検証へ引き継げます。</p>
+    <p><strong>懸念点・確認すること：</strong>試験は承認された環境と範囲で行います。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>社員と来客の区分を図にし、利用者ごとに必要な接続と許可しない接続を説明すると、会社の方針を設計と確認に結び付けられます。</p>
+    <p><strong>仕事とのつながり：</strong>通信構成とアクセス範囲の設計・検討に対応。</p>
+    <div class="reflection"><strong>感想ボタン：つなぐ範囲と分ける範囲を見る</strong><p>「つながることと、必要な相手だけが使えることは両方大事なんだ。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 3 / 3 · scene-3</p>
+    <h3>開通した、その後に渡すもの。</h3>
+    <p>利用開始前の検証が終わり、運用担当へ引き継ぎます。障害時に設計者がすぐ対応できるとは限りません。承認された設定と構成を資料にまとめます。</p>
+    <h4>引継ぎで重視するのは？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>つながったことだけで設計の仕事が終わるわけではありません。日々確認する人が構成をたどり、必要な連絡ができる情報をそろえます。認証情報は所定の安全な管理方法で渡します。</p></aside>
+    <div class="option">
+    <h4>A．正式な構成と機器の対応を残す</h4>
+    <p>設計図と実際の機器・設定の版を対応させます。</p>
+    <p><strong>期待できること：</strong>障害時に対象をたどりやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>古い図と混ざらないよう管理する場所を決めます。</p>
+  </div>
+<div class="option">
+    <h4>B．試験結果と残る制約を説明する</h4>
+    <p>確認できた通信と未対応の条件を整理します。</p>
+    <p><strong>期待できること：</strong>できることの範囲を運用担当が理解できます。</p>
+    <p><strong>懸念点・確認すること：</strong>一度の試験で将来の無故障を保証しません。</p>
+  </div>
+<div class="option">
+    <h4>C．問い合わせと保守の窓口を示す</h4>
+    <p>障害の種類に応じた連絡先を整理します。</p>
+    <p><strong>期待できること：</strong>必要な相手へ相談しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>連絡先だけでなく伝えるべき状況も共有します。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>実際の構成、検証できた範囲と制約、保守の窓口を渡すと、運用担当が設計者に頼り切らずに状況を確認できます。</p>
+    <p><strong>仕事とのつながり：</strong>基盤システムの検証と運用への引継ぎに対応。</p>
+    <div class="reflection"><strong>感想ボタン：作った仕組みを運用へ渡す</strong><p>「新しいネットワークを、使い続ける人の目線でも見てみたい。」</p></div>
+  </section>
+    <p><strong>学びとのつながり：</strong>情報・ITでは、コンピューターを結ぶ仕組みと、設計・検証の考え方を学びます。</p>
+    <p><a href="https://shigoto.mhlw.go.jp/User/Occupation/Detail/318">厚生労働省「job tag「システムエンジニア（基盤システム）」」</a>（本文確認：2026-11-19）</p>
+    <p><a href="#contents">原稿一覧へ戻る</a></p>
+  </article>
+<article id="security-engineer-alert-triage">
+    <p class="eyebrow">IT ／ セキュリティエンジニア（監視・対応） ／ security-engineer-alert-triage</p>
+    <h2>気になる記録を、確かな報告へ。</h2>
+    <p>警報の調査と連携を通して、情報を守る仕事を考える。</p>
+
+
+
+    <section>
+    <p class="eyebrow">SCENE 1 / 3 · scene-1</p>
+    <h3>ログイン失敗の警報。</h3>
+    <p>組織のセキュリティ監視を担当しています。ログイン失敗が増えたという警報を受けました。所定の手順で記録を保全し、調査できる権限の範囲で確認します。</p>
+    <h4>調査の入口をどこに置く？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>警報は調べるきっかけであり、攻撃の断定ではありません。対象と時間、周辺の記録を確認します。勝手なアカウント停止や外部への接触は行いません。</p></aside>
+    <div class="option">
+    <h4>A．対象と時刻の広がりを見る</h4>
+    <p>複数のアカウントか、どの時間に集中するかを確認します。</p>
+    <p><strong>期待できること：</strong>調査範囲を整理する手がかりになります。</p>
+    <p><strong>懸念点・確認すること：</strong>広がりだけで攻撃者や原因を特定しません。</p>
+  </div>
+<div class="option">
+    <h4>B．関連する認証記録を照合する</h4>
+    <p>成功や失敗などの記録を手順に沿って照らします。</p>
+    <p><strong>期待できること：</strong>警報の前後を確認できます。</p>
+    <p><strong>懸念点・確認すること：</strong>記録へのアクセスは必要な範囲に限ります。</p>
+  </div>
+<div class="option">
+    <h4>C．予定された運用作業を確認する</h4>
+    <p>関係する変更や保守の予定があるか照会します。</p>
+    <p><strong>期待できること：</strong>通常の作業との関係を検討できます。</p>
+    <p><strong>懸念点・確認すること：</strong>予定があっても警報を未確認で無視しません。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>ログイン失敗の増加は調査の入口です。認証の記録、時間帯、予定された保守を照らし、確認できたことと原因の推測を分けます。</p>
+    <p><strong>仕事とのつながり：</strong>セキュリティ監視とログ調査に対応。</p>
+    <div class="reflection"><strong>感想ボタン：警報と事実を分ける</strong><p>「知らせが来た時に、一つの理由に決めずに記録を読めるようになりたい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 2 / 3 · scene-2</p>
+    <h3>分かったことと、まだ分からないこと。</h3>
+    <p>一次調査の途中で、対応チームへ報告します。対象の記録は確認できましたが、不正な利用があったかはまだ調査中です。</p>
+    <h4>報告で何を軸にする？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>急いでいても、推測を確定情報として伝えると判断を誤らせます。事実、未確認、これまでの対応を区別し、受け手が次の判断をできる形にします。</p></aside>
+    <div class="option">
+    <h4>A．確認した事実を時系列にする</h4>
+    <p>時刻と根拠の記録を対応させます。</p>
+    <p><strong>期待できること：</strong>事象の流れを共有しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>記録時刻の基準が違う場合は注意点を添えます。</p>
+  </div>
+<div class="option">
+    <h4>B．未確認の点と調査中の項目を示す</h4>
+    <p>まだ言えないことを明確にします。</p>
+    <p><strong>期待できること：</strong>受け手が断定を避けて判断できます。</p>
+    <p><strong>懸念点・確認すること：</strong>曖昧とするだけでなく次の確認先も整理します。</p>
+  </div>
+<div class="option">
+    <h4>C．実施済みの対応と依頼を分ける</h4>
+    <p>何を行い、何の判断が必要か伝えます。</p>
+    <p><strong>期待できること：</strong>二重対応や依頼の見落としを減らせます。</p>
+    <p><strong>懸念点・確認すること：</strong>権限のない対応を実施済みとせず承認状態を明記します。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>調査途中の報告でも、記録で確認できた事実と未確認の影響、対応済みのこと、依頼したい判断を分ければ、受け手が次に進めます。</p>
+    <p><strong>仕事とのつながり：</strong>セキュリティ事象の調査報告と対応チームとの連携に対応。</p>
+    <div class="reflection"><strong>感想ボタン：不確かな情報を整理して渡す</strong><p>「全部が分かるまで待たずに、分かった範囲を正確に伝えたい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 3 / 3 · scene-3</p>
+    <h3>同じ迷いを、次の監視へ。</h3>
+    <p>事象への対応後、チームで監視と連絡手順を振り返ります。今回、警報を受けた後の照会先が分かりにくかったと分かりました。</p>
+    <h4>運用を整えるなら何から考える？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>警報を増やすだけでは対応は良くなりません。必要な記録、担当、連絡の流れを組織で見直します。検知ルールの調整は検証と承認を経ます。</p></aside>
+    <div class="option">
+    <h4>A．照会先と役割を整理する</h4>
+    <p>どの情報を誰が持つか一覧にします。</p>
+    <p><strong>期待できること：</strong>必要な確認へつながりやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>部署名だけでなく担当不在時の連絡も検討します。</p>
+  </div>
+<div class="option">
+    <h4>B．報告に必要な項目をそろえる</h4>
+    <p>時刻、対象、根拠などの書式を検討します。</p>
+    <p><strong>期待できること：</strong>受け手が不足情報を見つけやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>機密情報を必要以上に転記しない設計にします。</p>
+  </div>
+<div class="option">
+    <h4>C．対応の流れを模擬事例で確かめる</h4>
+    <p>承認された練習用の記録で連絡手順を試します。</p>
+    <p><strong>期待できること：</strong>文書だけでは見えない迷いを探せます。</p>
+    <p><strong>懸念点・確認すること：</strong>実システムへの無断の試験や攻撃を行う意味ではありません。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>照会先が分かりにくかった経験をもとに、連絡先、伝える項目、不在時の流れを練習用の記録で試すと、文書の不足を探せます。</p>
+    <p><strong>仕事とのつながり：</strong>監視・対応運用の検討と記録共有に対応。</p>
+    <div class="reflection"><strong>感想ボタン：調査の経験を運用に生かす</strong><p>「次に警報を受ける人が、同じところで迷わないようにしたい。」</p></div>
+  </section>
+    <p><strong>学びとのつながり：</strong>情報セキュリティでは、通信やログの知識と、組織で対応する手順を学びます。</p>
+    <p><a href="https://shigoto.mhlw.go.jp/User/Occupation/Detail/321">厚生労働省「job tag「セキュリティエキスパート（オペレーション）」」</a>（本文確認：2026-11-19）</p>
+    <p><a href="#contents">原稿一覧へ戻る</a></p>
+  </article>
+<article id="system-operations-service-monitoring">
+    <p class="eyebrow">IT ／ システム運用管理者 ／ system-operations-service-monitoring</p>
+    <h2>いつも使える、その裏側を支える。</h2>
+    <p>監視、保守の調整、引継ぎでシステム運用を考える。</p>
+
+
+
+    <section>
+    <p class="eyebrow">SCENE 1 / 3 · scene-1</p>
+    <h3>いつもより、処理が遅い。</h3>
+    <p>業務システムの運用担当です。監視画面に処理時間の増加が出ています。運用手順に従って状況を確認し、必要な担当へ連絡します。独断で再起動はしません。</p>
+    <h4>状況を何から整理する？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>遅さだけでは原因が分かりません。利用者への影響と機器・処理の記録を合わせ、調査担当が追える情報をそろえます。</p></aside>
+    <div class="option">
+    <h4>A．影響する機能と時間を確認する</h4>
+    <p>どの操作がいつから遅いか整理します。</p>
+    <p><strong>期待できること：</strong>利用者への影響範囲を共有できます。</p>
+    <p><strong>懸念点・確認すること：</strong>問い合わせがない機能まで問題なしと決めません。</p>
+  </div>
+<div class="option">
+    <h4>B．機器の利用状況を並べる</h4>
+    <p>監視で得られる負荷や処理の記録を確認します。</p>
+    <p><strong>期待できること：</strong>原因を調べる担当へ手がかりを渡せます。</p>
+    <p><strong>懸念点・確認すること：</strong>数値一つで故障と断定せず担当へ照会します。</p>
+  </div>
+<div class="option">
+    <h4>C．予定作業との重なりを見る</h4>
+    <p>定期処理や保守の時刻を照らします。</p>
+    <p><strong>期待できること：</strong>普段の処理との関係を調べられます。</p>
+    <p><strong>懸念点・確認すること：</strong>予定作業があっても影響を放置せず所定の連絡をします。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>監視画面の処理時間と、実際に待たされた機能や時間を照合し、機器の状態や予定作業との関係を調べます。遅延だけで原因は決まりません。</p>
+    <p><strong>仕事とのつながり：</strong>システムの稼働監視と障害時の連絡に対応。</p>
+    <div class="reflection"><strong>感想ボタン：使う人の困りごとと記録を結ぶ</strong><p>「遅いという数字と、使う人がどこで待ったかを結びたい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 2 / 3 · scene-2</p>
+    <h3>保守の時間を知らせる。</h3>
+    <p>承認された保守作業で、一定時間システムが使えなくなります。運用担当として利用部門へ案内を作ります。日時と影響範囲は作業責任者へ確認済みです。</p>
+    <h4>案内の重点をどこに置く？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>技術的な作業名より、何がいつ使えなくなるかが利用者には重要です。利用部門の予定も確認し、代替の運用は承認された範囲で案内します。</p></aside>
+    <div class="option">
+    <h4>A．使えない機能と時間を先に示す</h4>
+    <p>利用者の操作に置き換えて影響を説明します。</p>
+    <p><strong>期待できること：</strong>自分の予定と照らしやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>利用できる機能との境目も明確にします。</p>
+  </div>
+<div class="option">
+    <h4>B．事前に必要な作業をまとめる</h4>
+    <p>保存や申請等、承認済みの準備事項を整理します。</p>
+    <p><strong>期待できること：</strong>利用者が前もって対応しやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>不要な操作を増やさず担当部門と内容を確認します。</p>
+  </div>
+<div class="option">
+    <h4>C．終了連絡と問い合わせ先を示す</h4>
+    <p>再開をどう知らせるかと窓口を明記します。</p>
+    <p><strong>期待できること：</strong>予定時刻だけで利用を再開する混乱を減らせます。</p>
+    <p><strong>懸念点・確認すること：</strong>予定が延びる場合の連絡方法も決めます。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>保守の案内では、止まる機能と時間、利用部門が先に済ませること、再開の知らせを分けると、仕事の予定を立てやすくなります。</p>
+    <p><strong>仕事とのつながり：</strong>定期保守の調整と利用部門への連絡に対応。</p>
+    <div class="reflection"><strong>感想ボタン：技術の予定を利用者へ届ける</strong><p>「技術の名前より、自分の作業にいつ影響があるか知りたい。」</p></div>
+  </section>
+<section>
+    <p class="eyebrow">SCENE 3 / 3 · scene-3</p>
+    <h3>交代後も、状態が分かる記録。</h3>
+    <p>運用の交代時間です。処理遅延の件は担当部署へ調査を依頼し、監視を続けています。未解決のまま担当が変わるため、次の担当へ記録を渡します。</p>
+    <h4>引継ぎの軸は？</h4>
+
+
+    <aside><strong>共通解説・状況の整理</strong><p>記録の量より、現在の状態と次の行動が分かることが大切です。解決済みと調査中を分け、連絡の重複や対応漏れを減らします。</p></aside>
+    <div class="option">
+    <h4>A．現在の状態と影響を先に示す</h4>
+    <p>直近の確認時刻と利用への影響をまとめます。</p>
+    <p><strong>期待できること：</strong>次の担当が最初に見るべき状態を把握できます。</p>
+    <p><strong>懸念点・確認すること：</strong>古い状態を最新として渡さないよう時刻を明記します。</p>
+  </div>
+<div class="option">
+    <h4>B．依頼先と返答待ちを整理する</h4>
+    <p>誰に何を依頼し、何が返っていないか記します。</p>
+    <p><strong>期待できること：</strong>連絡が止まる箇所を見つけやすくなります。</p>
+    <p><strong>懸念点・確認すること：</strong>担当者名だけでなく所定の窓口も残します。</p>
+  </div>
+<div class="option">
+    <h4>C．次の確認項目と手順の場所を示す</h4>
+    <p>継続監視する点と承認された手順を共有します。</p>
+    <p><strong>期待できること：</strong>個人の記憶に頼らず確認を続けられます。</p>
+    <p><strong>懸念点・確認すること：</strong>手順にない変化は勝手に対処せず所定の連絡をします。</p>
+  </div>
+    <p><strong>仕事の視点：</strong>交代時には最新の影響、依頼先の返事の有無、次に確認する項目を分けると、調査中の事象を解決済みと取り違えにくくなります。</p>
+    <p><strong>仕事とのつながり：</strong>継続監視、障害管理、運用引継ぎに対応。</p>
+    <div class="reflection"><strong>感想ボタン：続いている仕事を渡す</strong><p>「システムが動き続けるなら、途中の状態を渡す仕事も大切なんだ。」</p></div>
+  </section>
+    <p><strong>学びとのつながり：</strong>情報・ITの知識に、日々の状態を確認し、担当者へ正しく伝える力を組み合わせます。</p>
+    <p><a href="https://shigoto.mhlw.go.jp/User/Occupation/Detail/319">厚生労働省「job tag「運用・管理（IT）」」</a>（本文確認：2026-11-19）</p>
+    <p><a href="#contents">原稿一覧へ戻る</a></p>
+  </article>
+</main></body>
+</html>

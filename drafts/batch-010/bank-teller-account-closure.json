@@ -1,0 +1,136 @@
+{
+  "slug": "bank-teller-account-closure",
+  "order": 278,
+  "name": "銀行窓口担当者",
+  "category": "金融",
+  "entryTitle": "閉じる口座の、その先も確認する。",
+  "description": "口座解約の希望と利用中の手続きを整理する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "経済学",
+    "商学"
+  ],
+  "learningIds": [
+    "finance"
+  ],
+  "learning": "金融の学びは、取引の仕組みと正確な事務処理につながります。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "銀行等窓口事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/438",
+    "checkedAt": "2026-11-19",
+    "background": "銀行窓口担当者の仕事を参考にした架空の職場設定です。銀行ごとの本人確認・受付手順に従う。相続の権利判断は担当窓口等へつなぎ、一律の必要書類・手数料・発行期日を断定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "利用状況を聞く",
+      "situation": "銀行窓口で口座解約の相談です。本人確認と所定の受付条件を満たすか確認します。利用者は使っていないと思っています。",
+      "question": "何を整理する？",
+      "contextExplanation": "解約を妨げるためではなく、本人が影響を知って選べるようにします。",
+      "insight": "解約が影響する入出金を探す",
+      "perspective": "最近使っていない口座でも、不定期の入金や引き落とし先に指定されていることがあります。取引記録と本人の登録を確認します。",
+      "reflectionResponse": "「使っていないつもりの口座にも、年一回の支払いがあるかも。」",
+      "workConnection": "銀行窓口担当者の口座解約の相談を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "定期的な入金",
+          "explanation": "受取先の登録を聞きます。",
+          "benefit": "入金先の切替を考えられます。",
+          "caution": "銀行だけでは全て把握できません。"
+        },
+        {
+          "id": "option-2",
+          "label": "口座からの支払い",
+          "explanation": "引落しの利用を確認します。",
+          "benefit": "支払への影響を考えられます。",
+          "caution": "解約だけで契約は終わらない場合があります。"
+        },
+        {
+          "id": "option-3",
+          "label": "関連するサービス",
+          "explanation": "銀行内の契約を確認します。",
+          "benefit": "必要な手続を整理できます。",
+          "caution": "他社の手続は各社へ確認します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "手続の順を案内",
+      "situation": "利用中の支払いがあると分かりました。利用者の希望を聞き、銀行の正式な手順と各契約先の条件を分けて説明します。",
+      "question": "案内の形は？",
+      "contextExplanation": "必要な切替を銀行が全て代行できるとは限りません。",
+      "insight": "切り替え先と手続の順を分ける",
+      "perspective": "銀行で行う解約と、支払先に届ける引き落とし口座の切り替えでは窓口が違います。次の支払日に間に合うかは契約先と確かめます。",
+      "reflectionResponse": "「口座の手続をしたら、どこまで自動で伝わるのか知りたい。」",
+      "workConnection": "銀行窓口担当者の解約に伴う手続案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "手続先の一覧",
+          "explanation": "銀行と他社を分けます。",
+          "benefit": "連絡先を整理できます。",
+          "caution": "各社の受付条件は確認が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "順番の整理",
+          "explanation": "先に確認する項目を示します。",
+          "benefit": "漏れを減らせます。",
+          "caution": "完了日を推測で入れません。"
+        },
+        {
+          "id": "option-3",
+          "label": "残る確認のメモ",
+          "explanation": "未確認を明記します。",
+          "benefit": "次の行動が分かります。",
+          "caution": "メモだけで解約承諾とはしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "意思を確かめて終える",
+      "situation": "本人の意思を確かめて所定の解約手続きを実施しました。処理した内容と残る確認を案内します。",
+      "question": "最後の説明の軸は？",
+      "contextExplanation": "本人の意思と処理内容を確認し、残る他社手続きを混同しないようにします。",
+      "insight": "済んだ手続と残った連絡を伝える",
+      "perspective": "銀行側の解約が済んでも、他社の支払い契約まで終了するわけではありません。控えと確認先を分けて渡せます。",
+      "reflectionResponse": "「今日終わったことと、帰ってから連絡する先を持ち帰りたい。」",
+      "workConnection": "銀行窓口担当者の取引手続の確認を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "返却物と控えの確認",
+          "explanation": "銀行の手順に沿い、渡す書類や返却物を本人と照合します。",
+          "benefit": "手元に残す物の取り違えを探せます。",
+          "caution": "必要な物は銀行ごとに異なります。"
+        },
+        {
+          "id": "option-2",
+          "label": "完了した範囲",
+          "explanation": "銀行側の処理を示します。",
+          "benefit": "状態を理解できます。",
+          "caution": "他社の完了とは区別します。"
+        },
+        {
+          "id": "option-3",
+          "label": "問い合わせ方法",
+          "explanation": "今後の確認先を伝えます。",
+          "benefit": "後で困った時に使えます。",
+          "caution": "本人確認が必要なことも案内します。"
+        }
+      ]
+    }
+  ]
+}

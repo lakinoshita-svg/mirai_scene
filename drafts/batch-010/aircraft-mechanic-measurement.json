@@ -1,0 +1,136 @@
+{
+  "slug": "aircraft-mechanic-measurement",
+  "order": 288,
+  "name": "航空整備士",
+  "category": "航空",
+  "entryTitle": "測った値を、条件と一緒に読む。",
+  "description": "整備の測定記録を正確に共有する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "航空整備",
+    "航空工学"
+  ],
+  "learningIds": [
+    "aviation"
+  ],
+  "learning": "航空整備では技術資料を読み、対象と手順を正確に確認する力を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "航空整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/206",
+    "checkedAt": "2026-11-19",
+    "background": "航空整備士の仕事を参考にした架空の職場設定です。有効な技術資料・対象・適用範囲・作業権限を確認する。部品や工具の独自代用、未承認の手順変更、個人の運航可否判断は出題しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "値だけを見ない",
+      "situation": "航空整備士が所定手順で測定しています。数値の判定は承認資料に従い、ここでは記録の整え方を考えます。",
+      "question": "何を結び付ける？",
+      "contextExplanation": "同じ数値でも対象や条件が違えば意味が変わります。基準値を自作しません。",
+      "insight": "数値を対象と条件に結び付ける",
+      "perspective": "誰かが後で値を読む時、機体と部位、測定条件、どの機器を使ったかがそろうと元の記録を確かめられます。",
+      "reflectionResponse": "「測った数字だけを書いたら、何を測ったかが消えてしまう。」",
+      "workConnection": "航空整備士の整備測定の記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "対象の識別",
+          "explanation": "機体と部位を明確にします。",
+          "benefit": "記録の取り違えを減らせます。",
+          "caution": "測定方法も必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "測定条件",
+          "explanation": "手順で定めた状態を記します。",
+          "benefit": "結果を解釈できます。",
+          "caution": "条件の省略を避けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "機器の情報",
+          "explanation": "使用した測定器を結びます。",
+          "benefit": "確認記録を追えます。",
+          "caution": "校正など必要確認も行います。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "前回と差がある",
+      "situation": "前回の記録と差が見つかりました。手順に沿って作業状態を管理し、責任者へ報告します。",
+      "question": "比較の重点は？",
+      "contextExplanation": "値の差を直ちに故障とも測定ミスとも決めません。",
+      "insight": "前回と今回を比べてよいかを確かめる",
+      "perspective": "値が違う時は、同じ対象を同じ方法で測ったか、二回の間に整備がなかったかを照合してから報告します。",
+      "reflectionResponse": "「数字の差を見つけたら、その間に何があったかも知りたい。」",
+      "workConnection": "航空整備士の測定結果の照合を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "対象が同じか",
+          "explanation": "部位や識別を照合します。",
+          "benefit": "比較の取り違えを探せます。",
+          "caution": "同じ対象でも状態は変わります。"
+        },
+        {
+          "id": "option-2",
+          "label": "方法が同じか",
+          "explanation": "手順と条件を比較します。",
+          "benefit": "条件差を整理できます。",
+          "caution": "違いの扱いは所定の判断を受けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "記録の経過",
+          "explanation": "間の整備を確認します。",
+          "benefit": "変化の背景を追えます。",
+          "caution": "背景だけで原因を断定しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "確認結果を伝える",
+      "situation": "必要な再確認を行い、権限を持つ担当が判断します。整備士は実施した内容を正確に伝えます。",
+      "question": "報告の形は？",
+      "contextExplanation": "測定値、所定の判定、残る確認を混ぜず、手順上の確認を省きません。",
+      "insight": "測った値と判断の根拠を書き分ける",
+      "perspective": "値と単位、測った条件、判定に使う資料を対応させると、権限を持つ人が確認の経緯を追えます。",
+      "reflectionResponse": "「結果を報告するとき、「こう測った」と「こう判定した」を分けたい。」",
+      "workConnection": "航空整備士の整備確認への報告を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "条件と値の表",
+          "explanation": "対応を明確にします。",
+          "benefit": "比較しやすいです。",
+          "caution": "単位や桁も照合します。"
+        },
+        {
+          "id": "option-2",
+          "label": "実施順の記録",
+          "explanation": "再確認の過程を示します。",
+          "benefit": "経緯を追えます。",
+          "caution": "不要な推測を足しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "参照資料との対応",
+          "explanation": "判定に使う資料を示します。",
+          "benefit": "根拠を確認できます。",
+          "caution": "最終判断の権限を越えません。"
+        }
+      ]
+    }
+  ]
+}

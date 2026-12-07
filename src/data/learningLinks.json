@@ -842,5 +842,555 @@
         "label": "医療秘書、医療・福祉ビジネス、歯科助手"
       }
     ]
+  },
+  {
+    "id": "physical-therapy",
+    "label": "理学療法",
+    "description": "基本的な動作や身体の働きと、生活の移動を支える方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "medical_physical_therapy",
+        "label": "理学療法",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "rehabilitation_physical",
+        "label": "理学療法",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "U-608",
+        "label": "理学療法学"
+      },
+      {
+        "id": "F-608",
+        "label": "理学療法士"
+      }
+    ]
+  },
+  {
+    "id": "occupational-therapy",
+    "label": "作業療法",
+    "description": "日常の活動と心身の働きを捉え、その人らしい暮らしを支える方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "medical_occupational_therapy",
+        "label": "作業療法",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "rehabilitation_occupational",
+        "label": "作業療法",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "U-609",
+        "label": "作業療法学"
+      },
+      {
+        "id": "F-609",
+        "label": "作業療法士"
+      }
+    ]
+  },
+  {
+    "id": "clinical-testing",
+    "label": "臨床検査",
+    "description": "体の状態を検査し、診療の根拠となる情報を確かに届ける方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "medical_clinical_test",
+        "label": "臨床検査",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "clinicalengineering_clinical_test",
+        "label": "臨床検査",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "U-605",
+        "label": "臨床検査学"
+      },
+      {
+        "id": "F-605",
+        "label": "臨床検査技師"
+      }
+    ]
+  },
+  {
+    "id": "radiology",
+    "label": "診療放射線",
+    "description": "画像検査や放射線の利用と、安全に検査を進める知識を学ぶ。",
+    "lessons": [
+      {
+        "slug": "medical_radiology",
+        "label": "診療放射線",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "clinicalengineering_radiology",
+        "label": "診療放射線",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "U-606",
+        "label": "診療放射線学"
+      },
+      {
+        "id": "F-606",
+        "label": "診療放射線技師"
+      }
+    ]
+  },
+  {
+    "id": "dental-hygiene",
+    "label": "歯科衛生",
+    "description": "口の健康と、予防・診療の補助・日々のケアを支える方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "dental_dental_hygiene",
+        "label": "歯科衛生",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "U-603",
+        "label": "歯科衛生学"
+      },
+      {
+        "id": "F-603",
+        "label": "歯科衛生士"
+      }
+    ]
+  },
+  {
+    "id": "psychology",
+    "label": "心理",
+    "description": "心や行動を複数の手がかりから理解し、対話や調査の方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "humanities_psychology",
+        "label": "心理学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "K-210",
+        "label": "心理学"
+      }
+    ]
+  },
+  {
+    "id": "social-work",
+    "label": "社会福祉・相談援助",
+    "description": "生活の困りごとを捉え、本人と制度・地域の支援を結ぶ方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "socialscience_social_welfare",
+        "label": "社会福祉学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "L-225",
+        "label": "社会福祉学"
+      },
+      {
+        "id": "U-618",
+        "label": "社会福祉士"
+      },
+      {
+        "id": "F-618",
+        "label": "社会福祉士"
+      }
+    ]
+  },
+  {
+    "id": "nutrition",
+    "label": "栄養",
+    "description": "食事と体の関係を理解し、生活に合わせた栄養の支援を学ぶ。",
+    "lessons": [
+      {
+        "slug": "nutrition_nutrition",
+        "label": "栄養",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "P-110",
+        "label": "栄養学"
+      },
+      {
+        "id": "A-101",
+        "label": "栄養"
+      }
+    ]
+  },
+  {
+    "id": "food-science",
+    "label": "食品科学",
+    "description": "食材の成分や加工、品質を科学的に調べる方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "science_chemistry",
+        "label": "化学",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "engineering_bioengineering",
+        "label": "生物工学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "P-109",
+        "label": "食物学"
+      },
+      {
+        "id": "S-422",
+        "label": "生物工学・バイオテクノロジー"
+      }
+    ]
+  },
+  {
+    "id": "biotechnology",
+    "label": "生命工学・バイオ",
+    "description": "生物の働きを調べ、ものづくりや環境の課題に生かす技術を学ぶ。",
+    "lessons": [
+      {
+        "slug": "engineering_bioengineering",
+        "label": "生物工学",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "agriculture_biotech",
+        "label": "バイオテクノロジー",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "S-422",
+        "label": "生物工学・バイオテクノロジー"
+      },
+      {
+        "id": "D-421",
+        "label": "環境･バイオテクノロジー"
+      }
+    ]
+  },
+  {
+    "id": "civil-engineering",
+    "label": "土木・測量",
+    "description": "道路や橋、土地を調べ、暮らしを支える構造物や位置情報を扱う方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "engineering_civil_architecture",
+        "label": "土木・建築工学",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "civilengineering_civil",
+        "label": "土木",
+        "schoolType": "専門学校"
+      },
+      {
+        "slug": "civilengineering_survey",
+        "label": "測量",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "S-413",
+        "label": "建築学､土木工学"
+      },
+      {
+        "id": "D-413",
+        "label": "建築･CAD･インテリア･土木･測量･造園"
+      }
+    ]
+  },
+  {
+    "id": "electrical",
+    "label": "電気・設備",
+    "description": "電気の仕組みと、建物などで電気を使うための設備技術を学ぶ。",
+    "lessons": [
+      {
+        "slug": "engineering_electrical",
+        "label": "電気・電子工学",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "electronics_electronics",
+        "label": "電気・電子",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "S-409",
+        "label": "電気･電子工学"
+      },
+      {
+        "id": "D-409",
+        "label": "電気･電子･通信"
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "label": "ホテル",
+    "description": "宿泊サービスと、滞在を支える接客・運営について学ぶ。",
+    "lessons": [
+      {
+        "slug": "hotel_hotel",
+        "label": "ホテル",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "B-243",
+        "label": "ホテル"
+      }
+    ]
+  },
+  {
+    "id": "fashion-retail",
+    "label": "ファッション販売",
+    "description": "服の特徴や組み合わせを理解し、お客様の選び方を支える仕事を学ぶ。",
+    "lessons": [
+      {
+        "slug": "fashion_business",
+        "label": "ファッションビジネス",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "A-104",
+        "label": "ファッション･スタイリスト"
+      },
+      {
+        "id": "B-221",
+        "label": "ビジネス<簿記･販売･OA･秘書等>"
+      }
+    ]
+  },
+  {
+    "id": "transport",
+    "label": "鉄道・交通",
+    "description": "人の移動を支える運行や接客、交通サービスの仕組みを学ぶ。",
+    "lessons": [
+      {
+        "slug": "tourism_railway",
+        "label": "鉄道",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "B-251",
+        "label": "鉄道・交通"
+      }
+    ]
+  },
+  {
+    "id": "airline",
+    "label": "エアライン・空港サービス",
+    "description": "空港での案内や搭乗手続きなど、旅客を支える仕事を学ぶ。",
+    "lessons": [
+      {
+        "slug": "tourism_airline",
+        "label": "エアライン",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "B-206",
+        "label": "航空ビジネス･エアライン"
+      }
+    ]
+  },
+  {
+    "id": "public-safety",
+    "label": "警察・消防",
+    "description": "地域の安全を支える仕事と、公務員採用試験に向けた基礎を学ぶ。",
+    "lessons": [
+      {
+        "slug": "lawadmin_fire_police",
+        "label": "消防・警察",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "B-256",
+        "label": "公務員（警察・消防・自衛官）"
+      }
+    ]
+  },
+  {
+    "id": "veterinary",
+    "label": "獣医学",
+    "description": "動物の体や病気、公衆衛生について学ぶ。",
+    "lessons": [
+      {
+        "slug": "agriculture_veterinary",
+        "label": "獣医学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "T-716",
+        "label": "獣医学"
+      }
+    ]
+  },
+  {
+    "id": "veterinary-nursing",
+    "label": "動物看護",
+    "description": "動物の状態を観察し、診療の補助や療養、飼い主を支える方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "animal_vet_nurse",
+        "label": "動物看護",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "T-703",
+        "label": "動物看護学"
+      },
+      {
+        "id": "G-703",
+        "label": "動物看護"
+      }
+    ]
+  },
+  {
+    "id": "languages",
+    "label": "語学・通訳・翻訳",
+    "description": "言語と文化を理解し、異なる言葉で意味を伝える方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "humanities_language",
+        "label": "語学",
+        "schoolType": "大学・短大"
+      },
+      {
+        "slug": "language_language",
+        "label": "語学",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "K-237",
+        "label": "外国語学"
+      },
+      {
+        "id": "B-202",
+        "label": "語学･留学"
+      }
+    ]
+  },
+  {
+    "id": "retail",
+    "label": "販売・店舗運営",
+    "description": "商品を届ける販売や接客、店舗の運営について学ぶ。",
+    "lessons": [
+      {
+        "slug": "socialscience_commerce",
+        "label": "商学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "L-218",
+        "label": "商学､会計学"
+      },
+      {
+        "id": "B-221",
+        "label": "ビジネス<簿記･販売･OA･秘書等>"
+      }
+    ]
+  },
+  {
+    "id": "forestry",
+    "label": "森林科学",
+    "description": "森林の成長や環境を調べ、森を育て利用する方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "agriculture_forestry",
+        "label": "林学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "T-715",
+        "label": "森林科学"
+      }
+    ]
+  },
+  {
+    "id": "fisheries",
+    "label": "水産",
+    "description": "水中の生き物や環境を理解し、水産資源の利用と生産を学ぶ。",
+    "lessons": [
+      {
+        "slug": "agriculture_fisheries",
+        "label": "水産学",
+        "schoolType": "大学・短大"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "T-718",
+        "label": "水産学"
+      }
+    ]
+  },
+  {
+    "id": "environment",
+    "label": "環境",
+    "description": "水・空気・資源と人の暮らしの関係を調べ、環境を守る方法を学ぶ。",
+    "lessons": [
+      {
+        "slug": "agriculture_environment",
+        "label": "環境",
+        "schoolType": "専門学校"
+      }
+    ],
+    "schoolFields": [
+      {
+        "id": "T-719",
+        "label": "環境学"
+      },
+      {
+        "id": "D-421",
+        "label": "環境･バイオテクノロジー"
+      }
+    ]
   }
 ]

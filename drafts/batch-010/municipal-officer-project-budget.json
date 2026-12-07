@@ -1,0 +1,137 @@
+{
+  "slug": "municipal-officer-project-budget",
+  "order": 282,
+  "name": "地方公務員（市区町村の行政事務）",
+  "category": "公務",
+  "entryTitle": "やりたい事業を、予算の言葉へ。",
+  "description": "地域事業の目的と費用を整理する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "行政",
+    "政治学",
+    "地域政策"
+  ],
+  "learningIds": [
+    "public-service"
+  ],
+  "learning": "公務では調査や資料作成を通じて、地域の事業を検討します。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "地方公務員（行政事務）",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/139",
+    "checkedAt": "2026-11-19",
+    "background": "地方公務員（市区町村の行政事務）の仕事を参考にした架空の職場設定です。担当業務としての案内や企画資料を扱う。制度・予算・対応の可否を独断で決定せず、集計方法の差と未決定事項を明示する。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "費用の前に目的",
+      "situation": "自治体の行政事務職として地域交流事業の予算資料を準備します。実施や金額は所定の審議・決定を経ます。",
+      "question": "何を整理する？",
+      "contextExplanation": "予算を使うこと自体が目的ではありません。誰のどんな課題に対応するかを示します。",
+      "insight": "予算の根拠になる困りごとを探す",
+      "perspective": "対象者の困りごと、既存事業で届かないところ、確かめたい成果をつなぐと、なぜこの事業が必要かを説明できます。",
+      "reflectionResponse": "「やってみたい催しが、誰のためになるのかから考えたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の行政事業の企画を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "利用する人の課題",
+          "explanation": "相談や資料を整理します。",
+          "benefit": "必要性を説明できます。",
+          "caution": "一部の声だけで全体を決めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "既存事業との関係",
+          "explanation": "重なる内容を調べます。",
+          "benefit": "役割を明確にできます。",
+          "caution": "似ていても対象が違う場合があります。"
+        },
+        {
+          "id": "option-3",
+          "label": "期待する成果",
+          "explanation": "何を確かめたいか決めます。",
+          "benefit": "実施後の評価につながります。",
+          "caution": "効果を確約しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "費用を組み立てる",
+      "situation": "目的を整理し、会場・運営・周知などの条件を調べます。調達ルールは守ります。",
+      "question": "比較の軸は？",
+      "contextExplanation": "安い案が必ず目的に合うとは限りません。必要な条件を共通にして比べます。",
+      "insight": "同じ前提で費用の違いを比べる",
+      "perspective": "会場費だけ安くても運営や周知に費用がかかる場合があります。規模と必要な条件を添えて内訳を比べます。",
+      "reflectionResponse": "「値段が違う時、人数が違うのか仕事が増えたのかを知りたい。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の予算資料の作成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "費目別の内訳",
+          "explanation": "何に使うかを示します。",
+          "benefit": "確認しやすいです。",
+          "caution": "費目の抜けも点検します。"
+        },
+        {
+          "id": "option-2",
+          "label": "規模別の案",
+          "explanation": "人数などの条件を分けます。",
+          "benefit": "費用との関係を見られます。",
+          "caution": "規模で成果が比例するとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "継続に必要な費用",
+          "explanation": "翌年度以降も整理します。",
+          "benefit": "維持の負担を考えられます。",
+          "caution": "将来予算は確定ではありません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "判断資料を仕上げる",
+      "situation": "複数案を上司や関係部署に説明します。担当者だけで事業を決定する場面ではありません。",
+      "question": "資料の重点は？",
+      "contextExplanation": "費用、期待、未確定条件を分け、判断に必要な情報をそろえます。",
+      "insight": "判断を任される人へ未確定事項も渡す",
+      "perspective": "対象・費用に加えて人員の手当てや実施後に確かめる成果を示すと、案の利点と実現条件が一緒に見えます。",
+      "reflectionResponse": "「決まっていない条件を、そのまま見せることも判断の助けになる。」",
+      "workConnection": "地方公務員（市区町村の行政事務）の庁内調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "案ごとの違い",
+          "explanation": "対象と費用を並べます。",
+          "benefit": "比較して検討できます。",
+          "caution": "都合のよい点だけ選びません。"
+        },
+        {
+          "id": "option-2",
+          "label": "実施上の条件",
+          "explanation": "人員や日程を示します。",
+          "benefit": "実現性を検討できます。",
+          "caution": "未調整を確定扱いしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "評価する方法",
+          "explanation": "実施後の確認を示します。",
+          "benefit": "目的を見失いにくいです。",
+          "caution": "人数だけを成果にしません。"
+        }
+      ]
+    }
+  ]
+}

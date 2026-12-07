@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-group-choice",
+  "order": 268,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "みんなの時間に、選べる居場所を。",
+  "description": "施設の集団活動への参加方法を考える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "参加の気持ちを聞く",
+      "situation": "介護福祉士として施設の活動を準備します。歌う会に『聞くだけなら』という利用者がいます。体調と支援計画を確認します。",
+      "question": "どう受け止める？",
+      "contextExplanation": "活動への参加は強制しません。見る・聞く・参加しないことも選べます。",
+      "insight": "「聞くだけ」という参加を支える",
+      "perspective": "本人が選んだ「聞く」ことに合わせて席や退出の仕方を考えると、歌うことを求めずに楽しめます。",
+      "reflectionResponse": "「聞いていたい時に、そのまま参加できたらうれしい。」",
+      "workConnection": "介護福祉士の余暇活動の援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "聞く席を相談",
+          "explanation": "落ち着ける場所を選びます。",
+          "benefit": "本人の形で参加できます。",
+          "caution": "音量や周囲の負担も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "時間を相談",
+          "explanation": "途中までの参加を考えます。",
+          "benefit": "無理なく試せます。",
+          "caution": "退出を言い出せるようにします。"
+        },
+        {
+          "id": "option-3",
+          "label": "別の過ごし方も示す",
+          "explanation": "静かに過ごすなど、歌う会に行かない選択もできると伝えます。",
+          "benefit": "断りやすくなります。",
+          "caution": "孤立させる配置にはしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "活動中の様子",
+      "situation": "会では歌う人、手拍子をする人、静かに聞く人がいます。",
+      "question": "何を見守る？",
+      "contextExplanation": "声の大きさで楽しさを測らず、本人の様子と意思を確かめます。",
+      "insight": "静かにしている人の希望を確かめる",
+      "perspective": "手拍子の有無から楽しさは決まりません。声をかける時機を選び、音量や席の距離が合うかを確かめます。",
+      "reflectionResponse": "「静かに聞いている人を、退屈だと決めつけたくない。」",
+      "workConnection": "介護福祉士の活動中の観察を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "表情と姿勢",
+          "explanation": "普段との違いを見ます。",
+          "benefit": "負担のサインを探せます。",
+          "caution": "表情だけで気持ちを断定しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "本人の短い言葉",
+          "explanation": "曲の切れ目などに、ここで聞き続けたいかを短く尋ねます。",
+          "benefit": "意思を確かめられます。",
+          "caution": "何度も質問して邪魔しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "周囲との距離",
+          "explanation": "落ち着いて過ごせるか見ます。",
+          "benefit": "環境を調整できます。",
+          "caution": "移動は本人と相談します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "次の活動を考える",
+      "situation": "終了後にいくつかの感想が集まりました。全員を同じ活動へ集めることを目標にしません。",
+      "question": "企画の軸は？",
+      "contextExplanation": "多数の希望と少数の希望を分けて扱い、選べる余地を残します。",
+      "insight": "少人数の楽しみも企画に残す",
+      "perspective": "参加人数に加えて、どの過ごし方ならその人が選べたかを見ると、少数の希望も次の企画に生かせます。",
+      "reflectionResponse": "「多数決で消える好みにも、できることを探してみたい。」",
+      "workConnection": "介護福祉士の余暇活動の計画を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "参加方法を広げる",
+          "explanation": "聞く・作るなどの幅を考えます。",
+          "benefit": "関心に合わせられます。",
+          "caution": "職員の見守り体制が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "時間帯を検討",
+          "explanation": "生活のリズムと合わせます。",
+          "benefit": "参加しやすくできます。",
+          "caution": "同じ時刻が全員に合うとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "小さな活動も用意",
+          "explanation": "大人数の会では出なかった希望から、無理なくできる小さな活動を検討します。",
+          "benefit": "埋もれる関心を拾えます。",
+          "caution": "準備の負担との調整が必要です。"
+        }
+      ]
+    }
+  ]
+}

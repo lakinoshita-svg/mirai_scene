@@ -1,0 +1,136 @@
+{
+  "slug": "primary-teacher-question-note",
+  "order": 245,
+  "name": "小学校教諭",
+  "category": "教育",
+  "entryTitle": "言えなかった疑問を、次の授業へ。",
+  "description": "授業中に表に出ないつまずきを受け取る。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "教育学",
+    "小学校教員養成"
+  ],
+  "learningIds": [
+    "education"
+  ],
+  "learning": "教育では学習と集団生活の両方を支える関わりを学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "小学校教員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/179",
+    "checkedAt": "2026-11-19",
+    "background": "小学校教諭の仕事を参考にした架空の職場設定です。学年ごとの到達基準を断定しない架空の授業。児童の言葉・操作・記録から理解を捉え、一つの発言や作品で能力を判定しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "質問が出ない",
+      "situation": "小学校教諭です。授業中に質問は少なかったものの、振り返りには『途中から分からなかった』とあります。",
+      "question": "何を手がかりにする？",
+      "contextExplanation": "発言がないことを理解した証拠にしません。誰が書いたかをむやみに公表しません。",
+      "insight": "発言に出なかった疑問を見つける",
+      "perspective": "記録の空欄や沈黙に意味を決めず、どこまで分かっていたかをノート、問題、本人の言葉から確かめます。",
+      "reflectionResponse": "「「質問ある？」と聞く以外にも、疑問に気づける方法がある。」",
+      "workConnection": "小学校教諭の学習状況の把握を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "分からなくなった箇所",
+          "explanation": "振り返りを書いた児童が示せる範囲で、迷い始めた所を聞きます。",
+          "benefit": "補う内容を選べます。",
+          "caution": "答えを強く求めません。"
+        },
+        {
+          "id": "option-2",
+          "label": "ノートの途中経過",
+          "explanation": "書き進めた順を一緒に見て、そこで何を考えたかを尋ねます。",
+          "benefit": "考えの止まる所を探せます。",
+          "caution": "空欄だけで理解不足と決めません。"
+        },
+        {
+          "id": "option-3",
+          "label": "短い確認問題",
+          "explanation": "同じ内容を別の示し方で尋ね、説明のどこで迷ったかを見ます。",
+          "benefit": "理解の範囲を見られます。",
+          "caution": "問題の読み取りの難しさも考えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "疑問を授業へ戻す",
+      "situation": "確認すると、同じ説明で迷った児童が複数いました。次時に扱います。",
+      "question": "どんな入口にする？",
+      "contextExplanation": "誰の間違いかではなく、皆で考えられる問いとして扱います。",
+      "insight": "一人の疑問をみんなで扱う",
+      "perspective": "疑問を匿名の例に置き換え、具体物や二つの考え方で確かめると、質問した本人も安心して考え直せます。",
+      "reflectionResponse": "「自分の名前を出さずに、クラスでもう一度考えられたらうれしい。」",
+      "workConnection": "小学校教諭の授業内容の再構成を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "二つの考えを比べる",
+          "explanation": "実際の児童を示さず、二つの考えを並べて根拠を考えます。",
+          "benefit": "理由を話しやすいです。",
+          "caution": "誤りの例だけを覚えない確認が必要です。"
+        },
+        {
+          "id": "option-2",
+          "label": "具体物へ戻る",
+          "explanation": "説明した内容を物の動きで表し、言葉との対応を見ます。",
+          "benefit": "抽象的な説明と結べます。",
+          "caution": "操作だけで理解したとしません。"
+        },
+        {
+          "id": "option-3",
+          "label": "説明を別の順にする",
+          "explanation": "難しかった箇所に必要な前の段階から一緒にたどります。",
+          "benefit": "途中の飛躍を減らせます。",
+          "caution": "既に分かる子の学びも考えます。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "質問の入口を増やす",
+      "situation": "学級で今後も疑問を伝えやすくしたいと考えます。個別の支援は必要に応じて続けます。",
+      "question": "方法の重点は？",
+      "contextExplanation": "質問方法を増やしても、返答される経験がなければ使われにくくなります。",
+      "insight": "質問に返事が届く流れを作る",
+      "perspective": "疑問を集める場所に加え、いつどんな形で返事が届くかが分かると、次の疑問も出しやすくなります。",
+      "reflectionResponse": "「書いたメモが次の授業で役に立ったら、また質問してみたい。」",
+      "workConnection": "小学校教諭の学習環境の整備を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "短いメモ欄",
+          "explanation": "短く書ける欄を用意し、返事をする機会も決めます。",
+          "benefit": "言えない疑問を拾えます。",
+          "caution": "回答する時間も確保します。"
+        },
+        {
+          "id": "option-2",
+          "label": "途中の確認時間",
+          "explanation": "説明の途中で止まり、疑問を書いたり聞いたりできる時間を設けます。",
+          "benefit": "疑問をその場で扱えます。",
+          "caution": "質問を強制しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "個別に話す機会",
+          "explanation": "みんなの前では聞きにくい箇所を、個別に話せる機会を用意します。",
+          "benefit": "詳しい状況を聞けます。",
+          "caution": "特定の子だけを目立たせません。"
+        }
+      ]
+    }
+  ]
+}

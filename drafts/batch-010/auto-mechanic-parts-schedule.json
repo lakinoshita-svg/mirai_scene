@@ -1,0 +1,136 @@
+{
+  "slug": "auto-mechanic-parts-schedule",
+  "order": 294,
+  "name": "自動車整備士",
+  "category": "自動車",
+  "entryTitle": "部品を待つ間も、説明をつなぐ。",
+  "description": "整備の部品手配と利用者の予定を調整する。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "自動車整備",
+    "自動車工学"
+  ],
+  "learningIds": [
+    "automotive"
+  ],
+  "learning": "整備技術と記録・説明は、車を使う人との信頼を支えます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "自動車整備士",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/197",
+    "checkedAt": "2026-11-19",
+    "background": "自動車整備士の仕事を参考にした架空の職場設定です。整備手順と顧客の承諾範囲を守る。危険な再現走行や基準値の推測を求めない。指定工場の完成検査などの最終判断は所定の体制で行う。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "必要な部品を確認",
+      "situation": "自動車整備士です。点検で交換が必要な部品を特定しました。適合と安全性を所定資料で確認し、手配担当へ依頼します。",
+      "question": "共有の重点は？",
+      "contextExplanation": "似た部品を独断で代用せず、車両と適合情報を結びます。",
+      "insight": "手配する部品を車両と結び付ける",
+      "perspective": "適合する車両、必要な数量や付属品、使う時期を伝えると、手配担当は似た部品と取り違えずに確認できます。",
+      "reflectionResponse": "「似た名前の部品を頼むなら、どの車に使うかの情報も必要なんだ。」",
+      "workConnection": "自動車整備士の整備部品の手配を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "車両と部品の対応",
+          "explanation": "識別情報をそろえます。",
+          "benefit": "取り違えを探せます。",
+          "caution": "実物と資料も照合します。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な数量と付属",
+          "explanation": "作業に必要な範囲を示します。",
+          "benefit": "不足を減らせます。",
+          "caution": "不要な物を一律に頼みません。"
+        },
+        {
+          "id": "option-3",
+          "label": "作業予定",
+          "explanation": "部品が必要な時点を伝えます。",
+          "benefit": "日程を相談できます。",
+          "caution": "入荷を確約しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "入荷予定が延びる",
+      "situation": "供給先から入荷見込みの延長が届きました。車の使用可否は責任者と所定の安全確認に従い、利用者へ連絡します。",
+      "question": "説明の軸は？",
+      "contextExplanation": "不確かな完成日を作らず、分かる状況と利用者の困り事を確認します。",
+      "insight": "入荷の見込みと利用予定をすり合わせる",
+      "perspective": "入荷は供給先の見込みで、完成時刻ではありません。利用者の予定を聞くと、待つ間に相談できることが分かります。",
+      "reflectionResponse": "「車を使う日が迫っていたら、分かったことだけでも早めに知りたい。」",
+      "workConnection": "自動車整備士の整備日程の調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認済みの状況",
+          "explanation": "入荷見込みの根拠を伝えます。",
+          "benefit": "現状を理解できます。",
+          "caution": "見込みと確定を分けます。"
+        },
+        {
+          "id": "option-2",
+          "label": "必要な利用予定",
+          "explanation": "困る日程を聞きます。",
+          "benefit": "対応を相談できます。",
+          "caution": "安全条件を都合で変えません。"
+        },
+        {
+          "id": "option-3",
+          "label": "次の連絡時点",
+          "explanation": "更新するタイミングを示します。",
+          "benefit": "待つ見通しを持てます。",
+          "caution": "進展がなくても連絡を守ります。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "入荷後の予定を伝える",
+      "situation": "部品が到着しました。適合確認、整備、必要な検査を経て引渡しを判断します。",
+      "question": "何を案内する？",
+      "contextExplanation": "到着したことと修理完了は別です。点検を急いで省きません。",
+      "insight": "到着した後の工程を説明する",
+      "perspective": "部品が届いても適合確認、整備、必要な検査はこれからです。次の連絡の時点を添えると予定を立てやすくなります。",
+      "reflectionResponse": "「「届いた」と聞いた時に、すぐ乗れると思い込まない説明が欲しい。」",
+      "workConnection": "自動車整備士の整備の進行説明を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "残る工程",
+          "explanation": "確認と作業を説明します。",
+          "benefit": "完了までを見通せます。",
+          "caution": "技術的な判断を過度に簡略化しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "連絡の予定",
+          "explanation": "確認後に案内する時点を示します。",
+          "benefit": "予定を調整しやすいです。",
+          "caution": "完成前の確約は避けます。"
+        },
+        {
+          "id": "option-3",
+          "label": "依頼範囲の再確認",
+          "explanation": "合意した作業と照合します。",
+          "benefit": "追加の行き違いを防げます。",
+          "caution": "必要な追加は改めて相談します。"
+        }
+      ]
+    }
+  ]
+}

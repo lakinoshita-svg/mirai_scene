@@ -1,0 +1,136 @@
+{
+  "slug": "fashion-designer-washing",
+  "order": 260,
+  "name": "ファッションデザイナー",
+  "category": "服飾",
+  "entryTitle": "洗った後にも、好きでいられる服へ。",
+  "description": "衣服の手入れと見た目を両立させる。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "服飾デザイン",
+    "被服学"
+  ],
+  "learningIds": [
+    "fashion"
+  ],
+  "learning": "服飾の学びでは、個々の服と商品全体のコンセプトをつなげます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "ファッションデザイナー",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/340",
+    "checkedAt": "2026-11-19",
+    "background": "ファッションデザイナーの仕事を参考にした架空の職場設定です。型紙を作るパタンナー、縫製・生地・品質担当と協働する。衣服の印象と着用感を分け、体形を評価する言葉や未検証の性能保証を使わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "手入れの希望",
+      "situation": "日常着を企画するデザイナーです。見た目に加え、家庭で手入れしやすい服が求められています。表示は品質担当が確認します。",
+      "question": "何を聞く？",
+      "contextExplanation": "扱いやすさを一語で済ませず、洗う・干す・整える場面を分けます。",
+      "insight": "手入れのどの手間を減らしたいか聞く",
+      "perspective": "洗う頻度、干せる場所、最後にかけられる手間は人によって違い、服の企画にも別々に効きます。",
+      "reflectionResponse": "「洗いやすいと干しやすいは、同じじゃないんだ。」",
+      "workConnection": "ファッションデザイナーの衣服の要望整理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "洗う頻度",
+          "explanation": "着用する日数と洗いたい頻度を聞きます。",
+          "benefit": "必要な耐久性を考えられます。",
+          "caution": "頻度だけで素材は決まりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "干す環境",
+          "explanation": "置き場所などを聞きます。",
+          "benefit": "乾かし方の条件が見えます。",
+          "caution": "全員に同じ設備を想定しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "仕上げる手間",
+          "explanation": "アイロン等への希望を聞きます。",
+          "benefit": "求める扱いやすさが分かります。",
+          "caution": "手間ゼロを保証しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "試作品で確かめる",
+      "situation": "品質担当と合意した方法で手入れ前後を確認します。素材だけでなく縫製や付属品にも注意します。",
+      "question": "デザイン側の重点は？",
+      "contextExplanation": "見た目の変化は品質担当の評価と合わせて判断します。",
+      "insight": "手入れ前後の見た目を比べる",
+      "perspective": "生地だけでなく、服に付けた飾りや縫い目を含めて見ると、変化の出た箇所を絞れます。",
+      "reflectionResponse": "「布の見本を洗っただけでは、完成した服の形までは分からない。」",
+      "workConnection": "ファッションデザイナーの試作品の評価を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "形の変化",
+          "explanation": "同じ向きに置いた試作品の輪郭を手入れ前後で見比べます。",
+          "benefit": "狙った印象が保てるか見られます。",
+          "caution": "試験条件外は未確認です。"
+        },
+        {
+          "id": "option-2",
+          "label": "付属品との関係",
+          "explanation": "ボタン周りだけに引きつれがないかを見ます。",
+          "benefit": "組合せの課題を探せます。",
+          "caution": "機能の試験も別に必要です。"
+        },
+        {
+          "id": "option-3",
+          "label": "表面の印象",
+          "explanation": "しわなどを観察します。",
+          "benefit": "許容する見え方を相談できます。",
+          "caution": "好みと不具合を混同しません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "意匠を調整する",
+      "situation": "試作で手入れ後の形に課題がありました。品質基準を下げずにデザインを検討します。",
+      "question": "方向をどう比べる？",
+      "contextExplanation": "素材・形・加工は関係します。変更案は再度試作と確認が必要です。",
+      "insight": "意図を残しながら作り方を選ぶ",
+      "perspective": "素材、形、付属のどれに手を入れるかで、手入れ後の姿と着心地に別の影響が出ます。候補ごとに試します。",
+      "reflectionResponse": "「好きな形を残せるなら、似た生地で試すのも面白そう。」",
+      "workConnection": "ファッションデザイナーの製品化に向けた設計を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "素材候補を変える",
+          "explanation": "性質の違う候補を試します。",
+          "benefit": "課題を減らせる可能性があります。",
+          "caution": "風合いや費用も変わります。"
+        },
+        {
+          "id": "option-2",
+          "label": "形を調整する",
+          "explanation": "変化が目立った部分の形を見直し、着た時にも確かめます。",
+          "benefit": "意図を保つ工夫ができます。",
+          "caution": "着心地も再確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "付属を整理する",
+          "explanation": "飾りを減らすことで手入れにどの程度違いが出るかを試します。",
+          "benefit": "構成を単純にできます。",
+          "caution": "魅力の要素を失う場合があります。"
+        }
+      ]
+    }
+  ]
+}

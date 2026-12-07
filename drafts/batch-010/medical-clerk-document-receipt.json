@@ -1,0 +1,136 @@
+{
+  "slug": "medical-clerk-document-receipt",
+  "order": 271,
+  "name": "医療事務",
+  "category": "医療事務",
+  "entryTitle": "預かった書類を、確かに届ける。",
+  "description": "窓口の書類受付と進行状況を整理する。",
+  "cardTheme": "solve",
+  "interests": [
+    "solve"
+  ],
+  "word": "SOLVE",
+  "color": "#E4F0FB",
+  "ink": "#346D9B",
+  "estimatedMinutes": 3,
+  "studies": [
+    "医療事務",
+    "医療情報"
+  ],
+  "learningIds": [
+    "medical-administration"
+  ],
+  "learning": "医療事務の学びでは、書類の受付、院内での引き継ぎ、個人情報を扱う手続を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "医療事務",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/443",
+    "checkedAt": "2026-11-19",
+    "background": "医療事務の仕事を参考にした架空の職場設定です。文書内容の医学的判断、診療の順番・必要性は医療職へつなぐ。旧い保険証手順、診療報酬の具体的な金額や点数は転用しない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "依頼を受け取る",
+      "situation": "医療事務として書類作成の依頼を受けます。本人・権限確認と個人情報の取扱いは院内手順に従います。医療内容は医師が判断します。",
+      "question": "受付で何を整理する？",
+      "contextExplanation": "事務で記入できる情報と、医療職へ依頼する内容を分けます。",
+      "insight": "書類の種類と届け方を確かめる",
+      "perspective": "同じ「書類がほしい」でも、提出先の様式や希望時期が違います。窓口では依頼を特定し、医師が記す内容と区別します。",
+      "reflectionResponse": "「書類を書く人に届く前に、窓口で何を確かめるか考えたい。」",
+      "workConnection": "医療事務の書類受付を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "必要な書類の種類",
+          "explanation": "提出先の様式を確認します。",
+          "benefit": "依頼を取り違えにくいです。",
+          "caution": "内容の適否は医師へ確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "希望する時期",
+          "explanation": "必要日を聞きます。",
+          "benefit": "作成担当へ相談できます。",
+          "caution": "希望日までの完成を即答しません。"
+        },
+        {
+          "id": "option-3",
+          "label": "受け取り方法",
+          "explanation": "院内で認める方法を案内します。",
+          "benefit": "後の手続を見通せます。",
+          "caution": "代理人には所定の確認が必要です。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "進み具合を伝える",
+      "situation": "依頼者から完成時期と受け取り方の問い合わせがありました。院内の手順で本人または問い合わせの権限を確認し、受付記録と担当部署の状況を調べます。",
+      "question": "説明の重点は？",
+      "contextExplanation": "未確認の予定を確約しません。診療内容を事務が説明しないようにします。",
+      "insight": "完成時刻と次の連絡を分ける",
+      "perspective": "完成予定がまだ決まらなくても、どこまで進んだか、次にいつ状況を伝えるかは案内できます。",
+      "reflectionResponse": "「完成日が分からなくても、次に連絡が来る時が分かれば待ちやすい。」",
+      "workConnection": "医療事務の進行状況の案内を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "確認できた状態",
+          "explanation": "受付済みなどの段階を示します。",
+          "benefit": "現状を理解してもらえます。",
+          "caution": "段階だけでは時期は分かりません。"
+        },
+        {
+          "id": "option-2",
+          "label": "返答する時刻",
+          "explanation": "調べた結果をいつ、どの方法で知らせられるかを担当部署と確認します。",
+          "benefit": "待ち方を見通せます。",
+          "caution": "守れる連絡時刻にします。"
+        },
+        {
+          "id": "option-3",
+          "label": "受け取りの準備",
+          "explanation": "必要な手順を案内します。",
+          "benefit": "完成後に動きやすいです。",
+          "caution": "完成連絡とは区別します。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "交付を確認する",
+      "situation": "書類が完成し、交付の準備をします。本人・権限と書類の照合は全案で実施します。",
+      "question": "管理の工夫は？",
+      "contextExplanation": "封筒だけで判断せず、院内手順で対象を確認し、内容を不用意に見せません。",
+      "insight": "依頼から交付までを追う",
+      "perspective": "依頼に対応する書類か、受け取る権限がある人か、既に渡していないかは別の確認です。",
+      "reflectionResponse": "「同じ受付番号を見つけても、誰に渡すかは別に確かめるんだ。」",
+      "workConnection": "医療事務の書類の交付管理を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "受付番号との照合",
+          "explanation": "依頼と完成物を結びます。",
+          "benefit": "取り違えを探せます。",
+          "caution": "番号だけで本人確認を省きません。"
+        },
+        {
+          "id": "option-2",
+          "label": "交付状況の記録",
+          "explanation": "未交付と交付済みを分けます。",
+          "benefit": "二重対応を減らせます。",
+          "caution": "記録のアクセス範囲を守ります。"
+        },
+        {
+          "id": "option-3",
+          "label": "保管場所の整理",
+          "explanation": "決められた場所で管理します。",
+          "benefit": "探す時の露出を減らせます。",
+          "caution": "鍵や閲覧権限の管理も必要です。"
+        }
+      ]
+    }
+  ]
+}

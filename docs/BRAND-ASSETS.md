@@ -15,15 +15,17 @@
 - ヘッダーの配置：`src/styles/brandNavigation.css`
 - 進路ナビ組み込み画面：`integrations/shinronavi/templates/index.tpl` は独自ヘッダーを出さず、進路ナビ本体の共通ヘッダーを使います。
 - 進路ナビ導線バナー：`integrations/shinronavi/templates/banner.tpl` と `banner.css`。文字ロゴとして表示し、ホスト側CSSとの衝突を避けるため専用トークンを使います。
-- ファビコン：`public/assets/brand/miraiSceneFavicon.png`。ブラウザタブ用のほか、導線バナーのイメージ内で装飾として単独表示します。文字ロゴと組み合わせてロゴ表示には使いません。
+- ファビコン：`public/assets/brand/miraiSceneFavicon.png`。256×256pxの透過PNG。ブラウザタブ・共有画像・導線バナーの装飾で使用します。文字ロゴと組み合わせてロゴ表示には使いません。
 
 表示幅は共通CSSで管理し、縦横比を保ちます。ロゴ内部の色と形はSVGで管理します。画面ごとに別のロゴ画像や独自のサイズを足さず、素材の反映時はAstro共通部品と進路ナビ組み込みの表示を確認します。
 
-`public/assets/brand/miraiSceneLogo.png` は現在の画面ロゴ表示には使いません。ロゴの形を編集するときはFigmaから文字をアウトライン化したSVGを書き出し、共通素材へ反映してください。配置や幅の調整は共通部品とCSSで行います。
+`public/assets/brand/miraiSceneLogo.webp` は現在の画面ロゴ表示には使いません。ロゴの形を編集するときはFigmaから文字をアウトライン化したSVGを書き出し、共通素材へ反映してください。配置や幅の調整は共通部品とCSSで行います。
 
 ## FV画像
 
 FVの配置は `src/components/hero.astro`、画像は `public/assets/hero/` で管理します。カード画像は説明用の素材です。実際に移動する導線はCTAリンクとして別に実装します。
+
+写真カードは720px幅のWebPで管理し、Astroが240・480・720px幅を生成して画面幅に合わせます。背景はPC用1440px幅・SP用720px幅のWebPです。透過部分と縦横比を保ちます。素材の容量・運用基準は[画像配信](IMAGE-DELIVERY.md)を参照してください。
 
 画像の差し替え時はPC・SPの表示、代替テキスト、リンクの有無、画像内の矢印や文字が実際の機能と一致しているかを確認してください。
 

@@ -1,0 +1,136 @@
+{
+  "slug": "care-worker-video-call",
+  "order": 266,
+  "name": "介護福祉士",
+  "category": "福祉",
+  "entryTitle": "画面の向こうと、落ち着いて話す。",
+  "description": "本人が望む家族との連絡を支える。",
+  "cardTheme": "support",
+  "interests": [
+    "support"
+  ],
+  "word": "SUPPORT",
+  "color": "#FFF0E4",
+  "ink": "#AD592C",
+  "estimatedMinutes": 3,
+  "studies": [
+    "介護福祉",
+    "社会福祉学"
+  ],
+  "learningIds": [
+    "welfare"
+  ],
+  "learning": "福祉では生活歴と現在の希望を踏まえた支援を学びます。",
+  "reviewStatus": "editorial-draft",
+  "reference": {
+    "title": "施設介護員",
+    "publisher": "厚生労働省 job tag",
+    "url": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/134",
+    "checkedAt": "2026-11-19",
+    "background": "介護福祉士の仕事を参考にした架空の職場設定です。job tagの施設介護員は資格保有者だけを意味しない。原稿は介護福祉士として計画内の支援を行う設定。本人の意思・私的情報を尊重し、医療判断は行わない。選択肢の利点は条件付きの見通しであり、実際の結果を保証するものではありません。"
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "話しやすい条件",
+      "situation": "介護福祉士です。利用者が家族と施設の端末で通話したいと希望しました。利用許可と連絡先を所定の方法で確認します。",
+      "question": "何を相談する？",
+      "contextExplanation": "家族との連絡を望むとは限りません。本人の希望が出発点です。",
+      "insight": "家族とどう話したいかを相談する",
+      "perspective": "落ち着く場所、時間帯、操作に必要な援助を相談すると、会話そのものは本人と家族の時間にできます。",
+      "reflectionResponse": "「つなぐ操作だけ手伝ってほしい時もありそう。」",
+      "workConnection": "介護福祉士のコミュニケーションの援助を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "話す場所",
+          "explanation": "落ち着ける候補を示します。",
+          "benefit": "プライバシーを保ちやすいです。",
+          "caution": "見守りが必要な条件も確認します。"
+        },
+        {
+          "id": "option-2",
+          "label": "希望する時間",
+          "explanation": "生活の予定と合わせます。",
+          "benefit": "無理なく話せます。",
+          "caution": "相手の都合も調整します。"
+        },
+        {
+          "id": "option-3",
+          "label": "操作の手助け",
+          "explanation": "番号を選ぶ、通話を始めるなど、頼みたい操作を本人に選んでもらいます。",
+          "benefit": "自分でできる部分を残せます。",
+          "caution": "操作を本人に任せきりにしません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "title": "聞こえにくい時",
+      "situation": "通話が始まりましたが、本人が聞き返しています。体調の変化があれば所定の対応をし、ここでは環境を確認します。",
+      "question": "調整の入口は？",
+      "contextExplanation": "年齢だけで原因を決めず、機器と周囲の音、本人の感覚を見ます。",
+      "insight": "通話の環境から確かめる",
+      "perspective": "聞き返す理由には周りの音、画面の見づらさ、話す速さも考えられます。本人が楽になる条件を一緒に試します。",
+      "reflectionResponse": "「聞き返した時、最初から「耳が遠い」と決めたくない。」",
+      "workConnection": "介護福祉士の会話環境の調整を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "周囲の音",
+          "explanation": "静かな環境に調整します。",
+          "benefit": "聞き取りを助けられます。",
+          "caution": "場所の移動は本人と相談します。"
+        },
+        {
+          "id": "option-2",
+          "label": "端末の位置",
+          "explanation": "表情や口元が見える向きかを本人と確かめます。",
+          "benefit": "表情を手がかりにできます。",
+          "caution": "姿勢の負担も確認します。"
+        },
+        {
+          "id": "option-3",
+          "label": "話す間隔",
+          "explanation": "相手に短く区切るよう頼みます。",
+          "benefit": "聞き返す時間を作れます。",
+          "caution": "本人を除いて会話を進めません。"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "title": "通話を終えた後",
+      "situation": "本人はもう少し話したかったと伝えました。次の連絡を勝手に約束せず希望を聞きます。",
+      "question": "どう残す？",
+      "contextExplanation": "会話の私的な内容と支援に必要な情報を分けます。",
+      "insight": "次の会話につながる条件を残す",
+      "perspective": "場所や端末の位置など、次回も準備に使う情報と、二人が話した私的な内容を分けます。",
+      "reflectionResponse": "「何を話したかより、次も落ち着いて話せる条件を覚えておきたい。」",
+      "workConnection": "介護福祉士の生活支援の記録を扱う場面です。",
+      "options": [
+        {
+          "id": "option-1",
+          "label": "希望する機会",
+          "explanation": "次に話したい時を聞きます。",
+          "benefit": "調整の手がかりになります。",
+          "caution": "相手の対応を保証しません。"
+        },
+        {
+          "id": "option-2",
+          "label": "使いやすかった条件",
+          "explanation": "本人が聞き取りやすかったと話した場所や端末の向きを残します。",
+          "benefit": "次回の準備に使えます。",
+          "caution": "毎回同じ条件が合うとは限りません。"
+        },
+        {
+          "id": "option-3",
+          "label": "必要な手助け",
+          "explanation": "操作支援の範囲を残します。",
+          "benefit": "本人の役割を保てます。",
+          "caution": "会話内容を過剰に記録しません。"
+        }
+      ]
+    }
+  ]
+}
